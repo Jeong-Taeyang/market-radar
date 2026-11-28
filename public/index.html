@@ -27,12 +27,21 @@
   </div>
 </header>
 
+<nav class="section-nav" id="section-nav" aria-label="섹션 바로가기">
+  <div class="section-nav-inner">
+    <button type="button" class="section-nav-link active" data-target="summary-section" aria-current="true">시장 요약</button>
+    <button type="button" class="section-nav-link" data-target="chart-section">차트</button>
+    <button type="button" class="section-nav-link" data-target="news-section">주요 뉴스</button>
+    <button type="button" class="section-nav-link" data-target="archive-section">일별 브리핑</button>
+  </div>
+</nav>
+
 <main class="container">
 
   <!-- ══════════════ 홈 ══════════════ -->
   <div id="home-view">
 
-    <section class="hero" aria-labelledby="hero-title">
+    <section class="hero" id="summary-section" aria-labelledby="hero-title">
       <div class="hero-head">
         <div class="hero-heading">
           <p class="eyebrow" id="hero-date">오늘의 글로벌 시장</p>
@@ -98,7 +107,7 @@
       <p class="empty-note hidden" id="news-empty">표시할 뉴스가 없습니다.</p>
     </section>
 
-    <section class="panel" aria-labelledby="archive-title">
+    <section class="panel" id="archive-section" aria-labelledby="archive-title">
       <div class="panel-head">
         <div>
           <h2 class="panel-title" id="archive-title">일별 브리핑</h2>

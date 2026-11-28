@@ -101,6 +101,53 @@ canvas { display: block; }
   text-overflow: ellipsis;
 }
 
+/* ── 섹션 바로가기 (헤더 아래 고정 메뉴) ───────────────── */
+.section-nav {
+  position: sticky;
+  top: 58px;                 /* 헤더 높이 — app.js가 실제 높이로 맞춘다 */
+  z-index: 45;
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
+.section-nav-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: stretch;
+  gap: 2px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.section-nav-inner::-webkit-scrollbar { display: none; }
+.section-nav-link {
+  position: relative;
+  flex: 0 0 auto;
+  padding: 11px 12px 10px;
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: -0.2px;
+  color: var(--text-3);
+  white-space: nowrap;
+  transition: color 140ms var(--ease);
+}
+.section-nav-link::after {
+  content: "";
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: -1px;
+  height: 2px;
+  border-radius: 2px 2px 0 0;
+  background: transparent;
+  transition: background 140ms var(--ease);
+}
+.section-nav-link:hover { color: var(--text-1); }
+.section-nav-link.active { color: var(--text-1); font-weight: 800; }
+.section-nav-link.active::after { background: var(--accent); }
+
 /* ── 레이아웃 ─────────────────────────────────────────── */
 .container {
   max-width: 1120px;
@@ -114,7 +161,7 @@ canvas { display: block; }
   padding: 24px;
   margin-top: 16px;
   box-shadow: var(--shadow-sm);
-  scroll-margin-top: 76px;
+  scroll-margin-top: calc(var(--sticky-h, 104px) + 12px);
 }
 .panel-head {
   display: flex;
@@ -142,6 +189,7 @@ canvas { display: block; }
   border-radius: var(--r-xl);
   padding: 24px;
   box-shadow: var(--shadow-sm);
+  scroll-margin-top: calc(var(--sticky-h, 104px) + 12px);
 }
 .hero-head {
   display: flex;
@@ -704,6 +752,10 @@ canvas { display: block; }
 
 @media (max-width: 640px) {
   .header-inner { padding: 12px 16px; }
+  .section-nav { top: 54px; }
+  .section-nav-inner { padding: 0 12px; gap: 0; }
+  .section-nav-link { padding: 10px 11px 9px; font-size: 13px; }
+  .section-nav-link::after { left: 11px; right: 11px; }
   .container { padding: 16px 16px 56px; }
   .panel, .hero { padding: 18px 16px; border-radius: var(--r-lg); }
   .hero-title { font-size: 21px; }

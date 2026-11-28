@@ -103,9 +103,104 @@ async function fetchJSON(path) {
 
 document.addEventListener("DOMContentLoaded", () => {
   buildChips();
+  initSectionNav();
   wireEvents();
   loadAll();
 });
+
+/* ── 상단 고정 섹션 메뉴 ─────────────────────────────── */
+
+const SECTION_IDS = ["summary-section", "chart-section", "news-section", "archive-section"];
+
+const navState = {
+  links: [],
+  stickyH: 0,
+  frame: 0,
+};
+
+function initSectionNav() {
+  const bar = $("section-nav");
+  if (!bar) return;
+
+  navState.links = Array.from(bar.querySelectorAll(".section-nav-link"));
+  navState.links.forEach((link) => {
+    link.addEventListener("click", () => scrollToSection(link.dataset.target));
+  });
+
+  syncStickyHeights();
+  updateActiveSection();
+
+  window.addEventListener("resize", () => {
+    syncStickyHeights();
+    updateActiveSection();
+  });
+  window.addEventListener("scroll", () => {
+    if (navState.frame) return;
+    navState.frame = requestAnimationFrame(() => {
+      navState.frame = 0;
+      updateActiveSection();
+    });
+  }, { passive: true });
+
+  // 웹폰트 로딩 등으로 헤더·메뉴 높이가 바뀌면 다시 맞춘다.
+  if ("ResizeObserver" in window) {
+    const observer = new ResizeObserver(() => syncStickyHeights());
+    observer.observe(document.querySelector(".site-header"));
+    observer.observe(bar);
+  }
+}
+
+// 헤더 바로 아래에 메뉴를 붙이고, 두 바를 합친 높이를 scroll-margin 기준으로 공유한다.
+function syncStickyHeights() {
+  const header = document.querySelector(".site-header");
+  const bar = $("section-nav");
+  if (!header || !bar) return;
+
+  const headerH = header.offsetHeight;
+  bar.style.top = `${headerH}px`;
+  navState.stickyH = headerH + bar.offsetHeight;
+  document.documentElement.style.setProperty("--sticky-h", `${navState.stickyH}px`);
+}
+
+function scrollToSection(id) {
+  const target = $(id);
+  if (!target) return;
+
+  const top = target.getBoundingClientRect().top + window.scrollY - navState.stickyH - 12;
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  window.scrollTo({ top: Math.max(0, Math.round(top)), behavior: reduce ? "auto" : "smooth" });
+  setActiveSection(id);
+}
+
+function setActiveSection(id) {
+  navState.links.forEach((link) => {
+    const on = link.dataset.target === id;
+    link.classList.toggle("active", on);
+    if (on) link.setAttribute("aria-current", "true");
+    else link.removeAttribute("aria-current");
+  });
+}
+
+function updateActiveSection() {
+  if (!navState.links.length) return;
+  if ($("section-nav").classList.contains("hidden")) return;
+
+  const line = window.scrollY + navState.stickyH + 24;
+  let active = SECTION_IDS[0];
+
+  SECTION_IDS.forEach((id) => {
+    const el = $(id);
+    if (!el) return;
+    if (el.getBoundingClientRect().top + window.scrollY <= line) active = id;
+  });
+
+  // 맨 아래까지 내려가면 마지막 섹션을 가리킨다.
+  if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+    active = SECTION_IDS[SECTION_IDS.length - 1];
+  }
+
+  setActiveSection(active);
+}
 
 async function loadAll() {
   await Promise.allSettled([loadSummary(), loadNews(), loadReports()]);
@@ -324,11 +419,16 @@ function handleRoute() {
 function showHome() {
   $("detail-view").classList.add("hidden");
   $("home-view").classList.remove("hidden");
+  $("section-nav").classList.remove("hidden");
+  syncStickyHeights();
+  updateActiveSection();
   document.title = "마켓레이더 — 글로벌 시장 브리핑";
 }
 
 async function openDetail(date) {
   $("home-view").classList.add("hidden");
+  $("section-nav").classList.add("hidden");
+  syncStickyHeights();
   const detail = $("detail-view");
   detail.classList.remove("hidden");
   window.scrollTo({ top: 0 });
