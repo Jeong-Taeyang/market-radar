@@ -185,7 +185,9 @@ function updateActiveSection() {
   if (!navState.links.length) return;
   if ($("section-nav").classList.contains("hidden")) return;
 
-  const line = window.scrollY + navState.stickyH + 24;
+  // 고정 바 바로 아래로 들어온 섹션을 지금 보고 있는 곳으로 본다.
+  const pad = Math.min(window.innerHeight * 0.2, 120);
+  const line = window.scrollY + navState.stickyH + pad;
   let active = SECTION_IDS[0];
 
   SECTION_IDS.forEach((id) => {
