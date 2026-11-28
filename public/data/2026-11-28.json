@@ -16,16 +16,16 @@
       "change": "+8.13%"
     },
     "usd_krw": {
-      "value": "1,333.9",
-      "change": "-0.72%"
+      "value": "₩1,333.9",
+      "change": "-0.68%"
     },
     "wti": {
-      "value": "83.08",
+      "value": "$83.08",
       "change": "-0.72%"
     },
     "gold": {
-      "value": "3,668.5",
-      "change": "+3.75%"
+      "value": "$3,668.5",
+      "change": "+2.92%"
     },
     "vix": {
       "value": "23.81",
@@ -33,78 +33,93 @@
     },
     "dxy": {
       "value": "104.01",
-      "change": "+0.33%"
+      "change": "+0.34%"
     },
     "us10y": {
       "value": "4.936",
-      "change": "+1.82%"
-    },
-    "eurusd": {
-      "value": "1.0972",
-      "change": "+0.02%"
+      "change": "+1.81%"
     },
     "usdjpy": {
-      "value": "159.28",
-      "change": "+0.04%"
+      "value": "159.51",
+      "change": "+0.18%"
     },
     "jpy_krw": {
-      "value": "837.5",
+      "value": "₩837.5",
       "change": "-0.75%"
+    },
+    "nasdaq": {
+      "value": "24,129.5",
+      "change": "+2.31%"
+    },
+    "dow": {
+      "value": "50,774.9",
+      "change": "+1.18%"
+    },
+    "btc": {
+      "value": "$59,063",
+      "change": "-4.09%"
     }
   },
-  "synthesis": "⚠️ 종합 결론 생성 실패: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChUfLwMsM4bvkscr5megK'}",
-  "percentiles": {
-    "sp500": {
-      "rank": 50,
-      "desc": "평균 범위"
+  "news": [
+    {
+      "title": "예년만 못한 미국 쇼핑 대목 블랙프라이데이...'롤러코스터' 증시 영향",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aWWxNRFJuT2tzeVhKWGZGSTIwWHdqTHRCQkJ5UEpRZUZQWGxqSUs1dmNENmtQRVg4eGoyRUlDNkV2UDJuYzJOYmJwNnN4bTFoR2k1X29ZemhETUN1NXc?oc=5",
+      "source": "YTN",
+      "published": "2026-11-28T15:11:00+09:00"
     },
-    "kospi": {
-      "rank": 19,
-      "desc": "하위권"
+    {
+      "title": "국민銀 \"내년 평균 환율 1,320원…상고하저에 1,200원대도\"",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xSHRfLW9tNFdIUnAtNkRLMXJ5bWt4Q1VVSktQdW5wMWMtRmFMSTlKVGdETEh3ZVNuNFZfcGVreUlNY21oU2NLMXVRbFc5cVZic2ZUSUpXN0owQ0FCVGZJQmhHdnVsT2M2M2dycjY4Unc?oc=5",
+      "source": "연합인포맥스",
+      "published": "2026-11-28T13:56:48+09:00"
     },
-    "kosdaq": {
-      "rank": 10,
-      "desc": "하위권"
+    {
+      "title": "코스피 5000선 뚫을까…증안펀드·젠슨 황에 쏠린 눈[다음주 주요변수 미리보기]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82a0RFYUxkVWIzbThES1hQMm9VZS1MTDhYOTlmYmJqUi1SdVpqakNxYU9CWVJyQ21FYzRVRW5YN3p3OVhva1g1MTR6aGtJT2xZaXJvSEZzcS1wZw?oc=5",
+      "source": "한국경제",
+      "published": "2026-11-28T12:00:04+09:00"
     },
-    "usd_krw": {
-      "rank": 6,
-      "desc": "하위권"
+    {
+      "title": "[마켓노트] 강세장은 비관 속에서 태어난다",
+      "link": "https://www.yna.co.kr/view/AKR20261127065700980",
+      "source": "연합뉴스",
+      "published": "2026-11-28T10:30:03+09:00"
     },
-    "wti": {
-      "rank": 38,
-      "desc": "평균 범위"
+    {
+      "title": "뉴욕증시 AI 기술주 강세에 상승 마감...주간 나스닥 4월 이후 최대 상승",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMktmekZYMldHX2dqZ2lody0tb2VxVmpna3BLZE14U0lLaE9EMTF4WUh3YmdZejhWcTZnVG50SW81eHNyVnJaV09UYXBzN3ExWVp1empjNkRsOW5QZEFmMHFzZllLajZ6VGtwNlMwcjc2ZGk5a0RMdDFmYl9tTjR6TA?oc=5",
+      "source": "조선일보",
+      "published": "2026-11-28T10:06:42+09:00"
     },
-    "gold": {
-      "rank": 3,
-      "desc": "하위권"
+    {
+      "title": "美 10년물 국채금리 8거래일 연속 하락 뒤 반등",
+      "link": "https://www.yna.co.kr/view/AKR20261128022400009",
+      "source": "연합뉴스",
+      "published": "2026-11-28T09:39:16+09:00"
     },
-    "vix": {
-      "rank": 87,
-      "desc": "상위권"
+    {
+      "title": "\"미국, 베네수엘라·이라크에 OPEC 탈퇴 압박\"",
+      "link": "https://www.yna.co.kr/view/AKR20261128020300009",
+      "source": "연합뉴스",
+      "published": "2026-11-28T09:19:30+09:00"
     },
-    "dxy": {
-      "rank": 100,
-      "desc": "상위권"
+    {
+      "title": "\"AI가 다 빨아들인다\"…데이터센터 탓 美방산업까지 생산차질",
+      "link": "https://www.yna.co.kr/view/AKR20261128020200009",
+      "source": "연합뉴스",
+      "published": "2026-11-28T09:09:30+09:00"
     },
-    "us10y": {
-      "rank": 82,
-      "desc": "상위권"
+    {
+      "title": "[IPO챗] 연말 IPO 한파 속 내주 8개사 수요예측 예정",
+      "link": "https://www.yna.co.kr/view/AKR20261127122000008",
+      "source": "연합뉴스",
+      "published": "2026-11-28T09:00:03+09:00"
     },
-    "eurusd": {
-      "rank": 2,
-      "desc": "하위권"
-    },
-    "usdjpy": {
-      "rank": 74,
-      "desc": "평균 범위"
-    },
-    "jpy_krw": {
-      "rank": 3,
-      "desc": "하위권"
+    {
+      "title": "뉴욕증시, AI 우려 완화에 일제히 상승…나스닥 2.31%↑",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xSHNBMWpPcndyTHhJQzE5UGZ2ZHhnemthSDF0emhUaW5yZlZCUnVhUEtvVlVjYUFVMFl3XzdrV3ZMVEtQcFBRSkt0ZHFRa0s3b0lJdTJsU2RZdm1oWlpsSk1mY0t1RGoyVmQw?oc=5",
+      "source": "BBS불교방송",
+      "published": "2026-11-28T08:30:00+09:00"
     }
-  },
-  "bull": "⚠️ 분석 생성 실패: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChUfLthdURXAPgN1c6ZZq'}",
-  "bear": "⚠️ 분석 생성 실패: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChUfLuTHFiKRDemdmQyBG'}",
-  "quant": "⚠️ 분석 생성 실패: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChUfLv3Vu5BCV5jktoFqB'}",
-  "buffett": "⚠️ 분석 생성 실패: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChUfLvexWNjxP3NJPTKSc'}"
+  ]
 }

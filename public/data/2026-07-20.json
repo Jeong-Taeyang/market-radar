@@ -35,17 +35,24 @@
       "value": "4.541",
       "change": "-0.61%"
     },
-    "eurusd": {
-      "value": "1.1431",
-      "change": "-0.12%"
-    },
     "usdjpy": {
       "value": "162.52",
       "change": "+0.09%"
+    },
+    "nasdaq": {
+      "value": "25,508.1",
+      "change": "-0.05%",
+      "derived": true
+    },
+    "dow": {
+      "value": "51,839.3",
+      "change": "-0.59%",
+      "derived": true
+    },
+    "btc": {
+      "value": "$65,230",
+      "change": "+0.83%",
+      "derived": true
     }
-  },
-  "bull": "⚠️ 분석 생성 실패: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'API key is invalid.'}, 'request_id': None}",
-  "bear": "⚠️ 분석 생성 실패: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'API key is invalid.'}, 'request_id': None}",
-  "quant": "⚠️ 분석 생성 실패: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'API key is invalid.'}, 'request_id': None}",
-  "buffett": "⚠️ 분석 생성 실패: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'API key is invalid.'}, 'request_id': None}"
+  }
 }

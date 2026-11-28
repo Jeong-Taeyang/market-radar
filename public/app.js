@@ -1,347 +1,533 @@
-/* ════════════════════════════════════════════════
-   마켓레이더 — 메인 앱 로직
-   ════════════════════════════════════════════════ */
+/* ════════════════════════════════════════════════════════════════
+   마켓레이더 v2 — 화면 로직
+   ════════════════════════════════════════════════════════════════ */
 
 const DATA = "data";
+const ARCHIVE_PAGE = 12;
 
-const PERSONAS = [
-  { key: "bull",    label: "🐂 강세론자", short: "🐂", free: true },
-  { key: "bear",    label: "🦉 신중론자", short: "🦉", free: false },
-  { key: "quant",   label: "📐 퀀트",     short: "📐", free: false },
-  { key: "buffett", label: "🎩 버핏",     short: "🎩", free: false },
+const ORDER = [
+  "sp500", "nasdaq", "dow", "vix", "dxy", "us10y", "usdjpy",
+  "kospi", "kosdaq", "usd_krw", "jpy_krw",
+  "gold", "wti", "btc",
 ];
 
-// 목록 카드에 보여줄 미니 지표 4개
-const MINI_KEYS = ["sp500", "kospi", "wti", "usd_krw"];
-const MINI_LABELS = {
-  sp500: "S&P", kospi: "KOSPI", wti: "WTI", usd_krw: "원/달러",
+const LABELS = {
+  sp500: "S&P 500", nasdaq: "나스닥", dow: "다우존스", vix: "VIX",
+  dxy: "달러인덱스", us10y: "미국 10년물", usdjpy: "USD/JPY",
+  kospi: "KOSPI", kosdaq: "KOSDAQ", usd_krw: "원/달러", jpy_krw: "원/엔(100엔)",
+  gold: "금", wti: "WTI 원유", btc: "비트코인",
 };
 
-// 시장 그리드 지표 순서 + 라벨
-const MARKET_KEYS = [
-  { key: "sp500",   label: "S&P 500" },
-  { key: "kospi",   label: "KOSPI" },
-  { key: "kosdaq",  label: "KOSDAQ" },
-  { key: "usd_krw", label: "원/달러" },
-  { key: "jpy_krw", label: "원/엔(100엔)" },
-  { key: "us10y",   label: "미국 10년물" },
-  { key: "wti",     label: "WTI" },
-  { key: "gold",    label: "금" },
-  { key: "vix",     label: "VIX" },
-  { key: "dxy",     label: "달러인덱스" },
-  { key: "eurusd",  label: "EUR/USD" },
-  { key: "usdjpy",  label: "USD/JPY" },
+const PERSONAS = [
+  { key: "bull", icon: "🐂", label: "강세론자" },
+  { key: "bear", icon: "🦉", label: "신중론자" },
+  { key: "quant", icon: "📐", label: "퀀트" },
+  { key: "buffett", icon: "🎩", label: "버핏" },
 ];
 
-// 바텀시트 인디케이터 (historical 있는 종목)
-const SHEET_INDICATORS = ["sp500", "kospi", "kosdaq", "usd_krw", "jpy_krw", "us10y", "wti", "gold", "vix", "dxy"];
+const state = {
+  summary: null,
+  news: null,
+  reports: [],
+  shown: 0,
+  detail: null,
+  persona: null,
+  detailSeq: 0,
+};
 
-// ── 현재 상태 ──
-let currentReport = null;
-let currentPersona = "bull";
-let currentSheetKey = "sp500";
+const $ = (id) => document.getElementById(id);
 
-// ════════════════════════════════════
-// 유틸
-// ════════════════════════════════════
+/* ── 유틸 ─────────────────────────────────────────────── */
 
-function dirClass(changeStr) {
-  if (!changeStr) return "flat";
-  const n = parseFloat(changeStr);
-  if (n > 0) return "up";
-  if (n < 0) return "down";
-  return "flat";
+function escapeHtml(value) {
+  return String(value ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
 }
 
-function dirColorClass(changeStr) {
-  const d = dirClass(changeStr);
-  return d === "up" ? "up-color" : d === "down" ? "down-color" : "flat-color";
+function safeUrl(url) {
+  const value = String(url ?? "").trim();
+  return /^https?:\/\//i.test(value) ? value : "#";
 }
 
-function arrow(changeStr) {
-  const d = dirClass(changeStr);
+function directionClass(change) {
+  const n = parseFloat(String(change ?? "").replace(/[^0-9.+-]/g, ""));
+  if (!Number.isFinite(n) || n === 0) return "flat";
+  return n > 0 ? "up" : "down";
+}
+
+function arrow(change) {
+  const d = directionClass(change);
   return d === "up" ? "▲" : d === "down" ? "▼" : "━";
 }
 
-function formatDate(dateStr) {
-  const [y, m, d] = dateStr.split("-");
-  return `${y}년 ${parseInt(m)}월 ${parseInt(d)}일`;
+function formatDateKR(iso) {
+  const d = new Date(`${iso}T00:00:00`);
+  if (Number.isNaN(d.getTime())) return iso;
+  const wd = "일월화수목금토"[d.getDay()];
+  return `${d.getFullYear()}년 ${d.getMonth() + 1}월 ${d.getDate()}일 (${wd})`;
 }
 
-// ════════════════════════════════════
-// 목록 뷰
-// ════════════════════════════════════
+function formatShortDate(iso) {
+  const d = new Date(`${iso}T00:00:00`);
+  if (Number.isNaN(d.getTime())) return iso;
+  return `${d.getMonth() + 1}.${String(d.getDate()).padStart(2, "0")}`;
+}
+
+// KCIF 제목 앞의 [11.28] 같은 날짜 표기는 배지와 중복되므로 떼어낸다.
+function cleanTitle(title) {
+  return String(title || "").replace(/^\[\s*\d{1,2}\.\d{1,2}\s*\]\s*/, "").trim();
+}
+
+function timeAgo(iso) {
+  if (!iso) return "";
+  const t = new Date(iso);
+  if (Number.isNaN(t.getTime())) return "";
+  const diff = (Date.now() - t.getTime()) / 1000;
+  if (diff < 0) return "방금";
+  if (diff < 3600) return `${Math.max(1, Math.round(diff / 60))}분 전`;
+  if (diff < 86400) return `${Math.floor(diff / 3600)}시간 전`;
+  if (diff < 86400 * 7) return `${Math.floor(diff / 86400)}일 전`;
+  return `${t.getMonth() + 1}.${t.getDate()}`;
+}
+
+async function fetchJSON(path) {
+  const res = await fetch(path, { cache: "no-cache" });
+  if (!res.ok) throw new Error(`${path} ${res.status}`);
+  return res.json();
+}
+
+/* ── 초기화 ───────────────────────────────────────────── */
+
+document.addEventListener("DOMContentLoaded", () => {
+  buildChips();
+  wireEvents();
+  loadAll();
+});
+
+async function loadAll() {
+  await Promise.allSettled([loadSummary(), loadNews(), loadReports()]);
+  ChartPanel.show("sp500", "1Y");
+  handleRoute();
+}
+
+/* ── 상단 요약 ─────────────────────────────────────────── */
+
+async function loadSummary() {
+  try {
+    const summary = await fetchJSON(`${DATA}/summary.json`);
+    state.summary = summary;
+
+    $("hero-date").textContent = `${formatDateKR(summary.trade_date)} 시장`;
+    const hhmm = (summary.updated_at || "").match(/\d{2}:\d{2}/);
+    $("summary-note").textContent = summary.note
+      ? `${summary.note}${hhmm ? ` · ${hhmm[0]} KST 업데이트` : ""}`
+      : (summary.updated_at || "");
+    $("header-updated").textContent = summary.updated_at
+      ? `${summary.updated_at.replace(/^\d{4}-/, "").replace(" KST", "")} 기준`
+      : "";
+
+    ChartPanel.setMeta(buildMeta(summary));
+    renderSummary(summary);
+  } catch (err) {
+    $("summary-groups").innerHTML =
+      `<p class="empty-note">시장 요약을 불러오지 못했습니다. 잠시 후 새로고침해 주세요.</p>`;
+    $("summary-note").textContent = "";
+  }
+}
+
+function buildMeta(summary) {
+  const meta = {};
+  (summary.groups || []).forEach((group) => {
+    group.items.forEach((item) => {
+      meta[item.key] = { label: item.label, value: item.value, change: item.change };
+    });
+  });
+  return meta;
+}
+
+function renderSummary(summary) {
+  const host = $("summary-groups");
+  host.innerHTML = (summary.groups || []).map((group) => {
+    const rows = group.items.map((item) => {
+      if (item.suspect) {
+        return `
+          <button type="button" class="sum-row is-suspect" data-key="${item.key}" disabled>
+            <span class="sum-label">${escapeHtml(item.label)}</span>
+            <span class="sum-value">확인중</span>
+            <span class="sum-change flat">—</span>
+          </button>`;
+      }
+      const dir = directionClass(item.change);
+      return `
+        <button type="button" class="sum-row" data-key="${item.key}" title="${escapeHtml(item.label)} 차트 보기">
+          <span class="sum-label">${escapeHtml(item.label)}</span>
+          <span class="sum-value">${escapeHtml(item.value)}</span>
+          <span class="sum-change ${dir}">${arrow(item.change)} ${escapeHtml(item.change)}</span>
+        </button>`;
+    }).join("");
+
+    return `
+      <div class="group-card">
+        <div class="group-head">
+          <span class="group-title">${escapeHtml(group.label)}</span>
+          <span class="group-count">${group.items.length}</span>
+        </div>
+        <div class="group-items">${rows}</div>
+      </div>`;
+  }).join("");
+
+  host.querySelectorAll(".sum-row[data-key]").forEach((row) => {
+    row.addEventListener("click", () => selectIndicator(row.dataset.key));
+  });
+}
+
+/* ── 지표 칩 ──────────────────────────────────────────── */
+
+function buildChips() {
+  const host = $("chart-chips");
+  host.innerHTML = ORDER.map((key) => `
+    <button type="button" class="chip" data-key="${key}" aria-pressed="false">
+      ${escapeHtml(LABELS[key])}
+    </button>`).join("");
+
+  host.querySelectorAll(".chip").forEach((chip) => {
+    chip.addEventListener("click", () => {
+      ChartPanel.show(chip.dataset.key, ChartPanel.current.period);
+    });
+  });
+}
+
+function selectIndicator(key) {
+  const go = () => {
+    ChartPanel.show(key, ChartPanel.current.period);
+    const section = $("chart-section");
+    if (section) section.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+  if (location.hash && location.hash !== "#/" && location.hash !== "#") {
+    location.hash = "#/";
+    setTimeout(go, 80);
+  } else {
+    go();
+  }
+}
+
+/* ── 뉴스 ─────────────────────────────────────────────── */
+
+async function loadNews() {
+  try {
+    const news = await fetchJSON(`${DATA}/news.json`);
+    state.news = news;
+    $("news-updated").textContent = news.updated_at
+      ? `업데이트 ${news.updated_at.replace(/^\d{4}-/, "").replace(" KST", "")}`
+      : "";
+
+    if (news.kcif && news.kcif.url) {
+      const card = $("kcif-card");
+      card.href = news.kcif.url;
+      $("kcif-title").textContent = news.kcif.title || "국제금융속보 보기";
+      card.classList.remove("hidden");
+    }
+
+    const items = news.items || [];
+    if (!items.length) {
+      $("news-list").innerHTML = "";
+      $("news-empty").classList.remove("hidden");
+      return;
+    }
+    $("news-list").innerHTML = items.map(newsItemHTML).join("");
+  } catch (err) {
+    $("news-list").innerHTML = "";
+    $("news-empty").classList.remove("hidden");
+  }
+}
+
+function newsItemHTML(item) {
+  return `
+    <li class="news-item">
+      <a class="news-link" href="${escapeHtml(safeUrl(item.link))}" target="_blank" rel="noopener noreferrer">
+        <span class="news-source" title="${escapeHtml(item.source || "뉴스")}">${escapeHtml(item.source || "뉴스")}</span>
+        <span class="news-title">${escapeHtml(item.title)}</span>
+        <span class="news-time">${escapeHtml(timeAgo(item.published))}</span>
+      </a>
+    </li>`;
+}
+
+/* ── 일별 브리핑 목록 ─────────────────────────────────── */
 
 async function loadReports() {
   try {
-    const res = await fetch(`${DATA}/reports.json`);
-    if (!res.ok) throw new Error(res.status);
-    const json = await res.json();
-    renderList(json.reports || []);
-  } catch (e) {
-    console.error("reports.json 로드 실패:", e);
-    document.getElementById("report-list").innerHTML = "";
-    document.getElementById("empty-state").classList.remove("hidden");
+    const data = await fetchJSON(`${DATA}/reports.json`);
+    state.reports = Array.isArray(data.reports) ? data.reports : [];
+    state.shown = 0;
+
+    if (!state.reports.length) {
+      $("archive-grid").innerHTML = `<p class="empty-note">아직 브리핑이 없습니다.</p>`;
+      return;
+    }
+
+    const first = state.reports[0].date;
+    const last = state.reports[state.reports.length - 1].date;
+    $("archive-count").textContent =
+      `총 ${state.reports.length}일 · ${formatShortDate(last)} ~ ${formatShortDate(first)}`;
+
+    renderArchive();
+  } catch (err) {
+    $("archive-grid").innerHTML = `<p class="empty-note">브리핑 목록을 불러오지 못했습니다.</p>`;
   }
 }
 
-function renderList(reports) {
-  const el = document.getElementById("report-list");
-  if (!reports.length) {
-    el.innerHTML = "";
-    document.getElementById("empty-state").classList.remove("hidden");
-    return;
-  }
+function renderArchive() {
+  const grid = $("archive-grid");
+  const slice = state.reports.slice(0, state.shown + ARCHIVE_PAGE);
+  state.shown = slice.length;
 
-  el.innerHTML = reports.map((r, i) => {
-    const mini = MINI_KEYS.map(k => {
-      const q = r.market_data?.[k];
-      if (!q) return `<div class="mini-indicator"><span class="mini-label">${MINI_LABELS[k]}</span><span class="mini-value flat-color">—</span></div>`;
-      if (q.suspect) return `<div class="mini-indicator"><span class="mini-label">${MINI_LABELS[k]}</span><span class="mini-value flat-color">⚠️ 확인중</span></div>`;
-      const dir = dirColorClass(q.change);
-      return `
-        <div class="mini-indicator">
-          <span class="mini-label">${MINI_LABELS[k]}</span>
-          <span class="mini-value ${dir}">${q.value}</span>
-          <span class="mini-change ${dir}">${arrow(q.change)} ${q.change}</span>
-        </div>`;
+  grid.innerHTML = slice.map((report) => {
+    const miniKeys = ["sp500", "kospi", "wti", "usd_krw"];
+    const mini = miniKeys.map((key) => {
+      const q = report.market_data?.[key];
+      const value = q ? q.value : "—";
+      return `<span>${LABELS[key]} <b>${escapeHtml(value)}</b></span>`;
     }).join("");
 
-    const badges = PERSONAS
-      .filter(p => r[`has_${p.key}`])
-      .map(p => `<span class="persona-badge">${p.short} ${p.label.split(" ")[1]}</span>`)
-      .join("");
-
     return `
-      <div class="report-card" data-date="${r.date}"
-           style="animation-delay:${i * 50}ms" onclick="openDetail('${r.date}')">
-        <div class="card-top">
-          <span class="card-date">${formatDate(r.date)}</span>
-        </div>
-        <p class="card-title">${escapeHtml(r.title)}</p>
-        <div class="card-market">${mini}</div>
-        <div class="persona-badges">${badges}</div>
-      </div>`;
+      <button type="button" class="archive-card" data-date="${report.date}">
+        <span class="archive-top">
+          <span class="archive-date">${formatShortDate(report.date)}</span>
+          ${report.has_ai ? `<span class="archive-ai">AI</span>` : ""}
+        </span>
+        <span class="archive-title">${escapeHtml(cleanTitle(report.title) || "글로벌 시장 브리핑")}</span>
+        <span class="archive-mini">${mini}</span>
+      </button>`;
   }).join("");
+
+  grid.querySelectorAll(".archive-card").forEach((card) => {
+    card.addEventListener("click", () => { location.hash = `#/d/${card.dataset.date}`; });
+  });
+
+  $("load-more").classList.toggle("hidden", state.shown >= state.reports.length);
 }
 
-// ════════════════════════════════════
-// 상세 뷰
-// ════════════════════════════════════
+/* ── 라우팅 ───────────────────────────────────────────── */
+
+function handleRoute() {
+  const match = location.hash.match(/^#\/d\/(\d{4}-\d{2}-\d{2})$/);
+  if (match) {
+    openDetail(match[1]);
+  } else {
+    showHome();
+  }
+}
+
+function showHome() {
+  $("detail-view").classList.add("hidden");
+  $("home-view").classList.remove("hidden");
+  document.title = "마켓레이더 — 글로벌 시장 브리핑";
+}
 
 async function openDetail(date) {
-  // 목록 → 상세 전환
-  document.getElementById("list-view").classList.add("hidden");
-  const detail = document.getElementById("detail-view");
+  $("home-view").classList.add("hidden");
+  const detail = $("detail-view");
   detail.classList.remove("hidden");
-  window.scrollTo({ top: 0, behavior: "smooth" });
+  window.scrollTo({ top: 0 });
 
-  // 스켈레톤 표시
-  document.getElementById("detail-date").textContent = "";
-  document.getElementById("detail-title").textContent = "불러오는 중...";
-  document.getElementById("market-grid").innerHTML = "";
-  document.getElementById("persona-content").innerHTML =
-    '<div class="skeleton-text"></div><div class="skeleton-text short"></div><div class="skeleton-text"></div>';
+  const seq = ++state.detailSeq;
 
-  try {
-    const res = await fetch(`${DATA}/${date}.json`);
-    if (!res.ok) throw new Error(res.status);
-    const report = await res.json();
-    currentReport = report;
-    currentPersona = "bull";
-    renderDetail(report);
-  } catch (e) {
-    console.error("리포트 로드 실패:", e);
-    document.getElementById("detail-title").textContent = "데이터를 불러올 수 없습니다.";
-  }
-}
+  const index = state.reports.findIndex((r) => r.date === date);
+  const entry = index >= 0 ? state.reports[index] : null;
 
-function renderDetail(report) {
-  document.getElementById("detail-date").textContent = formatDate(report.date);
-  document.getElementById("detail-title").textContent = report.title;
+  $("detail-date").textContent = formatDateKR(date);
+  $("detail-title").textContent = cleanTitle(entry?.title) || "불러오는 중…";
+  $("detail-source").classList.add("hidden");
+  $("market-grid").innerHTML = "";
+  $("ai-panel").classList.add("hidden");
+  $("detail-news-panel").classList.add("hidden");
 
-  const sourceEl = document.getElementById("detail-source");
-  if (report.source_url && report.source_url !== "https://www.kcif.or.kr/front/board/listBoardMsg.do?boardId=73") {
-    sourceEl.href = report.source_url;
-    sourceEl.style.display = "";
-  } else {
-    sourceEl.style.display = "none";
-  }
+  const prevBtn = $("prev-day");
+  const nextBtn = $("next-day");
+  prevBtn.disabled = index < 0 || index + 1 >= state.reports.length;
+  nextBtn.disabled = index <= 0;
+  prevBtn.dataset.date = index >= 0 ? state.reports[index + 1]?.date || "" : "";
+  nextBtn.dataset.date = index > 0 ? state.reports[index - 1]?.date || "" : "";
 
-  // 시장 그리드
-  const grid = document.getElementById("market-grid");
-  grid.innerHTML = MARKET_KEYS.map(({ key, label }) => {
-    const q = report.market_data?.[key];
-    if (!q) return "";
-    if (q.suspect) {
-      return `
-      <div class="market-card flat" style="cursor:default">
-        <div class="market-card-label">${label}</div>
-        <div class="market-card-value">⚠️ 확인중</div>
-        <div class="market-card-change">데이터 자동 검증 보류</div>
-      </div>`;
-    }
-    const dir = dirClass(q.change);
-    const onlyInSheet = SHEET_INDICATORS.includes(key);
-    return `
-      <div class="market-card ${dir}"
-           ${onlyInSheet ? `onclick="openSheet('${key}', '${label}', '${report.date}')"` : ""}
-           style="${onlyInSheet ? "cursor:pointer" : "cursor:default"}">
-        <div class="market-card-label">${label}</div>
-        <div class="market-card-value">${q.value}</div>
-        <div class="market-card-change">${arrow(q.change)} ${q.change}</div>
-      </div>`;
-  }).join("");
-
-  // 페르소나 탭 (강세론자만 무료, 나머지는 프리미엄 잠금 표시)
-  const tabs = document.getElementById("persona-tabs");
-  tabs.innerHTML = PERSONAS.map(p => `
-    <button class="ptab ${p.key} ${p.key === currentPersona ? "active" : ""}"
-            onclick="switchPersona('${p.key}')">
-      ${p.short} ${p.label.split(" ")[1]}${p.free ? "" : " 🔒"}
-    </button>`).join("");
-
-  renderPersonaContent();
-}
-
-function switchPersona(key) {
-  currentPersona = key;
-  document.querySelectorAll(".ptab").forEach(el => {
-    el.classList.toggle("active", el.classList.contains(key));
-  });
-  renderPersonaContent();
-}
-
-function renderPersonaContent() {
-  const el = document.getElementById("persona-content");
-  const meta = PERSONAS.find(p => p.key === currentPersona);
-
-  if (meta && !meta.free) {
-    el.innerHTML = `
-      <div class="premium-blur-wrap persona-lock">
-        <div class="premium-blur-content">
-          <p class="premium-fake-line"></p>
-          <p class="premium-fake-line"></p>
-          <p class="premium-fake-line short"></p>
-        </div>
-        <div class="premium-overlay">
-          <p class="premium-overlay-text">
-            ${meta.label} 분석은 프리미엄 구독자에게만 공개됩니다.
-          </p>
-          <a href="https://t.me/a86791245" target="_blank" rel="noopener" class="premium-cta-btn">
-            프리미엄 구독하기 →
-          </a>
-        </div>
-      </div>`;
+  if (index < 0) {
+    $("detail-title").textContent = "브리핑을 찾을 수 없습니다.";
+    document.title = "브리핑을 찾을 수 없습니다 — 마켓레이더";
     return;
   }
 
-  const text = currentReport?.[currentPersona];
-  el.textContent = text || "⚠️ 이 페르소나 분석이 없습니다.";
-}
-
-// 뒤로가기
-document.getElementById("back-btn").addEventListener("click", () => {
-  document.getElementById("detail-view").classList.add("hidden");
-  document.getElementById("list-view").classList.remove("hidden");
-  window.scrollTo({ top: 0, behavior: "smooth" });
-});
-
-// ════════════════════════════════════
-// 바텀시트
-// ════════════════════════════════════
-
-const overlay = document.getElementById("sheet-overlay");
-const sheet   = document.getElementById("sheet");
-let sheetOpen = false;
-let sheetDate = null;
-
-function openSheet(key, label, date) {
-  currentSheetKey = key;
-  sheetDate = date;
-
-  // 도트 렌더
-  const dots = document.getElementById("sheet-dots");
-  dots.innerHTML = SHEET_INDICATORS.map(k => {
-    const labels = { sp500:"S&P 500", kospi:"KOSPI", kosdaq:"KOSDAQ", usd_krw:"원/달러", jpy_krw:"원/엔", us10y:"미국 10년물", wti:"WTI", gold:"금", vix:"VIX", dxy:"DXY" };
-    return `<span class="sdot ${k === key ? "active" : ""}"
-                  onclick="switchSheetIndicator('${k}', '${labels[k]}')"
-                  data-key="${k}">${labels[k]}</span>`;
-  }).join("");
-
-  // 현재 값 표시
-  updateSheetHeader(key, label);
-
-  // 기간 탭 초기화
-  document.querySelectorAll(".period-tab").forEach(t => {
-    t.classList.toggle("active", t.dataset.p === "1Y");
-  });
-
-  overlay.classList.add("visible");
-  sheet.classList.add("open");
-  sheetOpen = true;
-
-  loadSheetChart(key, "1Y");
-}
-
-function updateSheetHeader(key, label) {
-  const q = currentReport?.market_data?.[key];
-  document.getElementById("sheet-label").textContent = label;
-  if (q) {
-    document.getElementById("sheet-value").textContent = q.value;
-    const chEl = document.getElementById("sheet-change");
-    chEl.textContent = `${arrow(q.change)} ${q.change}`;
-    chEl.className = `sheet-change ${dirClass(q.change)}`;
-  } else {
-    document.getElementById("sheet-value").textContent = "—";
-    document.getElementById("sheet-change").textContent = "";
+  try {
+    const report = await fetchJSON(`${DATA}/${date}.json`);
+    if (seq !== state.detailSeq) return;      // 빠르게 다른 날짜로 이동한 경우 이전 응답 무시
+    state.detail = report;
+    renderDetail(report, entry);
+    document.title = `${cleanTitle(entry?.title || report.title) || date} — 마켓레이더`;
+  } catch (err) {
+    if (seq !== state.detailSeq) return;
+    $("detail-title").textContent = "이 날짜의 브리핑을 불러오지 못했습니다.";
   }
 }
 
-function switchSheetIndicator(key, label) {
-  currentSheetKey = key;
-  document.querySelectorAll(".sdot").forEach(d => {
-    d.classList.toggle("active", d.dataset.key === key);
+function renderDetail(report, entry) {
+  const title = cleanTitle(report.title || entry?.title);
+  if (title) {
+    $("detail-title").textContent = title;
+    document.title = `${title} — 마켓레이더`;
+  }
+
+  const source = $("detail-source");
+  if (report.source_url && !report.source_url.includes("listBoardMsg")) {
+    source.href = report.source_url;
+    source.classList.remove("hidden");
+  } else {
+    source.classList.add("hidden");
+  }
+
+  // 시장 지표 카드
+  const market = report.market_data || {};
+  $("market-grid").innerHTML = ORDER.filter((key) => market[key]).map((key) => {
+    const q = market[key];
+    if (q.suspect) {
+      return `
+        <div class="market-card flat">
+          <span class="market-label">${escapeHtml(LABELS[key])}</span>
+          <span class="market-value">확인중</span>
+          <span class="market-change flat">자동 검증 보류</span>
+        </div>`;
+    }
+    const dir = directionClass(q.change);
+    return `
+      <button type="button" class="market-card ${dir}" data-key="${key}" title="${escapeHtml(LABELS[key])} 차트 보기">
+        <span class="market-label">${escapeHtml(LABELS[key])}</span>
+        <span class="market-value">${escapeHtml(q.value)}</span>
+        <span class="market-change ${dir}">${arrow(q.change)} ${escapeHtml(q.change)}</span>
+      </button>`;
+  }).join("");
+
+  $("market-grid").querySelectorAll(".market-card[data-key]").forEach((card) => {
+    card.addEventListener("click", () => selectIndicator(card.dataset.key));
   });
-  updateSheetHeader(key, label);
-  const activePeriod = document.querySelector(".period-tab.active")?.dataset.p || "1Y";
-  loadSheetChart(key, activePeriod);
+
+  // AI 분석 (있는 경우에만 표시)
+  renderAi(report);
+
+  // 이 날의 뉴스
+  const news = report.news || [];
+  if (news.length) {
+    $("detail-news-panel").classList.remove("hidden");
+    $("detail-news").innerHTML = news.slice(0, 8).map(newsItemHTML).join("");
+  }
 }
 
-function closeSheet() {
-  overlay.classList.remove("visible");
-  sheet.classList.remove("open");
-  sheetOpen = false;
+function formatAiText(text) {
+  const lines = escapeHtml(text).split("\n");
+  const kept = [];
+  for (const raw of lines) {
+    const line = raw.trim();
+    // 마크다운 표 구분선(|---|)은 버리고, 표 행은 읽기 좋은 한 줄로 바꾼다.
+    if (line.includes("|") && /^\|?[\s:|-]*-{2,}[\s:|-]*\|?$/.test(line)) continue;
+    if (line.startsWith("|")) {
+      const cells = line.replace(/^\|/, "").replace(/\|$/, "")
+        .split("|").map((c) => c.trim()).filter(Boolean);
+      if (cells.length) { kept.push(`• ${cells.join(" — ")}`); continue; }
+    }
+    kept.push(raw);
+  }
+
+  let html = kept.join("\n");
+  html = html.replace(/^\s*&gt;\s?/gm, "");            // 인용부호(>) 제거
+  html = html.replace(/^\s*#{1,4}\s*(.+)$/gm, '<span class="subhead">$1</span>');
+  html = html.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+  html = html.replace(/^\s*(?:[-*_—]{3,}|\.{3,})\s*$/gm, "");
+  html = html.replace(/^\s*[-•]\s+/gm, "• ");
+  html = html.replace(/\n{3,}/g, "\n\n").trim();
+  // 당시 생성이 중간에 끝나 저장된 글은 말줄임표로 끊김을 표시한다.
+  const plain = html.replace(/<[^>]+>/g, "").trim();
+  if (plain && !/[.!?。…"'”’)\]}】]$/.test(plain)) html += "…";
+  return html;
 }
 
-overlay.addEventListener("click", closeSheet);
+function renderAi(report) {
+  const panel = $("ai-panel");
+  const tabs = $("persona-tabs");
+  const body = $("ai-body");
+  const badge = $("ai-badge");
 
-// 기간 탭 클릭
-document.querySelectorAll(".period-tab").forEach(btn => {
-  btn.addEventListener("click", () => {
-    document.querySelectorAll(".period-tab").forEach(t => t.classList.remove("active"));
-    btn.classList.add("active");
-    loadSheetChart(currentSheetKey, btn.dataset.p);
+  const personas = PERSONAS.filter((p) => typeof report[p.key] === "string" && report[p.key].trim());
+  const ai = report.ai && typeof report.ai.text === "string" ? report.ai : null;
+  const synthesis = typeof report.synthesis === "string" && report.synthesis.trim() ? report.synthesis : "";
+
+  if (!personas.length && !ai?.text && !synthesis) {
+    panel.classList.add("hidden");
+    return;
+  }
+
+  panel.classList.remove("hidden");
+  $("ai-title").textContent = "AI 분석";
+  tabs.innerHTML = "";
+  tabs.classList.add("hidden");
+  badge.textContent = "";
+  badge.classList.add("hidden");
+
+  if (personas.length) {
+    state.persona = state.persona && personas.some((p) => p.key === state.persona)
+      ? state.persona : personas[0].key;
+
+    tabs.classList.remove("hidden");
+    tabs.innerHTML = personas.map((p) => `
+      <button type="button" class="ptab ${p.key === state.persona ? "active" : ""}" data-persona="${p.key}">
+        ${p.icon} ${p.label}
+      </button>`).join("");
+
+    tabs.querySelectorAll(".ptab").forEach((tab) => {
+      tab.addEventListener("click", () => {
+        state.persona = tab.dataset.persona;
+        tabs.querySelectorAll(".ptab").forEach((t) => t.classList.toggle("active", t === tab));
+        fillAiBody(report);
+      });
+    });
+    fillAiBody(report);
+    badge.textContent = "생성형 AI";
+    badge.classList.remove("hidden");
+  } else if (ai?.text) {
+    body.innerHTML = formatAiText(ai.text)
+      + (synthesis ? `<span class="subhead">종합 결론</span>${formatAiText(synthesis)}` : "");
+    badge.textContent = [ai.provider, ai.model].filter(Boolean).join(" · ");
+    badge.classList.remove("hidden");
+  }
+}
+
+function fillAiBody(report) {
+  const body = $("ai-body");
+  const text = report[state.persona] || "";
+  const synthesis = typeof report.synthesis === "string" ? report.synthesis : "";
+  body.innerHTML = formatAiText(text)
+    + (synthesis ? `<span class="subhead">종합 결론</span>${formatAiText(synthesis)}` : "");
+}
+
+/* ── 이벤트 ───────────────────────────────────────────── */
+
+function wireEvents() {
+  window.addEventListener("hashchange", handleRoute);
+
+  $("period-tabs").querySelectorAll(".period-tab").forEach((tab) => {
+    tab.addEventListener("click", () => {
+      ChartPanel.show(ChartPanel.current.key, tab.dataset.period);
+    });
   });
-});
 
-// 스와이프로 닫기
-let touchStartY = 0;
-sheet.addEventListener("touchstart", e => { touchStartY = e.touches[0].clientY; }, { passive: true });
-sheet.addEventListener("touchend", e => {
-  if (e.changedTouches[0].clientY - touchStartY > 80) closeSheet();
-}, { passive: true });
+  $("back-btn").addEventListener("click", () => { location.hash = "#/"; });
 
-// ════════════════════════════════════
-// HTML 이스케이프
-// ════════════════════════════════════
+  $("load-more").addEventListener("click", renderArchive);
 
-function escapeHtml(str) {
-  return str.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+  $("prev-day").addEventListener("click", (event) => {
+    const date = event.currentTarget.dataset.date;
+    if (date) location.hash = `#/d/${date}`;
+  });
+  $("next-day").addEventListener("click", (event) => {
+    const date = event.currentTarget.dataset.date;
+    if (date) location.hash = `#/d/${date}`;
+  });
 }
-
-// ════════════════════════════════════
-// 초기화
-// ════════════════════════════════════
-
-loadReports();

@@ -1,9 +1,1 @@
-streamlit==1.45.1
-yfinance==0.2.54
-pandas==2.2.3
-plotly==6.1.1
-anthropic==0.52.0
-requests==2.32.3
-python-dotenv==1.1.0
-beautifulsoup4==4.12.3
-lxml==5.2.2
+# 표준 라이브러리만 사용합니다. 설치할 외부 패키지가 없습니다.

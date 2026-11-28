@@ -1,697 +1,727 @@
+#!/usr/bin/env python3
 """
-마켓레이더 - 글로벌 시장 브리핑 웹사이트 데이터 생성 & Vercel 자동 배포
-매일 07:30 Windows 작업 스케줄러에 의해 실행됨
+마켓레이더 v2 — 데이터 수집 & 사이트 데이터 생성
 
-사이트 URL : https://market-radar-phi.vercel.app/
-GitHub    : https://github.com/Jeong-Taeyang/market-radar
+기존 market-radar(1세대)의 daily_build.py + telegram_report.py 를 통합한 무료 버전입니다.
+표준 라이브러리만으로 동작하므로 별도 패키지 설치가 필요 없습니다.
 
-파이프라인:
-  1. KCIF 국제금융속보 스크래핑
-  2. Yahoo Finance API 시세 수집 + historical JSON 누적
-  3. Claude API 4 페르소나 분석 생성 (강세론자/약세론자/퀀트/버핏)
-  4. public/data/ JSON 파일 저장
-  5. git add/commit/push → Vercel 자동 배포
+수집 항목
+  1. KCIF 국제금융속보 (제목 + 원문 링크)  — 실패해도 나머지는 계속 진행
+  2. 공개 RSS 뉴스 (연합뉴스 경제 / 매일경제 증권 / 구글뉴스 / WSJ Markets)
+  3. 시세 15종 (미국 7 · 한국 4 · 자산 3 + 원/엔) — Yahoo Finance Chart API + 네이버금융
+  4. 5년 히스토리(차트용) 누적
+
+출력 (public/data/)
+  summary.json      상단 요약 (그룹별 시세)
+  news.json         주요 뉴스
+  YYYY-MM-DD.json   일별 브리핑 (AI 분석은 키가 있을 때만)
+  reports.json      일별 브리핑 목록
+  historical/*.json 차트용 시계열
+
+사용법
+  python daily_build.py                       # 수집 + 데이터 생성 (AI는 키 있을 때만)
+  python daily_build.py --no-ai               # AI 생략
+  python daily_build.py --snapshot-only       # 요약/뉴스만 갱신 (일별 리포트는 건드리지 않음)
+  python daily_build.py --news-only           # 뉴스 소스 동작 테스트
+  python daily_build.py --backfill-history    # 없는 지표의 5년 히스토리 생성
+  python daily_build.py --date 2026-11-27     # 날짜 강제 지정
+  python daily_build.py --deploy              # git add/commit/push (기본은 비활성)
+
+AI 분석 (선택)
+  환경변수 중 하나만 있으면 자동으로 붙습니다.
+    GEMINI_API_KEY     (기본 모델 gemini-2.5-flash)
+    OPENAI_API_KEY     (기본 모델 gpt-4o-mini)
+    ANTHROPIC_API_KEY  (기본 모델 claude-sonnet-4-5)
+  AI_PROVIDER / AI_MODEL 로 직접 지정할 수도 있습니다.
+  키가 없거나 호출이 실패하면 AI 섹션은 아예 만들지 않습니다(사이트에 오류 문구 없음).
 """
 
-import os
-import sys
+from __future__ import annotations
+
+import argparse
 import json
-import ssl
+import os
 import re
+import ssl
 import subprocess
-import urllib3
-from datetime import datetime
+import sys
+import time
+import urllib.parse
+import urllib.request
+from datetime import date as date_cls, datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+from html.parser import HTMLParser
 from pathlib import Path
+from xml.etree import ElementTree as ET
 
-import requests
-import yfinance as yf
-from bs4 import BeautifulSoup
-from dotenv import load_dotenv
-from zoneinfo import ZoneInfo
-import anthropic
+KST = timezone(timedelta(hours=9))   # 한국 표준시(서머타임 없음) — Windows에서도 tzdata 불필요
+ROOT = Path(__file__).resolve().parent
+DATA_DIR = ROOT / "public" / "data"
+HIST_DIR = DATA_DIR / "historical"
 
-# ── 초기화 ────────────────────────────────────────────────────────
-urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
-ssl._create_default_https_context = ssl._create_unverified_context
+UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+      "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 
-load_dotenv()
+# 사이트/데이터에 남기지 않아야 하는 문자열은 저장소에 쓰지 않는다.
+# 검수는 `.forbidden`(git 제외) 또는 FORBIDDEN_TERMS 환경변수로 수행한다 — tools/check_forbidden.py 참고.
 
-# GitHub Actions 등 클라우드 러너는 기본 시간대가 UTC라, 반드시 한국시간(KST)을
-# 명시해야 주말 스킵/날짜 스탬프가 로컬 PC(KST)에서 돌릴 때와 동일하게 동작함.
-KST = ZoneInfo("Asia/Seoul")
-
-def now_kst() -> datetime:
-    return datetime.now(KST)
-
-PROJECT_ROOT = Path(__file__).parent
-DATA_DIR     = PROJECT_ROOT / "public" / "data"
-HIST_DIR     = DATA_DIR / "historical"
-
-API_KEY    = os.getenv("ANTHROPIC_API_KEY", "")
-BOT_TOKEN  = os.getenv("TELEGRAM_BOT_TOKEN", "")
-CHAT_ID    = os.getenv("TELEGRAM_CHAT_ID", "")
-
-HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-                  "(KHTML, like Gecko) Chrome/124.0 Safari/537.36",
-    "Accept-Language": "ko-KR,ko;q=0.9,en;q=0.8",
-    "Referer": "https://www.kcif.or.kr/",
-}
-
-# ── 시세 종목 ─────────────────────────────────────────────────────
+# ── 시세 정의 ─────────────────────────────────────────────────────
+# source: yahoo | naver_index | naver_fx
 TICKERS = {
-    "sp500":   {"sym": "^GSPC",    "label": "S&P 500",    "prefix": "",  "decimals": 1},
-    "kospi":   {"sym": "^KS11",    "label": "KOSPI",       "prefix": "",  "decimals": 2},
-    "kosdaq":  {"sym": "^KQ11",    "label": "KOSDAQ",      "prefix": "",  "decimals": 2},
-    "usd_krw": {"sym": "USDKRW=X", "label": "원/달러",    "prefix": "₩", "decimals": 1},
-    "wti":     {"sym": "CL=F",     "label": "WTI",         "prefix": "$", "decimals": 2},
-    "gold":    {"sym": "GC=F",     "label": "금",           "prefix": "$", "decimals": 1},
-    "vix":     {"sym": "^VIX",     "label": "VIX",         "prefix": "",  "decimals": 2},
-    "dxy":     {"sym": "DX-Y.NYB", "label": "달러인덱스",  "prefix": "",  "decimals": 2},
-    "us10y":   {"sym": "^TNX",     "label": "미국 10년물",  "prefix": "",  "decimals": 3},
-    "eurusd":  {"sym": "EURUSD=X", "label": "EUR/USD",     "prefix": "",  "decimals": 4},
-    "usdjpy":  {"sym": "USDJPY=X", "label": "USD/JPY",     "prefix": "",  "decimals": 2},
-    # sym=None: 야후 심볼 없이 네이버 은행 고시환율(FX_JPYKRW, NAVER_EXCHANGE_MAP)만
-    # 사용. 5년치 히스토리 초기화는 usd_krw/usdjpy 히스토리 교차계산으로 대체
-    # (_init_historical 참고). 100엔당 원화 기준(통상적인 한국 표기).
-    "jpy_krw": {"sym": None,       "label": "원/엔(100엔)", "prefix": "₩", "decimals": 1},
+    "sp500":   {"label": "S&P 500",      "group": "us",    "source": "yahoo", "sym": "^GSPC",    "prefix": "",  "decimals": 1, "limit": 7},
+    "nasdaq":  {"label": "나스닥",        "group": "us",    "source": "yahoo", "sym": "^IXIC",    "prefix": "",  "decimals": 1, "limit": 8},
+    "dow":     {"label": "다우존스",      "group": "us",    "source": "yahoo", "sym": "^DJI",     "prefix": "",  "decimals": 1, "limit": 7},
+    "vix":     {"label": "VIX",          "group": "us",    "source": "yahoo", "sym": "^VIX",     "prefix": "",  "decimals": 2, "limit": 50},
+    "dxy":     {"label": "달러인덱스",     "group": "us",    "source": "yahoo", "sym": "DX-Y.NYB", "prefix": "",  "decimals": 2, "limit": 3},
+    "us10y":   {"label": "미국 10년물",    "group": "us",    "source": "yahoo", "sym": "^TNX",     "prefix": "",  "decimals": 3, "limit": 15},
+    "usdjpy":  {"label": "USD/JPY",      "group": "us",    "source": "yahoo", "sym": "USDJPY=X", "prefix": "",  "decimals": 2, "limit": 4},
+    "kospi":   {"label": "KOSPI",        "group": "kr",    "source": "naver_index", "code": "KOSPI",  "prefix": "",  "decimals": 2},
+    "kosdaq":  {"label": "KOSDAQ",       "group": "kr",    "source": "naver_index", "code": "KOSDAQ", "prefix": "",  "decimals": 2},
+    "usd_krw": {"label": "원/달러",       "group": "kr",    "source": "yahoo", "sym": "USDKRW=X", "prefix": "₩", "decimals": 1, "limit": 5},
+    "jpy_krw": {"label": "원/엔(100엔)",   "group": "kr",    "source": "naver_fx", "code": "FX_JPYKRW", "prefix": "₩", "decimals": 1},
+    "gold":    {"label": "금",            "group": "asset", "source": "yahoo", "sym": "GC=F",      "prefix": "$", "decimals": 1, "limit": 8},
+    "wti":     {"label": "WTI 원유",      "group": "asset", "source": "yahoo", "sym": "CL=F",      "prefix": "$", "decimals": 2, "limit": 12},
+    "btc":     {"label": "비트코인",       "group": "asset", "source": "yahoo", "sym": "BTC-USD",  "prefix": "$", "decimals": 0, "limit": 20},
 }
 
-# ── 데이터 안전장치 ───────────────────────────────────────────────
-# 하루 등락폭이 이 값을 넘으면 데이터 소스 지연/오류로 의심하고
-# 사이트에 그 숫자를 그대로 게시하지 않는다.
-# (근거: ^KS11/^KQ11에서 전일과 완전히 동일한 값이 이틀 연속 나온 뒤
-#  나중에 -10% 안팎으로 몰아서 튀는 현상이 실제로 발견됨. 미국 지수는
-#  동일 기간 정상 범위였음 — 한국 지수 데이터 소스 자체의 지연/재사용 이슈로 추정)
-SANITY_MAX_PCT = {
-    "sp500": 7, "kospi": 8, "kosdaq": 10, "usd_krw": 5, "wti": 12, "gold": 8,
-    "vix": 50, "dxy": 3, "us10y": 15, "eurusd": 4, "usdjpy": 4,
-}
+GROUPS = [
+    {"key": "us",    "label": "미국", "icon": "🇺🇸",
+     "items": ["sp500", "nasdaq", "dow", "vix", "dxy", "us10y", "usdjpy"]},
+    {"key": "kr",    "label": "한국", "icon": "🇰🇷",
+     "items": ["kospi", "kosdaq", "usd_krw", "jpy_krw"]},
+    {"key": "asset", "label": "자산", "icon": "🏦",
+     "items": ["gold", "wti", "btc"]},
+]
+
 DEFAULT_MAX_PCT = 10
 
-# 한국 지수는 야후(^KS11/^KQ11)보다 네이버금융 실시간 API가 더 신뢰도가 높음
-# (야후에서 전일과 완전히 동일한 값이 반복되다 나중에 몰아서 튀는
-# 현상이 실제 발견됨 — 네이버는 거래소 실시간 시세를 직접 반영)
-NAVER_INDEX_MAP = {"kospi": "KOSPI", "kosdaq": "KOSDAQ"}
-# 원/엔(100엔)은 은행 고시환율을 네이버가 직접 제공 — 원/달러÷USD/JPY 파생
-# 계산보다 이쪽이 정확함(finance.naver.com/marketindex/ 확인).
-NAVER_EXCHANGE_MAP = {"jpy_krw": "FX_JPYKRW"}
+def _gnews(query: str) -> str:
+    return ("https://news.google.com/rss/search?q=" + urllib.parse.quote(query)
+            + "&hl=ko&gl=KR&ceid=KR:ko")
 
-# ── AI 페르소나 ───────────────────────────────────────────────────
-PERSONAS = {
-    "bull": {
-        "name": "🐂 강세론자",
-        "system": (
-            "당신은 낙관적인 강세론자 투자 분석가입니다. "
-            "시장의 긍정적 신호, 상승 모멘텀, 투자 기회를 부각하는 관점에서 분석합니다. "
-            "리스크보다 기회를 강조하고 장기 성장 스토리를 지지하는 논거를 제시합니다."
-        ),
-    },
-    "bear": {
-        "name": "🦉 신중론자",
-        "system": (
-            "당신은 신중론자 투자 분석가입니다. "
-            "시장의 과열 신호, 하방 리스크, 잠재적 위험 요인을 중심으로 분석합니다. "
-            "낙관론에 경고를 보내고 방어적 포지션의 근거를 제시합니다. "
-            "비관이 아니라 신중함이 목적이므로, 단정적인 공포 조장보다는 "
-            "'무엇을 확인하기 전까지는 주의가 필요하다'는 톤을 유지합니다."
-        ),
-    },
-    "quant": {
-        "name": "📐 퀀트",
-        "system": (
-            "당신은 데이터 기반 퀀트 애널리스트입니다. "
-            "숫자, 통계, 지표 간 상관관계를 중심으로 분석합니다. "
-            "VIX 레벨, 모멘텀, 기술적 레벨, 변동성 패턴 등 계량적 관점에서 설명합니다. "
-            "감정이 아닌 데이터로만 말합니다."
-        ),
-    },
-    "buffett": {
-        "name": "🎩 워런 버핏",
-        "system": (
-            "당신은 워런 버핏의 가치투자 철학을 따르는 장기 투자자입니다. "
-            "'다른 사람이 탐욕스러울 때 두려워하고, 두려워할 때 탐욕스러워라'는 관점으로 분석합니다. "
-            "단기 변동보다 기업 펀더멘털, 내재가치, 장기 성장성에 집중합니다. "
-            "복잡한 금융 용어보다 쉽고 통찰 있는 언어를 사용합니다."
-        ),
-    },
-}
 
-# 무료: 강세론자 1개만 전체 공개. 유료: 나머지 3개 + 종합결론 + 히스토리 백분위.
-FREE_PERSONA_KEY = "bull"
-PREMIUM_PERSONA_KEYS = ["bear", "quant", "buffett"]
-
-# ════════════════════════════════════════════════════════════════
-# 1. KCIF 국제금융속보 스크래핑
-# ════════════════════════════════════════════════════════════════
+# 실제 응답을 확인한 소스만 넣는다 (2026-11 확인).
+# - 연합뉴스 마켓: 증시·금리·유가·환율 기사만 올라오는 피드 (가장 안정적)
+# - 구글뉴스 검색: 국내 언론사 기사를 주제별로 묶어서 받음
+# - 매일경제 전체 피드·WSJ 마켓 피드는 잡기사/오래된 기사가 섞여 제외
+RSS_SOURCES = [
+    {"name": "연합뉴스", "url": "https://www.yna.co.kr/rss/market.xml", "limit": 5},
+    {"name": "구글뉴스", "url": _gnews("코스피 OR 코스닥"), "limit": 3},
+    {"name": "구글뉴스", "url": _gnews("미국 증시 OR 나스닥"), "limit": 3},
+    {"name": "구글뉴스", "url": _gnews("환율 OR 국제유가 OR 금값"), "limit": 2},
+]
 
 KCIF_LIST = "https://www.kcif.or.kr/front/board/listBoardMsg.do?boardId=73"
 KCIF_BASE = "https://www.kcif.or.kr"
 
+# 뉴스 편집 원칙: 통신사·신문사 피드만 쓰고, 클릭 유도형 집계 채널은 제외한다.
+EXCLUDED_SOURCES = {"네이버페이 머니스토리", "뉴닉"}
+# 연예·사회성 기사처럼 시장과 무관한 제목은 걸러낸다.
+NEGATIVE_KEYWORDS = ["눈물", "생방", "연예", "아이돌", "드라마", "예능", "수능", "육아",
+                     "다이어트", "몰카", "성범죄", "화장실", "부고"]
 
-def scrape_kcif() -> dict:
-    today = now_kst()
-    date_patterns = [
-        f"[{today.month}.{today.day:02d}]",
-        f"[{today.month}.{today.day}]",
-        f"{today.month}.{today.day:02d}",
-        f"{today.month}.{today.day}",
-    ]
+_SSL_CTX = ssl.create_default_context()
+_SSL_CTX.check_hostname = False
+_SSL_CTX.verify_mode = ssl.CERT_NONE
 
+
+# ════════════════════════════════════════════════════════════════
+# 공통 유틸
+# ════════════════════════════════════════════════════════════════
+
+def now_kst() -> datetime:
+    return datetime.now(KST)
+
+
+def http_get(url: str, timeout: int = 20, headers: dict | None = None) -> bytes:
+    hdrs = {"User-Agent": UA, "Accept-Language": "ko-KR,ko;q=0.9,en;q=0.8"}
+    if headers:
+        hdrs.update(headers)
+    req = urllib.request.Request(url, headers=hdrs)
+    with urllib.request.urlopen(req, timeout=timeout, context=_SSL_CTX) as resp:
+        return resp.read()
+
+
+def http_post_json(url: str, payload: dict, headers: dict | None = None, timeout: int = 90) -> dict:
+    body = json.dumps(payload).encode("utf-8")
+    hdrs = {"Content-Type": "application/json", "User-Agent": UA}
+    if headers:
+        hdrs.update(headers)
+    req = urllib.request.Request(url, data=body, headers=hdrs, method="POST")
+    with urllib.request.urlopen(req, timeout=timeout, context=_SSL_CTX) as resp:
+        return json.loads(resp.read().decode("utf-8", "replace"))
+
+
+def load_json(path: Path, default=None):
     try:
-        resp = requests.get(KCIF_LIST, headers=HEADERS, verify=False, timeout=20)
-        resp.raise_for_status()
-        soup = BeautifulSoup(resp.content, "lxml")
-
-        # reportView 링크 탐색
-        links = soup.find_all("a", href=re.compile(r"reportView\?rpt_no=\d+"))
-        target = None
-        for link in links:
-            text = link.get_text(separator=" ", strip=True)
-            for pat in date_patterns:
-                if pat in text:
-                    target = link
-                    break
-            if target:
-                break
-
-        # 오늘 날짜 없으면 최신 링크 사용
-        if not target and links:
-            print("  오늘 날짜 속보 없음 → 최신 링크 사용")
-            target = links[0]
-
-        if not target:
-            return _kcif_fallback()
-
-        # 링크 텍스트에서 제목 추출 (가장 신뢰할 수 있는 소스)
-        raw_text = target.get_text(separator=" ", strip=True)
-        # 날짜 접미사 제거, 카테고리 태그 제거
-        link_title = re.sub(r'\s*\d{1,2}\.\d{2}\s*$', '', raw_text)
-        link_title = re.sub(r'^\s*\|[^|]+\|\s*', '', link_title).strip()
-
-        href = target.get("href", "")
-        url = href if href.startswith("http") else KCIF_BASE + href
-        return _fetch_detail(url, prefill_title=link_title)
-
-    except Exception as e:
-        print(f"  KCIF 목록 스크래핑 실패: {e}")
-        return _kcif_fallback()
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return default
 
 
-def _fetch_detail(url: str, prefill_title: str = "") -> dict:
-    try:
-        resp = requests.get(url, headers=HEADERS, verify=False, timeout=20)
-        resp.encoding = "utf-8"
-        soup = BeautifulSoup(resp.content, "lxml")
+def save_json(path: Path, obj) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(obj, f, ensure_ascii=False, indent=2)
 
-        # 제목: 링크 텍스트에서 미리 추출한 값 우선 사용
-        title = prefill_title
-        if not title:
-            for sel in ["h1.tit", "h2.tit", ".view_tit", ".subject", "h1", "h2"]:
-                el = soup.select_one(sel)
-                if el:
-                    t = el.get_text(strip=True)
-                    if len(t) > 10 and "주요뉴스" not in t:
-                        title = t
-                        break
 
-        # 본문 추출
-        body = ""
-        candidates = [
-            soup.select_one(".view_cont"),
-            soup.select_one(".board_cont"),
-            soup.select_one(".content_area"),
-            soup.select_one("#content"),
-            soup.select_one(".bbs_view"),
-        ]
-        for c in candidates:
-            if c:
-                t = c.get_text(separator="\n", strip=True)
-                if len(t) > 200:
-                    body = t
-                    break
+def fmt_value(v: float, prefix: str, decimals: int) -> str:
+    return f"{prefix}{v:,.{decimals}f}"
 
-        # 전체 텍스트에서 주요뉴스 섹션 추출 (fallback)
-        if not body:
-            all_lines = [l.strip() for l in soup.get_text("\n").split("\n") if l.strip()]
+
+# ════════════════════════════════════════════════════════════════
+# 1. 시세
+# ════════════════════════════════════════════════════════════════
+
+def _yahoo_result(sym: str, range_: str = "5d") -> dict:
+    """Yahoo Finance Chart API. query2 → query1 순으로 재시도."""
+    last_err = None
+    for host in ("query2.finance.yahoo.com", "query1.finance.yahoo.com"):
+        url = (f"https://{host}/v8/finance/chart/{urllib.parse.quote(sym, safe='')}"
+               f"?interval=1d&range={range_}")
+        for _ in range(2):
             try:
-                s = next(i for i, l in enumerate(all_lines) if "주요뉴스" in l or "주요 뉴스" in l)
-                e = next(
-                    (i for i, l in enumerate(all_lines[s+1:], s+1)
-                     if any(k in l for k in ["국제금융시장", "자료:", "※", "문의처"])),
-                    s + 25,
-                )
-                body = "\n".join(all_lines[s:e])
-            except StopIteration:
-                body = "\n".join(all_lines[:30])
-
-        if not title and body:
-            title = body.split("\n")[0][:120]
-
-        print(f"  KCIF 속보: {title[:60]}...")
-        return {"title": title, "body": body, "url": url, "success": True}
-
-    except Exception as e:
-        print(f"  KCIF 상세 스크래핑 실패: {e}")
-        return _kcif_fallback()
+                data = json.loads(http_get(url, timeout=25))
+                return data["chart"]["result"][0]
+            except Exception as e:  # 429/네트워크/일시 오류
+                last_err = e
+                time.sleep(1.2)
+    raise RuntimeError(f"Yahoo 조회 실패({sym}): {last_err}")
 
 
-def _kcif_fallback() -> dict:
-    return {
-        "title": now_kst().strftime("%Y년 %m월 %d일 글로벌 시장 브리핑"),
-        "body": "",
-        "url": KCIF_LIST,
-        "success": False,
-    }
-
-
-# ════════════════════════════════════════════════════════════════
-# 2. 시세 수집 + historical JSON 업데이트
-# ════════════════════════════════════════════════════════════════
-
-def _naver_index_quote(item_code: str) -> dict | None:
-    """네이버금융 실시간 지수 API (KOSPI/KOSDAQ 전용).
-    한국 지수는 야후보다 이 소스가 더 신뢰도 높음."""
+def fetch_yahoo_quote(sym: str) -> dict | None:
     try:
-        url = f"https://polling.finance.naver.com/api/realtime/domestic/index/{item_code}"
-        resp = requests.get(
-            url,
-            headers={"User-Agent": "Mozilla/5.0", "Referer": "https://finance.naver.com/"},
-            verify=False, timeout=15,
-        )
-        d = resp.json()["datas"][0]
-        value = float(d["closePriceRaw"])
-        pct   = abs(float(d["fluctuationsRatioRaw"]))
-        direction = d.get("compareToPreviousPrice", {}).get("text", "")
-        if "하락" in direction or "하한" in direction:
-            pct = -pct
-        return {"value": value, "pct": pct}
+        res = _yahoo_result(sym, "5d")
+        meta = res.get("meta", {})
+        price = meta.get("regularMarketPrice")
+        pct = meta.get("regularMarketChangePercent")
+        if price is None or pct is None:
+            closes = [c for c in res["indicators"]["quote"][0]["close"] if c is not None]
+            if len(closes) < 2:
+                return None
+            prev, price = closes[-2], closes[-1]
+            pct = (price - prev) / prev * 100 if prev else 0.0
+        return {"value": float(price), "pct": float(pct)}
     except Exception as e:
-        print(f"  네이버금융 조회 실패({item_code}): {e}")
+        print(f"    · 야후 조회 실패({sym}): {e}")
         return None
 
 
-def _naver_exchange_quote(code: str) -> dict | None:
-    """네이버금융 환율 API (원/엔 등 은행 고시환율 전용, api.stock.naver.com).
-    KOSPI/KOSDAQ의 index API와는 다른 응답 구조라 별도 함수로 분리."""
+def fetch_naver_index(code: str) -> dict | None:
+    try:
+        url = f"https://polling.finance.naver.com/api/realtime/domestic/index/{code}"
+        d = json.loads(http_get(url, timeout=15, headers={"Referer": "https://finance.naver.com/"}))["datas"][0]
+        value = float(d["closePriceRaw"])
+        pct = abs(float(d["fluctuationsRatioRaw"]))
+        if "하락" in d.get("compareToPreviousPrice", {}).get("text", ""):
+            pct = -pct
+        return {"value": value, "pct": pct}
+    except Exception as e:
+        print(f"    · 네이버 지수 조회 실패({code}): {e}")
+        return None
+
+
+def fetch_naver_fx(code: str) -> dict | None:
     try:
         url = f"https://api.stock.naver.com/marketindex/exchange/{code}"
-        resp = requests.get(
-            url,
-            headers={"User-Agent": "Mozilla/5.0", "Referer": "https://finance.naver.com/marketindex/"},
-            verify=False, timeout=15,
-        )
-        d = resp.json()["exchangeInfo"]
+        d = json.loads(http_get(url, timeout=15,
+                                headers={"Referer": "https://finance.naver.com/marketindex/"}))["exchangeInfo"]
         value = float(d["closePrice"].replace(",", ""))
-        pct   = abs(float(d["fluctuationsRatio"]))
+        pct = abs(float(d["fluctuationsRatio"]))
         if "하락" in d.get("fluctuationsType", {}).get("text", ""):
             pct = -pct
         return {"value": value, "pct": pct}
     except Exception as e:
-        print(f"  네이버금융 환율 조회 실패({code}): {e}")
+        print(f"    · 네이버 환율 조회 실패({code}): {e}")
         return None
 
 
-def _yahoo_quote(sym: str) -> dict | None:
-    """Yahoo Finance Chart API를 requests(verify=False)로 직접 호출."""
-    import time as _time
-    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}"
-    params = {"interval": "1d", "range": "5d"}
-    for attempt in range(2):
-        try:
-            resp = requests.get(url, params=params, headers=HEADERS,
-                                verify=False, timeout=15)
-            data = resp.json()
-            closes = data["chart"]["result"][0]["indicators"]["quote"][0]["close"]
-            closes = [c for c in closes if c is not None]
-            if len(closes) < 2:
-                return None
-            prev = closes[-2]
-            last = closes[-1]
-            pct  = (last - prev) / prev * 100 if prev else 0
-            return {"value": last, "pct": pct}
-        except Exception:
-            if attempt == 0:
-                _time.sleep(1)
-    return None
-
-
-def _yahoo_history(sym: str, period: str = "5y") -> list[dict]:
-    """Yahoo Finance Chart API로 히스토리컬 데이터 수집."""
-    import time as _time
-    range_map = {"5y": "5y", "10y": "10y", "max": "max"}
-    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}"
-    params = {"interval": "1d", "range": range_map.get(period, "5y")}
-    for attempt in range(2):
-        try:
-            resp = requests.get(url, params=params, headers=HEADERS,
-                                verify=False, timeout=30)
-            data = resp.json()
-            result = data["chart"]["result"][0]
-            timestamps = result["timestamp"]
-            closes     = result["indicators"]["quote"][0]["close"]
-            rows = []
-            for ts, c in zip(timestamps, closes):
-                if c is None:
-                    continue
-                from datetime import date as _date
-                d = _date.fromtimestamp(ts).isoformat()
-                rows.append({"d": d, "v": c})
-            return rows
-        except Exception:
-            if attempt == 0:
-                _time.sleep(1)
-    return []
-
-
-def fetch_market_data() -> dict:
-    print("  시세 수집 중 (KOSPI/KOSDAQ/원엔: 네이버금융 / 그 외: Yahoo Finance 직접 호출)...")
-    import time as _time
-    quotes = {}
+def fetch_quotes() -> dict:
+    print("  시세 수집 중…")
+    quotes: dict[str, dict] = {}
     for key, cfg in TICKERS.items():
-        is_naver = key in NAVER_INDEX_MAP or key in NAVER_EXCHANGE_MAP
-        if key in NAVER_INDEX_MAP:
-            q = _naver_index_quote(NAVER_INDEX_MAP[key])
-        elif key in NAVER_EXCHANGE_MAP:
-            q = _naver_exchange_quote(NAVER_EXCHANGE_MAP[key])
+        src = cfg["source"]
+        if src == "naver_index":
+            q = fetch_naver_index(cfg["code"])
+        elif src == "naver_fx":
+            q = fetch_naver_fx(cfg["code"])
         else:
-            q = _yahoo_quote(cfg["sym"])
-        if q:
-            d    = cfg["decimals"]
-            sign = "+" if q["pct"] >= 0 else ""
-            if is_naver:
-                # 네이버(KOSPI/KOSDAQ/원엔)는 거래소·은행 고시 시세를 직접 반영이라
-                # 등락폭이 커도 실제 시세일 수 있음 — 값 자체 유효성만 체크.
-                # "전일과 완전히 동일한 값" 검증은 아래 update_historical()에서 수행.
-                suspect = q["value"] <= 0
-            else:
-                limit   = SANITY_MAX_PCT.get(key, DEFAULT_MAX_PCT)
-                suspect = abs(q["pct"]) > limit
-                if suspect:
-                    print(f"  ⚠️ 데이터 이상 감지: {key} 등락률 {sign}{q['pct']:.2f}% (기준 ±{limit}% 초과)")
-            quotes[key] = {
-                "value":   f"{q['value']:,.{d}f}",
-                "change":  f"{sign}{q['pct']:.2f}%",
-                "_raw":    q["value"],
-                "_pct":    q["pct"],
-                "_suspect": suspect,
-            }
-        _time.sleep(0.3)   # rate limit 방지
+            q = fetch_yahoo_quote(cfg["sym"])
+        time.sleep(0.25)
+
+        if not q:
+            continue
+
+        # 데이터 안전장치: 비정상 등락폭은 "확인중"으로 내려보낸다.
+        if src == "yahoo":
+            limit = cfg.get("limit", DEFAULT_MAX_PCT)
+            suspect = abs(q["pct"]) > limit
+            if suspect:
+                print(f"    ⚠️ {key} 등락률 {q['pct']:+.2f}% (기준 ±{limit}% 초과) — 확인중 처리")
+        else:
+            suspect = q["value"] <= 0
+
+        sign = "+" if q["pct"] >= 0 else ""
+        quotes[key] = {
+            "value": fmt_value(q["value"], cfg["prefix"], cfg["decimals"]),
+            "change": f"{sign}{q['pct']:.2f}%",
+            "_raw": q["value"],
+            "_pct": q["pct"],
+            "_suspect": suspect,
+        }
+    print(f"  수집 완료: {len(quotes)}/{len(TICKERS)}종목")
     return quotes
 
 
-def _init_historical(key: str, cfg: dict) -> dict:
-    print(f"    {key} 5년치 초기화 중...")
-    data = {
-        "key": key, "label": cfg["label"],
-        "prefix": cfg["prefix"], "decimals": cfg["decimals"],
-        "updated": "", "data": [],
-    }
-    if key == "jpy_krw":
-        # 원/엔은 야후에 신뢰할 만한 장기 히스토리 소스가 없어, 이미 쌓여있는
-        # usd_krw·usdjpy 히스토리를 같은 날짜끼리 교차 계산해 초기화한다.
-        krw_hist_path = HIST_DIR / "usd_krw.json"
-        jpy_hist_path = HIST_DIR / "usdjpy.json"
-        if krw_hist_path.exists() and jpy_hist_path.exists():
-            with open(krw_hist_path, encoding="utf-8") as f:
-                krw_hist = {r["d"]: r["v"] for r in json.load(f)["data"]}
-            with open(jpy_hist_path, encoding="utf-8") as f:
-                jpy_hist = {r["d"]: r["v"] for r in json.load(f)["data"]}
-            for d in sorted(set(krw_hist) & set(jpy_hist)):
-                if jpy_hist[d] == 0:
-                    continue
-                v = round(krw_hist[d] / jpy_hist[d] * 100, cfg["decimals"])
-                data["data"].append({"d": d, "v": v})
-            print(f"    {key}: {len(data['data'])}일치 교차 계산 완료")
-        else:
-            print(f"    {key} 초기화 실패 — usd_krw/usdjpy 히스토리가 아직 없음")
-        return data
+# ════════════════════════════════════════════════════════════════
+# 2. 히스토리(차트) 누적
+# ════════════════════════════════════════════════════════════════
 
-    rows = _yahoo_history(cfg["sym"], "5y")
-    if rows:
-        data["data"] = [{"d": r["d"], "v": round(r["v"], cfg["decimals"])} for r in rows]
-        print(f"    {key}: {len(data['data'])}일치 수집 완료")
-    else:
-        print(f"    {key} 초기화 실패")
-    return data
+def fetch_yahoo_history(sym: str, decimals: int, years: str = "5y") -> list[dict]:
+    res = _yahoo_result(sym, years)
+    ts = res.get("timestamp") or []
+    closes = res["indicators"]["quote"][0].get("close") or []
+    rows: dict[str, float] = {}
+    for t, c in zip(ts, closes):
+        if c is None:
+            continue
+        d = datetime.fromtimestamp(t, timezone.utc).date().isoformat()
+        rows[d] = round(float(c), decimals)
+    return [{"d": d, "v": v} for d, v in sorted(rows.items())]
 
 
-def update_historical(date: str, quotes: dict):
+def _hist_path(key: str) -> Path:
+    return HIST_DIR / f"{key}.json"
+
+
+def history_skeleton(key: str) -> dict:
+    cfg = TICKERS[key]
+    return {"key": key, "label": cfg["label"], "prefix": cfg["prefix"],
+            "decimals": cfg["decimals"], "updated": "", "data": []}
+
+
+def backfill_history(keys: list[str] | None = None) -> None:
+    """없는 지표의 5년 히스토리를 생성한다."""
     HIST_DIR.mkdir(parents=True, exist_ok=True)
-    for key, cfg in TICKERS.items():
-        if key not in quotes:
-            continue
-        path = HIST_DIR / f"{key}.json"
+    for key in keys or list(TICKERS):
+        path = _hist_path(key)
         if path.exists():
-            with open(path, encoding="utf-8") as f:
-                data = json.load(f)
-        else:
-            data = _init_historical(key, cfg)
-
-        raw_val  = round(quotes[key]["_raw"], cfg["decimals"])
-        existing = {e["d"]: i for i, e in enumerate(data["data"])}
-
-        # 전일과 완전히 동일한 값이면(활발히 거래되는 지수·환율에서 통계적으로
-        # 거의 불가능) 데이터 소스가 갱신되지 않은 것으로 의심 — 의심 처리.
-        if data["data"] and date not in existing:
-            last_val = data["data"][-1]["v"]
-            if raw_val == last_val:
-                quotes[key]["_suspect"] = True
-                print(f"  ⚠️ 데이터 이상 감지: {key} 값이 전일과 완전히 동일함({raw_val}) — 확인필요 처리")
-
-        if quotes[key].get("_suspect"):
-            # 의심스러운 값은 히스토리(차트)에 반영하지 않고 건너뛴다.
-            # → 나쁜 값이 장기 데이터에 영구히 남는 것을 방지.
-            print(f"  ⏭️  {key}: 검증 실패로 히스토리 업데이트 건너뜀 (기존 값 유지)")
             continue
-
-        # 오늘 데이터 추가/갱신
-        if date in existing:
-            data["data"][existing[date]]["v"] = raw_val
+        cfg = TICKERS[key]
+        doc = history_skeleton(key)
+        if key == "jpy_krw":
+            krw = load_json(_hist_path("usd_krw"), {}) or {}
+            jpy = load_json(_hist_path("usdjpy"), {}) or {}
+            krw_map = {r["d"]: r["v"] for r in krw.get("data", [])}
+            jpy_map = {r["d"]: r["v"] for r in jpy.get("data", [])}
+            rows = []
+            for d in sorted(set(krw_map) & set(jpy_map)):
+                if jpy_map[d]:
+                    rows.append({"d": d, "v": round(krw_map[d] / jpy_map[d] * 100, cfg["decimals"])})
+            doc["data"] = rows
+            print(f"    {key}: 원/달러·USD/JPY 교차 계산 {len(rows)}일")
         else:
-            data["data"].append({"d": date, "v": raw_val})
-            data["data"].sort(key=lambda x: x["d"])
+            try:
+                rows = fetch_yahoo_history(cfg["sym"], cfg["decimals"])
+            except Exception as e:
+                print(f"    · {key} 히스토리 실패: {e}")
+                continue
+            doc["data"] = rows
+            print(f"    {key}: {len(rows)}일 수집")
+        if doc["data"]:
+            doc["updated"] = doc["data"][-1]["d"]
+            save_json(path, doc)
 
-        data["data"]  = data["data"][-2000:]   # 최대 2000일 유지
-        data["updated"] = date
 
-        with open(path, "w", encoding="utf-8") as f:
-            json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
-
-    print(f"  historical JSON 업데이트 완료 ({len(quotes)}개 종목)")
-
-
-# ════════════════════════════════════════════════════════════════
-# 3. Claude API 4 페르소나 분석
-# ════════════════════════════════════════════════════════════════
-
-def _market_text(quotes: dict) -> str:
-    # 주의: 이 텍스트가 그대로 AI(Claude) 프롬프트에 들어가므로, 검증 실패
-    # (_suspect) 데이터는 절대 포함시키지 않는다 — AI가 잘못된 수치를
-    # 사실처럼 서술하는 2차 오류를 막기 위함.
-    lines = []
+def update_history(trade_date: str, quotes: dict) -> None:
+    HIST_DIR.mkdir(parents=True, exist_ok=True)
     for key, cfg in TICKERS.items():
         q = quotes.get(key)
         if not q:
             continue
-        if q.get("_suspect"):
-            lines.append(f"{cfg['label']}: 데이터 검증 실패로 이번 분석에서 제외됨")
+        path = _hist_path(key)
+        doc = load_json(path) or history_skeleton(key)
+        doc.setdefault("data", [])
+
+        if not doc["data"]:
+            # 아직 히스토리가 없으면 백필 후 이어서 기록
+            backfill_history([key])
+            doc = load_json(path) or history_skeleton(key)
+
+        if q["_suspect"]:
+            print(f"    ⏭️ {key}: 검증 실패로 히스토리 기록 건너뜀")
             continue
-        lines.append(f"{cfg['label']}: {q['value']} ({q['change']})")
-    return "\n".join(lines)
 
-
-def generate_analyses(quotes: dict, kcif_title: str, kcif_body: str) -> dict:
-    if not API_KEY:
-        return {k: f"⚠️ ANTHROPIC_API_KEY 미설정" for k in PERSONAS}
-
-    client   = anthropic.Anthropic(api_key=API_KEY)
-    snapshot = _market_text(quotes)
-    news_ctx = f"{kcif_title}\n\n{kcif_body[:1500]}" if kcif_body else kcif_title
-    results  = {}
-
-    for key, persona in PERSONAS.items():
-        print(f"  {persona['name']} 분석 생성 중...")
-        try:
-            msg = client.messages.create(
-                model="claude-sonnet-4-6",
-                max_tokens=2000,
-                system=persona["system"],
-                messages=[{
-                    "role": "user",
-                    "content": (
-                        f"📊 오늘의 시장 데이터:\n{snapshot}\n\n"
-                        f"📰 오늘의 KCIF 국제금융속보:\n{news_ctx}\n\n"
-                        "아래 형식으로 한국어 분석을 작성해주세요.\n\n"
-                        "1️⃣ 오늘의 핵심 판단 (2~3문장)\n"
-                        "2️⃣ 시장 분석 — 하위 소제목은 최대 2개까지만, 각 소제목당 2문장 이내\n"
-                        "3️⃣ 주목할 포인트 — 1개만, 2~3문장\n\n"
-                        "전체 분량은 공백 포함 900자를 넘기지 마세요. "
-                        "뉴스나 데이터에 다룰 소재가 많더라도 가장 중요한 것만 선별하고 "
-                        "나머지는 과감히 생략하세요. "
-                        "반드시 3️⃣ 항목까지 전부 작성하고 완결된 문장으로 마무리하세요 — "
-                        "글자수 제한 때문에 문장이나 항목이 중간에 끊기는 일이 없도록, "
-                        "여유를 두고 일찍 마무리하세요."
-                    ),
-                }],
-            )
-            results[key] = msg.content[0].text
-        except Exception as e:
-            results[key] = f"⚠️ 분석 생성 실패: {e}"
-
-    return results
-
-
-def generate_synthesis(analyses: dict, quotes: dict) -> str:
-    """4개 페르소나 의견을 종합해 실행 가능한 결론 도출 — 프리미엄 전용."""
-    if not API_KEY:
-        return "⚠️ ANTHROPIC_API_KEY 미설정"
-    combined = "\n\n".join(
-        f"[{PERSONAS[k]['name']}]\n{v}" for k, v in analyses.items()
-    )
-    try:
-        client = anthropic.Anthropic(api_key=API_KEY)
-        msg = client.messages.create(
-            model="claude-sonnet-4-6",
-            max_tokens=700,
-            messages=[{
-                "role": "user",
-                "content": (
-                    f"📊 오늘의 시장 데이터:\n{_market_text(quotes)}\n\n"
-                    f"아래는 오늘 시장에 대한 4가지 관점의 분석입니다:\n\n{combined}\n\n"
-                    "이 4가지 관점을 종합해서, 오늘 투자자가 참고할 수 있는 "
-                    "'종합 결론'을 3~4문장으로 작성해주세요. "
-                    "관점이 서로 상충한다면 그 긴장관계를 짚어주고, "
-                    "관망/리스크관리/기회탐색 중 방향성을 명확히 제시하세요. "
-                    "특정 종목 매수·매도를 지시하지 말고 참고용 관점으로 서술하세요. "
-                    "반드시 완결된 문장으로 마무리하세요 — 문장이 중간에 끊기지 않도록 "
-                    "여유 있게 작성하고, 마지막 문장을 결론으로 깔끔하게 맺으세요."
-                ),
-            }],
-        )
-        return msg.content[0].text
-    except Exception as e:
-        return f"⚠️ 종합 결론 생성 실패: {e}"
-
-
-def percentile_context(key: str, current_value: float, lookback: int = 252) -> dict | None:
-    """최근 1년(약 252거래일) 히스토리 대비 현재 값의 백분위 — 프리미엄 전용."""
-    path = HIST_DIR / f"{key}.json"
-    if not path.exists():
-        return None
-    try:
-        with open(path, encoding="utf-8") as f:
-            data = json.load(f)
-        values = [d["v"] for d in data["data"][-lookback:]]
-        if len(values) < 30:
-            return None
-        rank = sum(1 for v in values if v <= current_value) / len(values) * 100
-        desc = "상위권" if rank >= 80 else ("하위권" if rank <= 20 else "평균 범위")
-        return {"rank": round(rank), "desc": desc}
-    except Exception:
-        return None
-
-
-def build_percentiles(quotes: dict) -> dict:
-    out = {}
-    for key, q in quotes.items():
-        if q.get("_suspect"):
-            continue
-        ctx = percentile_context(key, q["_raw"])
-        if ctx:
-            out[key] = ctx
-    return out
-
-
-# ════════════════════════════════════════════════════════════════
-# 4. JSON 파일 빌드
-# ════════════════════════════════════════════════════════════════
-
-def _clean_quotes(quotes: dict) -> dict:
-    # 검증 실패(_suspect) 데이터는 사이트에 숫자를 그대로 노출하지 않고
-    # "확인중" 상태로 내려보낸다 — 프론트엔드에서 badge로 표시 가능.
-    out = {}
-    for k, v in quotes.items():
-        if v.get("_suspect"):
-            out[k] = {"value": v["value"], "change": v["change"], "suspect": True}
+        raw = round(q["_raw"], cfg["decimals"])
+        idx = next((i for i, r in enumerate(doc["data"]) if r["d"] == trade_date), None)
+        if idx is not None:
+            doc["data"][idx]["v"] = raw
         else:
-            out[k] = {"value": v["value"], "change": v["change"]}
+            # 평일 빌드에서 전일과 완전히 같은 값이면 소스 지연을 의심한다.
+            # (주말 빌드는 직전 거래일 종가를 그대로 받는 것이 정상이므로 제외)
+            weekday = datetime.strptime(trade_date, "%Y-%m-%d").weekday()
+            if (weekday < 5 and doc["data"] and cfg["source"] == "yahoo"
+                    and doc["data"][-1]["v"] == raw):
+                print(f"    ⚠️ {key}: 전일과 동일한 값({raw}) — 히스토리 기록 보류")
+                continue
+            doc["data"].append({"d": trade_date, "v": raw})
+            doc["data"].sort(key=lambda r: r["d"])
+
+        doc["data"] = doc["data"][-2000:]
+        doc["updated"] = trade_date
+        save_json(path, doc)
+
+
+# ════════════════════════════════════════════════════════════════
+# 3. 뉴스 — KCIF 속보 + 공개 RSS
+# ════════════════════════════════════════════════════════════════
+
+class _AnchorParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.anchors: list[tuple[str, str]] = []
+        self._href = None
+        self._buf: list[str] = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "a":
+            self._href = dict(attrs).get("href", "")
+            self._buf = []
+
+    def handle_data(self, data):
+        if self._href is not None:
+            self._buf.append(data)
+
+    def handle_endtag(self, tag):
+        if tag == "a" and self._href is not None:
+            text = re.sub(r"\s+", " ", " ".join(self._buf)).strip()
+            if text:
+                self.anchors.append((self._href, text))
+            self._href = None
+            self._buf = []
+
+
+def fetch_kcif(today: datetime) -> dict | None:
+    """KCIF 국제금융속보 최신 글 제목/링크. 접속 실패 시 None."""
+    patterns = [f"[{today.month}.{today.day}]", f"[{today.month}.{today.day:02d}]"]
+    try:
+        html = http_get(KCIF_LIST, timeout=15,
+                        headers={"Referer": "https://www.kcif.or.kr/"}).decode("utf-8", "replace")
+        parser = _AnchorParser()
+        parser.feed(html)
+        links = [(h, t) for h, t in parser.anchors if re.search(r"reportView\?rpt_no=\d+", h)]
+        if not links:
+            return None
+        target = next(((h, t) for h, t in links if any(p in t for p in patterns)), links[0])
+        href, text = target
+        title = re.sub(r"\s*\d{1,2}\.\d{2}\s*$", "", text)
+        title = re.sub(r"^\s*\|[^|]*\|\s*", "", title).strip()
+        url = href if href.startswith("http") else KCIF_BASE + href
+        print(f"  KCIF 속보: {title[:50]}")
+        return {"title": title, "url": url}
+    except Exception as e:
+        print(f"  KCIF 속보 접속 실패({type(e).__name__}) — 이번 수집에서는 생략")
+        return None
+
+
+def _parse_rss(xml_text: str) -> list[dict]:
+    items: list[dict] = []
+    root = ET.fromstring(xml_text)
+    for node in root.iter("item"):
+        title = (node.findtext("title") or "").strip()
+        link = (node.findtext("link") or "").strip()
+        pub = (node.findtext("pubDate") or "").strip()
+        source = (node.findtext("source") or "").strip()
+        if not title or not link:
+            continue
+        published = None
+        if pub:
+            try:
+                published = parsedate_to_datetime(pub)
+                if published.tzinfo is None:
+                    published = published.replace(tzinfo=timezone.utc)
+            except Exception:
+                published = None
+        # 구글뉴스 제목의 " - 출처" 접미사 제거 (중복 표기 대비 최대 2회)
+        for _ in range(2):
+            if source and title.endswith(f" - {source}"):
+                title = title[: -(len(source) + 3)].strip()
+        items.append({"title": title, "link": link, "source": source, "published": published})
+    return items
+
+
+def _norm_title(t: str) -> str:
+    return re.sub(r"[\s\W_]+", "", t).lower()
+
+
+def fetch_news(limit: int = 10) -> tuple[list[dict], list[dict]]:
+    """공개 RSS에서 뉴스를 모은다. (뉴스 목록, 소스별 상태) 반환."""
+    collected: list[dict] = []
+    status: list[dict] = []
+
+    for src in RSS_SOURCES:
+        try:
+            xml_text = http_get(src["url"], timeout=15).decode("utf-8", "replace")
+            rows = _parse_rss(xml_text)
+            now = now_kst()
+            # 3일 이전 기사와 시차 오류로 미래로 찍힌 기사는 제외
+            rows = [r for r in rows if not r["published"] or
+                    timedelta(hours=-2) < (now - r["published"].astimezone(KST)) < timedelta(days=3)]
+            rows = [r for r in rows if (r["source"] or src["name"]) not in EXCLUDED_SOURCES]
+            rows = [r for r in rows if not any(k in r["title"] for k in NEGATIVE_KEYWORDS)]
+            rows = rows[: src["limit"]]
+            for r in rows:
+                r["source"] = r["source"] or src["name"]
+                r["feed"] = src["name"]
+                collected.append(r)
+            status.append({"name": src["name"], "ok": True, "count": len(rows)})
+            print(f"  뉴스 {src['name']}: {len(rows)}건")
+        except Exception as e:
+            status.append({"name": src["name"], "ok": False, "count": 0, "error": type(e).__name__})
+            print(f"  뉴스 {src['name']}: 실패({type(e).__name__})")
+
+    # 중복 제거 + 최신순
+    seen: set[str] = set()
+    unique: list[dict] = []
+    for r in sorted(collected, key=lambda x: x["published"] or datetime.min.replace(tzinfo=timezone.utc),
+                    reverse=True):
+        key = _norm_title(r["title"])
+        if not key or key in seen:
+            continue
+        seen.add(key)
+        unique.append(r)
+
+    out = []
+    for r in unique[:limit]:
+        out.append({
+            "title": r["title"],
+            "link": r["link"],
+            "source": r["source"],
+            "published": r["published"].astimezone(KST).isoformat() if r["published"] else "",
+        })
+    return out, status
+
+
+# ════════════════════════════════════════════════════════════════
+# 4. AI 분석 (선택 — 키가 있을 때만)
+# ════════════════════════════════════════════════════════════════
+
+AI_SYSTEM = (
+    "당신은 한국어로 쓰는 시장 브리핑 작성자입니다. 제공된 시세와 뉴스만 근거로, "
+    "과장 없이 담백하게 오늘 시장의 흐름과 체크포인트를 정리합니다. "
+    "특정 종목의 매수·매도를 권하지 않고, 투자 권유가 아님을 전제로 씁니다."
+)
+
+
+def _ai_provider() -> tuple[str, str, str] | None:
+    """(provider, model, api_key) — 설정된 키가 없으면 None."""
+    forced = os.getenv("AI_PROVIDER", "").strip().lower()
+    gemini, openai_key, anthropic_key = (os.getenv("GEMINI_API_KEY", "").strip(),
+                                         os.getenv("OPENAI_API_KEY", "").strip(),
+                                         os.getenv("ANTHROPIC_API_KEY", "").strip())
+    model = os.getenv("AI_MODEL", "").strip()
+
+    if forced == "gemini" or (not forced and gemini):
+        key = gemini or os.getenv("AI_API_KEY", "").strip()
+        return ("gemini", model or "gemini-2.5-flash", key) if key else None
+    if forced == "openai" or (not forced and openai_key):
+        return ("openai", model or "gpt-4o-mini", openai_key) if openai_key else None
+    if forced == "anthropic" or (not forced and anthropic_key):
+        return ("anthropic", model or "claude-sonnet-4-5", anthropic_key) if anthropic_key else None
+    return None
+
+
+def _prompt(quotes: dict, headlines: list[str], kcif_title: str) -> str:
+    lines = []
+    for g in GROUPS:
+        lines.append(f"[{g['label']}]")
+        for k in g["items"]:
+            q = quotes.get(k)
+            if not q or q.get("_suspect"):
+                continue
+            lines.append(f"- {TICKERS[k]['label']}: {q['value']} ({q['change']})")
+    news = "\n".join(f"- {h}" for h in headlines[:8]) or "- (수집된 뉴스 없음)"
+    kcif = f"\nKCIF 속보: {kcif_title}" if kcif_title else ""
+    snapshot = "\n".join(lines)
+    return (
+        f"오늘의 시세:\n{snapshot}{kcif}\n\n주요 뉴스:\n{news}\n\n"
+        "위 자료를 바탕으로 3문단, 공백 포함 500~700자 분량의 '오늘의 시장 코멘트'를 작성하세요. "
+        "1문단은 오늘 시장의 핵심 흐름, 2문단은 한국 시장과 환율, 3문단은 앞으로 확인할 이벤트나 변수입니다. "
+        "숫자는 제공된 값만 인용하고, 새로운 수치를 만들지 마세요. "
+        "소제목이나 목록 없이 문단으로만 쓰고, 마지막에 투자 권유가 아님을 한 문장으로 밝히세요."
+    )
+
+
+def generate_ai(quotes: dict, headlines: list[str], kcif_title: str) -> dict | None:
+    cfg = _ai_provider()
+    if not cfg:
+        print("  AI: API 키 없음 — AI 섹션 생략 (사이트에는 표시되지 않음)")
+        return None
+    provider, model, key = cfg
+    prompt = _prompt(quotes, headlines, kcif_title)
+    print(f"  AI 코멘트 생성 중… ({provider}/{model})")
+    try:
+        if provider == "gemini":
+            url = (f"https://generativelanguage.googleapis.com/v1beta/models/"
+                   f"{urllib.parse.quote(model)}:generateContent?key={urllib.parse.quote(key)}")
+            data = http_post_json(url, {
+                "systemInstruction": {"parts": [{"text": AI_SYSTEM}]},
+                "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+                "generationConfig": {"temperature": 0.6, "maxOutputTokens": 1500},
+            })
+            text = data["candidates"][0]["content"]["parts"][0]["text"]
+        elif provider == "openai":
+            data = http_post_json("https://api.openai.com/v1/chat/completions", {
+                "model": model,
+                "messages": [{"role": "system", "content": AI_SYSTEM},
+                             {"role": "user", "content": prompt}],
+                "temperature": 0.6,
+            }, headers={"Authorization": f"Bearer {key}"})
+            text = data["choices"][0]["message"]["content"]
+        else:
+            data = http_post_json("https://api.anthropic.com/v1/messages", {
+                "model": model,
+                "max_tokens": 1500,
+                "system": AI_SYSTEM,
+                "messages": [{"role": "user", "content": prompt}],
+            }, headers={"x-api-key": key, "anthropic-version": "2023-06-01"})
+            text = "".join(part.get("text", "") for part in data["content"])
+
+        text = (text or "").strip()
+        if not text:
+            return None
+        return {"provider": provider, "model": model,
+                "generated_at": now_kst().strftime("%Y-%m-%d %H:%M KST"),
+                "text": text}
+    except Exception as e:
+        # 오류 문구를 사이트에 남기지 않는다 — 로그만 남기고 섹션 생략
+        print(f"  AI: 생성 실패({type(e).__name__}) — AI 섹션 생략")
+        return None
+
+
+# ════════════════════════════════════════════════════════════════
+# 5. 데이터 파일 생성
+# ════════════════════════════════════════════════════════════════
+
+def clean_quotes(quotes: dict) -> dict:
+    out = {}
+    for k, q in quotes.items():
+        item = {"value": q["value"], "change": q["change"]}
+        if q.get("_suspect"):
+            item["suspect"] = True
+        out[k] = item
     return out
 
 
-def save_daily_json(date: str, title: str, source_url: str,
-                    quotes: dict, analyses: dict, synthesis: str, percentiles: dict):
-    DATA_DIR.mkdir(parents=True, exist_ok=True)
-    payload = {
-        "date":        date,
-        "title":       title,
-        "source_url":  source_url,
-        "market_data": _clean_quotes(quotes),
-        "synthesis":   synthesis,     # 프리미엄 전용 — 프론트에서 블러 처리
-        "percentiles": percentiles,   # 프리미엄 전용 — 프론트에서 블러 처리
-        **analyses,
+def build_summary(quotes: dict, trade_date: str) -> dict:
+    groups = []
+    for g in GROUPS:
+        items = []
+        for k in g["items"]:
+            q = quotes.get(k)
+            if not q:
+                continue
+            items.append({
+                "key": k,
+                "label": TICKERS[k]["label"],
+                "value": q["value"],
+                "change": q["change"],
+                "suspect": bool(q.get("_suspect")),
+            })
+        groups.append({"key": g["key"], "label": g["label"], "icon": g["icon"], "items": items})
+
+    weekday = datetime.strptime(trade_date, "%Y-%m-%d").weekday()
+    note = "직전 거래일 종가 기준" if weekday >= 4 else "장 마감 기준"
+    return {
+        "updated_at": now_kst().strftime("%Y-%m-%d %H:%M KST"),
+        "trade_date": trade_date,
+        "note": note,
+        "groups": groups,
     }
-    path = DATA_DIR / f"{date}.json"
-    with open(path, "w", encoding="utf-8") as f:
-        json.dump(payload, f, ensure_ascii=False, indent=2)
-    print(f"  {path.name} 저장 완료")
 
 
-def update_reports_json(date: str, title: str, quotes: dict, analyses: dict):
+def save_daily_report(trade_date: str, title: str, source_url: str, quotes: dict,
+                      news: list[dict], ai: dict | None) -> dict:
+    path = DATA_DIR / f"{trade_date}.json"
+    existing = load_json(path, {}) or {}
+
+    # KCIF 수집 실패 시 기존 제목/링크를 유지한다(빈 제목으로 덮어쓰지 않음).
+    if not title and existing.get("title"):
+        title = existing["title"]
+        source_url = source_url or existing.get("source_url", "")
+
+    payload = dict(existing)
+    payload.update({
+        "date": trade_date,
+        "title": title or f"{trade_date} 글로벌 시장 브리핑",
+        "source_url": source_url or existing.get("source_url", ""),
+        "market_data": {**existing.get("market_data", {}), **clean_quotes(quotes)},
+    })
+    if news:
+        payload["news"] = news
+    if ai:
+        payload["ai"] = ai
+    save_json(path, payload)
+    print(f"  {path.name} 저장")
+    return payload
+
+
+def update_reports_index(trade_date: str, title: str, quotes: dict, has_ai: bool) -> None:
     path = DATA_DIR / "reports.json"
-    if path.exists():
-        with open(path, encoding="utf-8") as f:
-            data = json.load(f)
-    else:
-        data = {"updated_at": "", "total": 0, "reports": []}
+    data = load_json(path, {"updated_at": "", "total": 0, "reports": []})
+    reports = data.get("reports", [])
 
     entry = {
-        "date":         date,
-        "title":        title,
-        "has_bull":     bool(analyses.get("bull")),
-        "has_bear":     bool(analyses.get("bear")),
-        "has_quant":    bool(analyses.get("quant")),
-        "has_buffett":  bool(analyses.get("buffett")),
-        "market_data":  _clean_quotes(quotes),
+        "date": trade_date,
+        "title": title,
+        "has_ai": has_ai,
+        "market_data": clean_quotes(quotes),
     }
-
-    # 오늘 날짜 항목 교체 or 맨 앞에 추가
-    existing_idx = next((i for i, r in enumerate(data["reports"]) if r["date"] == date), None)
-    if existing_idx is not None:
-        data["reports"][existing_idx] = entry
+    idx = next((i for i, r in enumerate(reports) if r["date"] == trade_date), None)
+    if idx is not None:
+        reports[idx] = entry
     else:
-        data["reports"].insert(0, entry)
+        reports.insert(0, entry)
+    reports.sort(key=lambda r: r["date"], reverse=True)
 
-    data["reports"]  = data["reports"][:100]
-    data["updated_at"] = now_kst().strftime("%Y-%m-%d %H:%M KST")
-    data["total"]    = len(data["reports"])
+    data.update({"updated_at": now_kst().strftime("%Y-%m-%d %H:%M KST"),
+                 "total": len(reports), "reports": reports})
+    save_json(path, data)
+    print(f"  reports.json 갱신 (총 {len(reports)}일)")
 
-    with open(path, "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False, indent=2)
-    print(f"  reports.json 업데이트 완료 (총 {data['total']}개)")
+
+def update_summary_file(quotes: dict, trade_date: str) -> None:
+    save_json(DATA_DIR / "summary.json", build_summary(quotes, trade_date))
+    print("  summary.json 갱신")
+
+
+def update_news_file(news: list[dict], kcif: dict | None, status: list[dict]) -> None:
+    save_json(DATA_DIR / "news.json", {
+        "updated_at": now_kst().strftime("%Y-%m-%d %H:%M KST"),
+        "kcif": kcif,
+        "items": news,
+        "source_status": status,
+    })
+    print(f"  news.json 갱신 ({len(news)}건)")
 
 
 # ════════════════════════════════════════════════════════════════
-# 5. Git 배포
+# 6. 배포 (선택)
 # ════════════════════════════════════════════════════════════════
 
-def git_deploy(date: str) -> bool:
+def git_deploy(trade_date: str) -> bool:
     def run(cmd):
-        r = subprocess.run(cmd, cwd=PROJECT_ROOT, capture_output=True, text=True, encoding="utf-8")
+        r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
         if r.returncode != 0:
             print(f"  git 오류: {r.stderr.strip()[:200]}")
         return r.returncode == 0
 
-    print("  git push 중...")
-    ok = (
-        run(["git", "add", "public/data/"])
-        and run(["git", "commit", "-m", f"data: {date} 시장 브리핑 업데이트"])
-        and run(["git", "push"])
-    )
-    if ok:
-        print("  ✅ Vercel 자동 배포 트리거 완료")
-    else:
-        print("  ⚠️ git push 실패 — 로컬 JSON은 저장됨")
+    print("  git push 중…")
+    ok = (run(["git", "add", "public/data/"])
+          and run(["git", "commit", "-m", f"data: {trade_date} 시장 브리핑 업데이트"])
+          and run(["git", "push"]))
+    print("  ✅ 배포 완료" if ok else "  ⚠️ git push 실패 — 로컬 데이터는 저장됨")
     return ok
 
 
@@ -699,61 +729,79 @@ def git_deploy(date: str) -> bool:
 # 메인
 # ════════════════════════════════════════════════════════════════
 
-def main():
-    now  = now_kst()
-    # 날짜를 인자로 넘기면(예: 놓친 토요일 자동화를 뒤늦게 수동으로 채울 때)
-    # 해당 날짜로 강제 지정하고 요일 스킵 검사를 건너뛴다. 인자가 없으면
-    # 지금까지처럼 실제 현재 시각 기준으로 동작한다.
-    override_date = sys.argv[1].strip() if len(sys.argv) > 1 else ""
-    date = override_date or now.strftime("%Y-%m-%d")
-    print(f"\n{'='*50}")
-    print(f"마켓레이더 빌드 시작: {date}" + (" (수동 지정)" if override_date else f" {now.strftime('%H:%M')}"))
-    print(f"{'='*50}\n")
+def main() -> int:
+    ap = argparse.ArgumentParser(description="마켓레이더 v2 데이터 빌드")
+    ap.add_argument("date", nargs="?", default="", help="강제 지정 날짜 YYYY-MM-DD")
+    ap.add_argument("--no-ai", action="store_true", help="AI 분석 생략")
+    ap.add_argument("--snapshot-only", action="store_true", help="요약/뉴스만 갱신")
+    ap.add_argument("--news-only", action="store_true", help="뉴스 소스 테스트만")
+    ap.add_argument("--backfill-history", action="store_true", help="없는 히스토리 5년치 생성")
+    ap.add_argument("--deploy", action="store_true", help="git commit/push 까지 수행")
+    ap.add_argument("--skip-history", action="store_true", help="히스토리 갱신 생략")
+    args = ap.parse_args()
 
-    # 일요일만 건너뜀. 토요일 07:30 KST 시점엔 금요일 한국장(전일 마감)뿐 아니라
-    # 금요일 미국장(현지시간 16:00 ET 마감 = 한국시간 토요일 새벽 5시경)까지
-    # 이미 확정돼있으므로, 토요일 빌드가 "금요일 거래일"을 담당하는 정상 빌드다.
-    if not override_date and now.weekday() == 6:
-        print("  일요일 — 신규로 마감된 거래일이 없어 빌드를 건너뜁니다.")
-        sys.exit(0)
+    now = now_kst()
+    trade_date = args.date or now.strftime("%Y-%m-%d")
 
-    # 1. KCIF 스크래핑
-    print("[1/5] KCIF 국제금융속보 수집...")
-    news = scrape_kcif()
+    if args.news_only:
+        print("[뉴스 소스 테스트]")
+        kcif = fetch_kcif(now)
+        news, status = fetch_news()
+        print("\n수집 결과")
+        print(f"  KCIF 속보: {'성공 — ' + kcif['title'][:50] if kcif else '실패/생략'}")
+        for s in status:
+            print(f"  {s['name']}: {'성공' if s['ok'] else '실패'} {s['count']}건")
+        print(f"  최종 기사: {len(news)}건")
+        for n in news[:6]:
+            print(f"   - [{n['source']}] {n['title'][:60]}")
+        return 0 if news else 1
 
-    # 2. 시세 수집
-    print("\n[2/5] 시세 데이터 수집...")
-    quotes = fetch_market_data()
+    print(f"\n{'=' * 56}\n마켓레이더 v2 빌드: {trade_date} {now.strftime('%H:%M')} KST\n{'=' * 56}")
+
+    # 일요일은 새로 마감된 거래일이 없어 건너뛴다(토요일은 금요일 마감분을 담당).
+    if not args.date and now.weekday() == 6 and not args.backfill_history:
+        print("  일요일 — 신규 거래일이 없어 건너뜁니다.")
+        return 0
+
+    print("\n[1/5] 뉴스 수집")
+    kcif = fetch_kcif(now)
+    news, status = fetch_news()
+
+    print("\n[2/5] 시세 수집")
+    quotes = fetch_quotes()
     if not quotes:
         print("  ❌ 시세 수집 실패 — 중단")
-        sys.exit(1)
-    print(f"  수집 완료: {len(quotes)}개 종목")
+        return 1
 
-    # 3. historical JSON 업데이트
-    print("\n[3/5] Historical JSON 업데이트...")
-    update_historical(date, quotes)
+    print("\n[3/5] 히스토리")
+    if args.backfill_history:
+        backfill_history()
+    elif args.skip_history:
+        print("  생략")
+    if not args.skip_history:
+        update_history(trade_date, quotes)
 
-    # 4. AI 분석 생성
-    print("\n[4/5] AI 페르소나 분석 생성...")
-    analyses = generate_analyses(quotes, news["title"], news["body"])
+    print("\n[4/5] AI 분석")
+    ai = None if args.no_ai else generate_ai(
+        quotes, [n["title"] for n in news], kcif["title"] if kcif else "")
 
-    print("  종합 결론 생성 중 (프리미엄)...")
-    synthesis = generate_synthesis(analyses, quotes)
+    print("\n[5/5] 데이터 파일 저장")
+    if not args.snapshot_only:
+        title = kcif["title"] if kcif else ""
+        source_url = kcif["url"] if kcif else ""
+        save_daily_report(trade_date, title, source_url, quotes, news, ai)
+        update_reports_index(trade_date, title or f"{trade_date} 글로벌 시장 브리핑",
+                             quotes, bool(ai))
+    update_summary_file(quotes, trade_date)
+    update_news_file(news, kcif, status)
 
-    print("  히스토리 백분위 계산 중 (프리미엄)...")
-    percentiles = build_percentiles(quotes)
+    if args.deploy:
+        print("\n[배포]")
+        git_deploy(trade_date)
 
-    # 5. JSON 저장
-    print("\n[5/5] JSON 파일 저장...")
-    save_daily_json(date, news["title"], news["url"], quotes, analyses, synthesis, percentiles)
-    update_reports_json(date, news["title"], quotes, analyses)
-
-    # 6. Git 배포
-    print("\n[배포] Vercel 배포...")
-    git_deploy(date)
-
-    print(f"\n✅ 빌드 완료: {datetime.now().strftime('%H:%M:%S')}")
+    print(f"\n✅ 완료: {now_kst().strftime('%H:%M:%S')}")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

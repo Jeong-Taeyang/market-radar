@@ -22,5 +22,8 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Streamlit (기존)
-.streamlit/
+# 금지어 목록(로컬 전용)
+.forbidden
+
+# Node
+node_modules/

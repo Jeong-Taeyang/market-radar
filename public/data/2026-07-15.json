@@ -35,17 +35,24 @@
       "value": "4.585",
       "change": "-0.52%"
     },
-    "eurusd": {
-      "value": "1.1423",
-      "change": "+0.34%"
-    },
     "usdjpy": {
       "value": "162.21",
       "change": "-0.13%"
+    },
+    "nasdaq": {
+      "value": "26,269.2",
+      "change": "+0.62%",
+      "derived": true
+    },
+    "dow": {
+      "value": "52,658.6",
+      "change": "+0.29%",
+      "derived": true
+    },
+    "btc": {
+      "value": "$64,712",
+      "change": "-0.38%",
+      "derived": true
     }
-  },
-  "bull": "⚠️ 분석 생성 실패: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Cd2jwx7UnhuCvJGCQ3obi'}",
-  "bear": "⚠️ 분석 생성 실패: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'API key is invalid.'}, 'request_id': None}",
-  "quant": "⚠️ 분석 생성 실패: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Cd2jwz44RkUUXtEj9isN6'}",
-  "buffett": "⚠️ 분석 생성 실패: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Cd2jx1Bmg2r3Ya3dA1Xii'}"
+  }
 }

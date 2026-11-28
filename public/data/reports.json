@@ -1,18 +1,39 @@
 {
-  "updated_at": "2026-11-28 13:03 KST",
-  "total": 100,
+  "updated_at": "2026-11-28 19:50 KST",
+  "total": 133,
   "reports": [
     {
       "date": "2026-11-28",
-      "title": "[11.28] S&P, 프랑스 국가신용등급(A+) 전망 ‘부정적’으로 하향",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "title": "2026-11-28 글로벌 시장 브리핑",
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,297.5",
           "change": "+1.60%"
+        },
+        "nasdaq": {
+          "value": "24,129.5",
+          "change": "+2.31%"
+        },
+        "dow": {
+          "value": "50,774.9",
+          "change": "+1.18%"
+        },
+        "vix": {
+          "value": "23.81",
+          "change": "-11.16%"
+        },
+        "dxy": {
+          "value": "104.01",
+          "change": "+0.34%"
+        },
+        "us10y": {
+          "value": "4.936",
+          "change": "+1.81%"
+        },
+        "usdjpy": {
+          "value": "159.51",
+          "change": "+0.18%"
         },
         "kospi": {
           "value": "4,915.68",
@@ -23,50 +44,31 @@
           "change": "+8.13%"
         },
         "usd_krw": {
-          "value": "1,333.9",
-          "change": "-0.72%"
-        },
-        "wti": {
-          "value": "83.08",
-          "change": "-0.72%"
-        },
-        "gold": {
-          "value": "3,668.5",
-          "change": "+3.75%"
-        },
-        "vix": {
-          "value": "23.81",
-          "change": "-11.16%"
-        },
-        "dxy": {
-          "value": "104.01",
-          "change": "+0.33%"
-        },
-        "us10y": {
-          "value": "4.936",
-          "change": "+1.82%"
-        },
-        "eurusd": {
-          "value": "1.0972",
-          "change": "+0.02%"
-        },
-        "usdjpy": {
-          "value": "159.28",
-          "change": "+0.04%"
+          "value": "₩1,333.9",
+          "change": "-0.68%"
         },
         "jpy_krw": {
-          "value": "837.5",
+          "value": "₩837.5",
           "change": "-0.75%"
+        },
+        "gold": {
+          "value": "$3,668.5",
+          "change": "+2.92%"
+        },
+        "wti": {
+          "value": "$83.08",
+          "change": "-0.72%"
+        },
+        "btc": {
+          "value": "$59,063",
+          "change": "-4.09%"
         }
       }
     },
     {
       "date": "2026-11-27",
       "title": "[11.27] 중국과 EU, 美 과잉생산 관세에 반발. 호르무즈 유조선 통행량은 증가 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,182.8",
@@ -106,27 +108,35 @@
           "change": "-1.14%",
           "suspect": true
         },
-        "eurusd": {
-          "value": "1.0978",
-          "change": "+0.07%"
-        },
         "usdjpy": {
           "value": "159.21",
-          "change": "-0.00%"
+          "change": "0.00%"
         },
         "jpy_krw": {
           "value": "842.2",
           "change": "-0.20%"
+        },
+        "nasdaq": {
+          "value": "24,129.5",
+          "change": "+2.31%",
+          "derived": true
+        },
+        "dow": {
+          "value": "50,774.9",
+          "change": "+1.18%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$59,866",
+          "change": "-1.04%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-11-26",
       "title": "[11.26] 미국, 과잉생산 관세는 기존 무역합의 범위 내. 10월 PCE 물가는 오름세 강화 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,182.8",
@@ -164,10 +174,6 @@
           "value": "4.848",
           "change": "-1.14%"
         },
-        "eurusd": {
-          "value": "1.0964",
-          "change": "+0.01%"
-        },
         "usdjpy": {
           "value": "159.13",
           "change": "-0.08%"
@@ -175,16 +181,28 @@
         "jpy_krw": {
           "value": "843.8",
           "change": "-0.19%"
+        },
+        "nasdaq": {
+          "value": "23,585.8",
+          "change": "-0.62%",
+          "derived": true
+        },
+        "dow": {
+          "value": "50,182.9",
+          "change": "+0.33%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$60,495",
+          "change": "+0.19%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-11-25",
       "title": "[11.25] 미국, ‘과잉생산 관세’ 발표 예정. 기존에 합의한 관세 수준 넘지 않을 가능성 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,201.1",
@@ -222,10 +240,6 @@
           "value": "4.904",
           "change": "-0.28%"
         },
-        "eurusd": {
-          "value": "1.0948",
-          "change": "+0.37%"
-        },
         "usdjpy": {
           "value": "159.35",
           "change": "+0.22%"
@@ -233,16 +247,28 @@
         "jpy_krw": {
           "value": "842.4",
           "change": "-0.08%"
+        },
+        "nasdaq": {
+          "value": "23,585.8",
+          "change": "-0.62%",
+          "derived": true
+        },
+        "dow": {
+          "value": "50,182.9",
+          "change": "+0.33%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$60,378",
+          "change": "+1.05%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-11-24",
       "title": "[11.24] 젠슨 황, Nvidia CEO로 전격 복귀. 美 주가는 반도체 중심으로 급등 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,237.2",
@@ -280,10 +306,6 @@
           "value": "4.918",
           "change": "+0.12%"
         },
-        "eurusd": {
-          "value": "1.0912",
-          "change": "-0.54%"
-        },
         "usdjpy": {
           "value": "159.18",
           "change": "+0.15%"
@@ -291,16 +313,28 @@
         "jpy_krw": {
           "value": "843.7",
           "change": "-0.08%"
+        },
+        "nasdaq": {
+          "value": "23,733.5",
+          "change": "-1.48%",
+          "derived": true
+        },
+        "dow": {
+          "value": "50,018.7",
+          "change": "+0.85%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$59,748",
+          "change": "-2.39%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-11-23",
       "title": "[11.23] 미국 10월 근원 PCE 물가, 소폭 상승 예상. 증시 향방에 대한 관심도 증가 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "6,910.4",
@@ -341,10 +375,6 @@
           "change": "-2.77%",
           "suspect": true
         },
-        "eurusd": {
-          "value": "1.0987",
-          "change": "+0.15%"
-        },
         "usdjpy": {
           "value": "158.91",
           "change": "-0.50%"
@@ -352,16 +382,28 @@
         "jpy_krw": {
           "value": "848.2",
           "change": "-0.01%"
+        },
+        "nasdaq": {
+          "value": "24,089.6",
+          "change": "+6.51%",
+          "derived": true
+        },
+        "dow": {
+          "value": "49,595.3",
+          "change": "+3.01%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$61,211",
+          "change": "+0.08%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-11-21",
       "title": "[11.21] 美 주가, AI 관련 우려가 지속되며 급락 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "6,910.4",
@@ -399,10 +441,6 @@
           "value": "4.912",
           "change": "-2.77%"
         },
-        "eurusd": {
-          "value": "1.0970",
-          "change": "-0.02%"
-        },
         "usdjpy": {
           "value": "159.71",
           "change": "+0.20%"
@@ -410,16 +448,28 @@
         "jpy_krw": {
           "value": "849.0",
           "change": "+1.51%"
+        },
+        "nasdaq": {
+          "value": "22,617.7",
+          "change": "-5.28%",
+          "derived": true
+        },
+        "dow": {
+          "value": "48,147.3",
+          "change": "-1.93%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$60,094",
+          "change": "+2.20%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-11-20",
       "title": "[11.20] 미중러 정상, 평화 공동성명 발표. 美 주가는 Anthropic 상장 불구 큰 폭 하락 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,175.8",
@@ -457,10 +507,6 @@
           "value": "5.052",
           "change": "-0.28%"
         },
-        "eurusd": {
-          "value": "1.0977",
-          "change": "+0.05%"
-        },
         "usdjpy": {
           "value": "159.15",
           "change": "-0.15%"
@@ -468,16 +514,28 @@
         "jpy_krw": {
           "value": "841.3",
           "change": "+0.60%"
+        },
+        "nasdaq": {
+          "value": "22,617.7",
+          "change": "-5.28%",
+          "derived": true
+        },
+        "dow": {
+          "value": "48,147.3",
+          "change": "-1.93%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$58,799",
+          "change": "-5.01%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-11-19",
       "title": "[11.19] FOMC 의사록, 추가 금리인상 의견 다수. 연준 월러 이사는 0.50%p 인상 주장 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,323.6",
@@ -515,10 +573,6 @@
           "value": "5.066",
           "change": "-0.73%"
         },
-        "eurusd": {
-          "value": "1.0960",
-          "change": "-0.30%"
-        },
         "usdjpy": {
           "value": "159.55",
           "change": "+0.03%"
@@ -526,16 +580,28 @@
         "jpy_krw": {
           "value": "834.4",
           "change": "-0.36%"
+        },
+        "nasdaq": {
+          "value": "23,879.2",
+          "change": "-2.25%",
+          "derived": true
+        },
+        "dow": {
+          "value": "49,097.1",
+          "change": "-2.19%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$61,902",
+          "change": "-1.72%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-11-18",
       "title": "[11.18] Nvidia 3/4분기 실적 및 향후 전망, 예상치 상회. 10월 소매판매는 대체로 양호 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,340.5",
@@ -573,10 +639,6 @@
           "value": "5.103",
           "change": "-0.35%"
         },
-        "eurusd": {
-          "value": "1.0995",
-          "change": "-0.03%"
-        },
         "usdjpy": {
           "value": "159.36",
           "change": "-0.10%"
@@ -584,16 +646,28 @@
         "jpy_krw": {
           "value": "834.5",
           "change": "-0.39%"
+        },
+        "nasdaq": {
+          "value": "24,429.9",
+          "change": "+0.42%",
+          "derived": true
+        },
+        "dow": {
+          "value": "50,198.2",
+          "change": "-1.11%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$62,987",
+          "change": "-2.94%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-11-17",
       "title": "[11.17] 미국, 對중국 첨단 AI 반도체 통제 강화. 연준 의장은 AI 기대·우려 동시 표명 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,416.6",
@@ -631,10 +705,6 @@
           "value": "5.121",
           "change": "-0.64%"
         },
-        "eurusd": {
-          "value": "1.1007",
-          "change": "-0.16%"
-        },
         "usdjpy": {
           "value": "159.22",
           "change": "-0.35%"
@@ -642,16 +712,28 @@
         "jpy_krw": {
           "value": "839.9",
           "change": "+0.20%"
+        },
+        "nasdaq": {
+          "value": "24,328.4",
+          "change": "-0.74%",
+          "derived": true
+        },
+        "dow": {
+          "value": "50,759.4",
+          "change": "-1.64%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$64,894",
+          "change": "+0.06%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-11-16",
       "title": "[11.16] 미국 Nvidia 실적과 Anthropic 상장. 향후 AI 투자 가늠할 시험대로 작용할 전망 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,561.7",
@@ -685,17 +767,13 @@
         },
         "dxy": {
           "value": "103.41",
-          "change": "-0.00%",
+          "change": "0.00%",
           "suspect": true
         },
         "us10y": {
           "value": "5.154",
           "change": "+1.00%",
           "suspect": true
-        },
-        "eurusd": {
-          "value": "1.1025",
-          "change": "-0.22%"
         },
         "usdjpy": {
           "value": "159.77",
@@ -704,16 +782,28 @@
         "jpy_krw": {
           "value": "835.5",
           "change": "-0.29%"
+        },
+        "nasdaq": {
+          "value": "24,509.8",
+          "change": "-2.49%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,608.2",
+          "change": "-1.41%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$64,856",
+          "change": "-0.69%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-11-14",
       "title": "[11.14] 미 10월 PPI, 예상치 하회했으나 상승세는 유지. 연준 인사들은 추가 긴축 시사",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,561.7",
@@ -751,10 +841,6 @@
           "value": "5.154",
           "change": "+1.00%"
         },
-        "eurusd": {
-          "value": "1.1050",
-          "change": "-0.41%"
-        },
         "usdjpy": {
           "value": "159.88",
           "change": "+0.09%"
@@ -762,16 +848,28 @@
         "jpy_krw": {
           "value": "838.4",
           "change": "+0.28%"
+        },
+        "nasdaq": {
+          "value": "25,136.3",
+          "change": "-0.91%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,347.6",
+          "change": "+0.10%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$64,128",
+          "change": "-6.04%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-11-13",
       "title": "[11.13] 미국 트럼프, 이란과의 합의 불필요. Nvidia의 젠슨 황 CEO는 사임 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,592.4",
@@ -809,10 +907,6 @@
           "value": "5.103",
           "change": "+2.10%"
         },
-        "eurusd": {
-          "value": "1.1059",
-          "change": "-0.32%"
-        },
         "usdjpy": {
           "value": "159.92",
           "change": "+0.12%"
@@ -820,16 +914,28 @@
         "jpy_krw": {
           "value": "833.3",
           "change": "-0.33%"
+        },
+        "nasdaq": {
+          "value": "25,136.3",
+          "change": "-0.91%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,347.6",
+          "change": "+0.10%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$68,249",
+          "change": "-4.34%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-11-12",
       "title": "[11.12] 미국 증시, AI 우려 완화. 주요 관련 기업은 양호한 실적 및 투자 수요 확인 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,619.4",
@@ -867,10 +973,6 @@
           "value": "4.998",
           "change": "+0.30%"
         },
-        "eurusd": {
-          "value": "1.1079",
-          "change": "-0.80%"
-        },
         "usdjpy": {
           "value": "159.76",
           "change": "+0.67%"
@@ -878,16 +980,28 @@
         "jpy_krw": {
           "value": "833.9",
           "change": "-0.39%"
+        },
+        "nasdaq": {
+          "value": "25,366.1",
+          "change": "-0.39%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,297.1",
+          "change": "-0.36%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$71,343",
+          "change": "-3.54%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-11-11",
       "title": "[11.11] 미국 10월 소비자물가, 예상치 상회. 연준 월러 이사는 0.50%p 인상도 고려 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,520.9",
@@ -925,10 +1039,6 @@
           "value": "4.983",
           "change": "+2.45%"
         },
-        "eurusd": {
-          "value": "1.1172",
-          "change": "-0.45%"
-        },
         "usdjpy": {
           "value": "158.86",
           "change": "+0.56%"
@@ -936,16 +1046,28 @@
         "jpy_krw": {
           "value": "842.0",
           "change": "-0.58%"
+        },
+        "nasdaq": {
+          "value": "25,466.2",
+          "change": "+1.60%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,486.5",
+          "change": "+0.49%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$73,964",
+          "change": "+0.33%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-11-10",
       "title": "[11.10] 미국과 이란, 외교적 해결 기대 증가. 美 주가는 기술주 중심 큰 폭 상승 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,549.9",
@@ -983,10 +1105,6 @@
           "value": "4.864",
           "change": "+0.10%"
         },
-        "eurusd": {
-          "value": "1.1226",
-          "change": "+0.70%"
-        },
         "usdjpy": {
           "value": "157.95",
           "change": "-0.22%"
@@ -994,16 +1112,28 @@
         "jpy_krw": {
           "value": "851.2",
           "change": "+0.18%"
+        },
+        "nasdaq": {
+          "value": "25,065.9",
+          "change": "-0.74%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,231.9",
+          "change": "-0.30%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$73,720",
+          "change": "-2.00%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-11-09",
       "title": "[11.9]  미국 백악관과 민주당, 데이터센터 정책 충돌. 10월 소비자물가는 상승 둔화 예상 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,376.9",
@@ -1044,10 +1174,6 @@
           "change": "+0.45%",
           "suspect": true
         },
-        "eurusd": {
-          "value": "1.1153",
-          "change": "-0.67%"
-        },
         "usdjpy": {
           "value": "158.22",
           "change": "+0.46%"
@@ -1055,16 +1181,28 @@
         "jpy_krw": {
           "value": "860.1",
           "change": "-0.07%"
+        },
+        "nasdaq": {
+          "value": "25,253.1",
+          "change": "+2.74%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,389.8",
+          "change": "+2.15%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$75,223",
+          "change": "+0.86%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-11-07",
       "title": "[11.7] 미국 10월 비농업고용지수, 예상을 상회하며 견조하게 증가 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,376.9",
@@ -1102,10 +1240,6 @@
           "value": "4.859",
           "change": "+0.45%"
         },
-        "eurusd": {
-          "value": "1.1228",
-          "change": "-0.06%"
-        },
         "usdjpy": {
           "value": "157.50",
           "change": "-0.54%"
@@ -1113,16 +1247,28 @@
         "jpy_krw": {
           "value": "860.5",
           "change": "-0.01%"
+        },
+        "nasdaq": {
+          "value": "24,579.4",
+          "change": "+1.09%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,285.7",
+          "change": "-0.46%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$75,748",
+          "change": "+0.00%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-11-06",
       "title": "2026년 11월 06일 글로벌 시장 브리핑",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,353.7",
@@ -1161,10 +1307,6 @@
           "value": "4.837",
           "change": "-1.16%"
         },
-        "eurusd": {
-          "value": "1.1213",
-          "change": "-0.19%"
-        },
         "usdjpy": {
           "value": "157.85",
           "change": "-0.32%"
@@ -1172,16 +1314,28 @@
         "jpy_krw": {
           "value": "859.5",
           "change": "-0.13%"
+        },
+        "nasdaq": {
+          "value": "24,579.4",
+          "change": "+1.09%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,285.7",
+          "change": "-0.46%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$75,747",
+          "change": "-0.26%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-11-05",
       "title": "[11.5] 미국 민주당, 상하원 모두 압승. 대치 정국 속 트럼프 주요 정책 동력 약화 예상 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,688.6",
@@ -1219,10 +1373,6 @@
           "value": "4.894",
           "change": "-1.17%"
         },
-        "eurusd": {
-          "value": "1.1256",
-          "change": "+0.44%"
-        },
         "usdjpy": {
           "value": "157.98",
           "change": "-0.31%"
@@ -1230,16 +1380,28 @@
         "jpy_krw": {
           "value": "850.5",
           "change": "+0.36%"
+        },
+        "nasdaq": {
+          "value": "24,315.0",
+          "change": "-5.52%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,523.1",
+          "change": "-3.44%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$75,942",
+          "change": "-5.55%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-11-04",
       "title": "[11.4] 미국, 중간선거에서 민주당 하원 승리 예상. 이란과는 이견 존재하지만 협상 진전 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,568.9",
@@ -1277,10 +1439,6 @@
           "value": "4.952",
           "change": "+1.19%"
         },
-        "eurusd": {
-          "value": "1.1251",
-          "change": "+0.53%"
-        },
         "usdjpy": {
           "value": "157.69",
           "change": "-0.14%"
@@ -1288,16 +1446,28 @@
         "jpy_krw": {
           "value": "848.4",
           "change": "+0.04%"
+        },
+        "nasdaq": {
+          "value": "25,736.5",
+          "change": "+1.44%",
+          "derived": true
+        },
+        "dow": {
+          "value": "53,356.1",
+          "change": "+3.03%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$80,405",
+          "change": "+3.96%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-11-03",
       "title": "[11. 3] 미국 트럼프, 이란과는 외교적 해결을 우선. 이란도 평화 협상에 긍정 신호 발신 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,541.4",
@@ -1335,10 +1505,6 @@
           "value": "4.894",
           "change": "-0.71%"
         },
-        "eurusd": {
-          "value": "1.1189",
-          "change": "+0.29%"
-        },
         "usdjpy": {
           "value": "157.90",
           "change": "+0.14%"
@@ -1346,16 +1512,28 @@
         "jpy_krw": {
           "value": "848.8",
           "change": "-0.40%"
+        },
+        "nasdaq": {
+          "value": "25,372.0",
+          "change": "+0.83%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,786.7",
+          "change": "-0.38%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$77,345",
+          "change": "+0.87%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-11-02",
       "title": "[11. 2] 이란, 광범위한 對美 보복 준비. 파키스탄은 신중하게 美-이란 협상 타결 기대 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,580.1",
@@ -1396,10 +1574,6 @@
           "change": "-1.20%",
           "suspect": true
         },
-        "eurusd": {
-          "value": "1.1173",
-          "change": "-0.09%"
-        },
         "usdjpy": {
           "value": "157.79",
           "change": "-0.01%"
@@ -1407,16 +1581,28 @@
         "jpy_krw": {
           "value": "848.3",
           "change": "+0.05%"
+        },
+        "nasdaq": {
+          "value": "25,164.3",
+          "change": "-1.07%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,984.0",
+          "change": "+0.41%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$76,677",
+          "change": "-2.01%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-10-31",
       "title": "2026년 10월 31일 글로벌 시장 브리핑",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,580.1",
@@ -1454,10 +1640,6 @@
           "value": "4.929",
           "change": "-1.20%"
         },
-        "eurusd": {
-          "value": "1.1183",
-          "change": "+0.24%"
-        },
         "usdjpy": {
           "value": "157.80",
           "change": "-0.02%"
@@ -1465,16 +1647,28 @@
         "jpy_krw": {
           "value": "847.9",
           "change": "-0.24%"
+        },
+        "nasdaq": {
+          "value": "25,437.0",
+          "change": "-2.86%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,770.3",
+          "change": "-1.09%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$77,435",
+          "change": "+0.31%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-10-30",
       "title": "[10.30] 미국 9월 PCE 물가, 상승세 지속. 3/4분기 GDP 증가율은 1년래 최고 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,720.4",
@@ -1512,10 +1706,6 @@
           "value": "4.989",
           "change": "-1.11%"
         },
-        "eurusd": {
-          "value": "1.1198",
-          "change": "+0.38%"
-        },
         "usdjpy": {
           "value": "157.48",
           "change": "-0.22%"
@@ -1523,16 +1713,28 @@
         "jpy_krw": {
           "value": "849.7",
           "change": "-0.03%"
+        },
+        "nasdaq": {
+          "value": "25,437.0",
+          "change": "-2.86%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,770.3",
+          "change": "-1.09%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$77,198",
+          "change": "-0.74%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-10-29",
       "title": "[10.29] 10월 FOMC, 금리 동결. 인플레이션 높지만 12월 추가 인상 여부는 미정 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,744.0",
@@ -1570,10 +1772,6 @@
           "value": "5.045",
           "change": "+1.04%"
         },
-        "eurusd": {
-          "value": "1.1151",
-          "change": "+0.19%"
-        },
         "usdjpy": {
           "value": "157.70",
           "change": "-0.19%"
@@ -1581,16 +1779,28 @@
         "jpy_krw": {
           "value": "844.1",
           "change": "-0.84%"
+        },
+        "nasdaq": {
+          "value": "26,184.7",
+          "change": "-1.38%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,342.6",
+          "change": "-0.25%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$77,775",
+          "change": "-4.30%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-10-28",
       "title": "[10.28] 이란, 종전 조건 충족을 강조. 美 주요 투자은행은 Anthropic 우회 지원 참여 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,722.6",
@@ -1628,10 +1838,6 @@
           "value": "4.993",
           "change": "+0.14%"
         },
-        "eurusd": {
-          "value": "1.1127",
-          "change": "-0.42%"
-        },
         "usdjpy": {
           "value": "157.89",
           "change": "+0.23%"
@@ -1639,16 +1845,28 @@
         "jpy_krw": {
           "value": "846.2",
           "change": "+0.63%"
+        },
+        "nasdaq": {
+          "value": "26,549.8",
+          "change": "+0.27%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,475.1",
+          "change": "+0.19%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$81,268",
+          "change": "+0.57%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-10-27",
       "title": "[10.27] 이란·사우디, 주요 현안 논의. Anthropic 상장 신청은 AI 산업 가늠할 시험대 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,676.8",
@@ -1686,10 +1904,6 @@
           "value": "4.986",
           "change": "-0.04%"
         },
-        "eurusd": {
-          "value": "1.1176",
-          "change": "-0.37%"
-        },
         "usdjpy": {
           "value": "157.63",
           "change": "+0.51%"
@@ -1697,16 +1911,28 @@
         "jpy_krw": {
           "value": "840.2",
           "change": "-0.30%"
+        },
+        "nasdaq": {
+          "value": "26,477.8",
+          "change": "+1.18%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,377.6",
+          "change": "+0.03%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$80,805",
+          "change": "+1.00%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-10-26",
       "title": "2026년 10월 26일 글로벌 시장 브리핑",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,623.7",
@@ -1747,10 +1973,6 @@
           "change": "+0.71%",
           "suspect": true
         },
-        "eurusd": {
-          "value": "1.1221",
-          "change": "-0.01%"
-        },
         "usdjpy": {
           "value": "157.13",
           "change": "+0.41%"
@@ -1758,16 +1980,28 @@
         "jpy_krw": {
           "value": "842.0",
           "change": "-0.36%"
+        },
+        "nasdaq": {
+          "value": "26,169.4",
+          "change": "+0.82%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,361.6",
+          "change": "+0.28%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$80,007",
+          "change": "-0.02%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-10-24",
       "title": "2026년 10월 24일 글로벌 시장 브리핑",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,623.7",
@@ -1805,10 +2039,6 @@
           "value": "4.988",
           "change": "+0.71%"
         },
-        "eurusd": {
-          "value": "1.1204",
-          "change": "-0.15%"
-        },
         "usdjpy": {
           "value": "156.81",
           "change": "+0.20%"
@@ -1816,16 +2046,28 @@
         "jpy_krw": {
           "value": "845.3",
           "change": "-0.17%"
+        },
+        "nasdaq": {
+          "value": "25,955.3",
+          "change": "-0.21%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,215.2",
+          "change": "-1.23%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$80,791",
+          "change": "-0.35%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-10-23",
       "title": "[10.23] 미국, 중간선거 이후 이란 공격 계획. 나스닥지수는 AI 우려 등으로 큰 폭 하락 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,663.4",
@@ -1863,10 +2105,6 @@
           "value": "4.953",
           "change": "-3.75%"
         },
-        "eurusd": {
-          "value": "1.1228",
-          "change": "-0.06%"
-        },
         "usdjpy": {
           "value": "156.25",
           "change": "-1.19%"
@@ -1874,16 +2112,28 @@
         "jpy_krw": {
           "value": "846.0",
           "change": "-0.09%"
+        },
+        "nasdaq": {
+          "value": "25,955.3",
+          "change": "-0.21%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,215.2",
+          "change": "-1.23%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$81,074",
+          "change": "-0.29%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-10-22",
       "title": "[10.22] 美 Meta의 3/4분기 실적, 예상치 상회. 이란은 호르무즈 통과 유조선 공격 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,757.2",
@@ -1921,10 +2171,6 @@
           "value": "5.146",
           "change": "+0.57%"
         },
-        "eurusd": {
-          "value": "1.1237",
-          "change": "+0.09%"
-        },
         "usdjpy": {
           "value": "158.22",
           "change": "-0.03%"
@@ -1932,16 +2178,28 @@
         "jpy_krw": {
           "value": "838.4",
           "change": "-0.12%"
+        },
+        "nasdaq": {
+          "value": "26,008.9",
+          "change": "-2.60%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,868.0",
+          "change": "+0.02%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$81,312",
+          "change": "-3.21%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-10-21",
       "title": "[10.21] 일부 언론, 미국과 이란 평화 협정 체결 근접. 트럼프는 우크라이나에 합의 촉구 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,712.6",
@@ -1979,10 +2237,6 @@
           "value": "5.117",
           "change": "-0.37%"
         },
-        "eurusd": {
-          "value": "1.1232",
-          "change": "+0.15%"
-        },
         "usdjpy": {
           "value": "158.34",
           "change": "-0.12%"
@@ -1990,16 +2244,28 @@
         "jpy_krw": {
           "value": "836.5",
           "change": "-0.25%"
+        },
+        "nasdaq": {
+          "value": "26,702.9",
+          "change": "+1.05%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,856.1",
+          "change": "+0.69%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$84,012",
+          "change": "+1.29%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-10-20",
       "title": "[10.20] 미국, 중국 및 러시아와 정상회담 가능. 후티 반군의 사우디 공격은 지속 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,690.7",
@@ -2037,10 +2303,6 @@
           "value": "5.136",
           "change": "+0.75%"
         },
-        "eurusd": {
-          "value": "1.1220",
-          "change": "-0.05%"
-        },
         "usdjpy": {
           "value": "158.54",
           "change": "+0.47%"
@@ -2048,16 +2310,28 @@
         "jpy_krw": {
           "value": "837.5",
           "change": "-0.47%"
+        },
+        "nasdaq": {
+          "value": "26,424.8",
+          "change": "-0.02%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,495.9",
+          "change": "+1.02%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$82,941",
+          "change": "+1.33%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-10-19",
       "title": "[10.19] 미국 트럼프, 對러 제재 및 관세 일부 유예. 이란에는 공격 재개 가능성 시사 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,659.4",
@@ -2098,10 +2372,6 @@
           "change": "+0.18%",
           "suspect": true
         },
-        "eurusd": {
-          "value": "1.1232",
-          "change": "+0.17%"
-        },
         "usdjpy": {
           "value": "157.78",
           "change": "-0.23%"
@@ -2109,16 +2379,28 @@
         "jpy_krw": {
           "value": "845.6",
           "change": "-0.27%"
+        },
+        "nasdaq": {
+          "value": "26,430.9",
+          "change": "+1.11%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,966.0",
+          "change": "-0.07%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$81,854",
+          "change": "-0.20%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-10-17",
       "title": "[10.17] 美 기술주, AI 투자 수익성 우려 및 자금조달 부담으로 약세 심화",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,659.4",
@@ -2156,10 +2438,6 @@
           "value": "5.098",
           "change": "+0.18%"
         },
-        "eurusd": {
-          "value": "1.1244",
-          "change": "+0.27%"
-        },
         "usdjpy": {
           "value": "157.99",
           "change": "-0.10%"
@@ -2167,16 +2445,28 @@
         "jpy_krw": {
           "value": "846.4",
           "change": "-0.33%"
+        },
+        "nasdaq": {
+          "value": "26,140.0",
+          "change": "-2.15%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,002.4",
+          "change": "-0.34%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$81,382",
+          "change": "-0.15%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-10-16",
       "title": "2026년 10월 16일 글로벌 시장 브리핑",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,744.1",
@@ -2214,10 +2504,6 @@
           "value": "5.089",
           "change": "-1.95%"
         },
-        "eurusd": {
-          "value": "1.1213",
-          "change": "+0.16%"
-        },
         "usdjpy": {
           "value": "158.14",
           "change": "+0.11%"
@@ -2225,16 +2511,28 @@
         "jpy_krw": {
           "value": "849.6",
           "change": "+0.03%"
+        },
+        "nasdaq": {
+          "value": "26,140.0",
+          "change": "-2.15%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,002.4",
+          "change": "-0.34%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$81,501",
+          "change": "-0.78%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-10-15",
       "title": "2026년 10월 15일 글로벌 시장 브리핑",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,718.9",
@@ -2272,10 +2570,6 @@
           "value": "5.190",
           "change": "-0.52%"
         },
-        "eurusd": {
-          "value": "1.1197",
-          "change": "-0.07%"
-        },
         "usdjpy": {
           "value": "157.86",
           "change": "-0.29%"
@@ -2283,16 +2577,28 @@
         "jpy_krw": {
           "value": "853.2",
           "change": "+0.44%"
+        },
+        "nasdaq": {
+          "value": "26,713.0",
+          "change": "+0.08%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,177.7",
+          "change": "+1.08%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$82,141",
+          "change": "+0.71%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-10-14",
       "title": "2026년 10월 14일 글로벌 시장 브리핑",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,805.5",
@@ -2330,10 +2636,6 @@
           "value": "5.217",
           "change": "-0.44%"
         },
-        "eurusd": {
-          "value": "1.1207",
-          "change": "+0.42%"
-        },
         "usdjpy": {
           "value": "158.49",
           "change": "-0.02%"
@@ -2341,16 +2643,28 @@
         "jpy_krw": {
           "value": "845.5",
           "change": "-0.28%"
+        },
+        "nasdaq": {
+          "value": "26,692.9",
+          "change": "-1.88%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,621.5",
+          "change": "-0.09%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$81,562",
+          "change": "-1.84%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-10-13",
       "title": "[10.13] 미국 클리블랜드 연은 총재, 추가 긴축 지지. 후티 반군은 사우디 공격 지속 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,807.2",
@@ -2388,10 +2702,6 @@
           "value": "5.240",
           "change": "-0.08%"
         },
-        "eurusd": {
-          "value": "1.1178",
-          "change": "-0.31%"
-        },
         "usdjpy": {
           "value": "158.25",
           "change": "+0.12%"
@@ -2399,16 +2709,28 @@
         "jpy_krw": {
           "value": "848.5",
           "change": "+0.73%"
+        },
+        "nasdaq": {
+          "value": "27,204.4",
+          "change": "-0.15%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,670.1",
+          "change": "-0.35%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$83,095",
+          "change": "+1.63%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-10-12",
       "title": "[10.12] 미국 트럼프, 러-우 에너지 휴전 합의. 이란은 미국의 종전 제안 답변에 불만 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,811.5",
@@ -2449,10 +2771,6 @@
           "change": "+0.25%",
           "suspect": true
         },
-        "eurusd": {
-          "value": "1.1218",
-          "change": "+0.05%"
-        },
         "usdjpy": {
           "value": "158.16",
           "change": "+0.06%"
@@ -2460,16 +2778,28 @@
         "jpy_krw": {
           "value": "843.9",
           "change": "-0.54%"
+        },
+        "nasdaq": {
+          "value": "27,245.9",
+          "change": "-0.44%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,850.6",
+          "change": "+0.38%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$81,763",
+          "change": "-2.29%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-10-10",
       "title": "2026년 10월 10일 글로벌 시장 브리핑",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,811.5",
@@ -2509,10 +2839,6 @@
           "value": "5.244",
           "change": "+0.25%"
         },
-        "eurusd": {
-          "value": "1.1206",
-          "change": "-0.06%"
-        },
         "usdjpy": {
           "value": "158.25",
           "change": "+0.12%"
@@ -2520,16 +2846,28 @@
         "jpy_krw": {
           "value": "847.9",
           "change": "-0.09%"
+        },
+        "nasdaq": {
+          "value": "27,366.2",
+          "change": "+0.64%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,654.9",
+          "change": "+0.83%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$82,912",
+          "change": "+0.44%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-10-09",
       "title": "[10.9] 연준 주요 인사, 금리 인상 필요하나 인상 시기는 유연성 필요. 美 국채 금리 하락",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,765.4",
@@ -2567,10 +2905,6 @@
           "value": "5.231",
           "change": "-0.87%"
         },
-        "eurusd": {
-          "value": "1.1227",
-          "change": "+0.23%"
-        },
         "usdjpy": {
           "value": "158.01",
           "change": "-0.03%"
@@ -2578,16 +2912,28 @@
         "jpy_krw": {
           "value": "850.3",
           "change": "+0.19%"
+        },
+        "nasdaq": {
+          "value": "27,366.2",
+          "change": "+0.64%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,654.9",
+          "change": "+0.83%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$82,546",
+          "change": "+1.07%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-10-08",
       "title": "[10.8] FOMC 의사록, 연내 1회 금리인상 적절. 美 1년 인플레이션 기대는 3년래 최고 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,801.8",
@@ -2625,10 +2971,6 @@
           "value": "5.277",
           "change": "+0.15%"
         },
-        "eurusd": {
-          "value": "1.1213",
-          "change": "-0.36%"
-        },
         "usdjpy": {
           "value": "157.78",
           "change": "-0.33%"
@@ -2636,16 +2978,28 @@
         "jpy_krw": {
           "value": "847.7",
           "change": "-0.12%"
+        },
+        "nasdaq": {
+          "value": "27,193.3",
+          "change": "-1.25%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,231.6",
+          "change": "+0.10%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$81,676",
+          "change": "-1.92%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-10-07",
       "title": "[10.7] 연준 주요 인사, 인플레이션 고려 시 금리 인상 필요. 美 주요 국채금리는 하락 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,818.9",
@@ -2683,10 +3037,6 @@
           "value": "5.269",
           "change": "-0.79%"
         },
-        "eurusd": {
-          "value": "1.1247",
-          "change": "+0.27%"
-        },
         "usdjpy": {
           "value": "158.37",
           "change": "+0.26%"
@@ -2694,16 +3044,28 @@
         "jpy_krw": {
           "value": "845.0",
           "change": "-0.28%"
+        },
+        "nasdaq": {
+          "value": "27,538.7",
+          "change": "-0.22%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,179.9",
+          "change": "-0.66%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$83,276",
+          "change": "-2.67%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-10-06",
       "title": "2026년 10월 06일 글로벌 시장 브리핑",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,774.0",
@@ -2741,10 +3103,6 @@
           "value": "5.311",
           "change": "+0.64%"
         },
-        "eurusd": {
-          "value": "1.1218",
-          "change": "-0.32%"
-        },
         "usdjpy": {
           "value": "157.94",
           "change": "+0.13%"
@@ -2753,16 +3111,28 @@
           "value": "850.6",
           "change": "+0.10%",
           "suspect": true
+        },
+        "nasdaq": {
+          "value": "27,599.8",
+          "change": "+0.45%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,521.3",
+          "change": "+0.49%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$85,558",
+          "change": "-0.27%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-10-05",
       "title": "[10.5] 미국 트럼프, 클레이턴 국가정보국 국장을 AI 태스크포스 총괄 책임자로 지명",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,722.7",
@@ -2805,10 +3175,6 @@
           "change": "+0.76%",
           "suspect": true
         },
-        "eurusd": {
-          "value": "1.1245",
-          "change": "-0.04%"
-        },
         "usdjpy": {
           "value": "157.68",
           "change": "-0.16%"
@@ -2816,16 +3182,28 @@
         "jpy_krw": {
           "value": "850.6",
           "change": "-1.11%"
+        },
+        "nasdaq": {
+          "value": "27,477.3",
+          "change": "+1.05%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,267.9",
+          "change": "+0.18%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$85,787",
+          "change": "-0.80%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-10-03",
       "title": "[10.3] 미국 고용지표, 예상 하회했으나 안정적 균형상태 지속",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,722.7",
@@ -2863,10 +3241,6 @@
           "value": "5.277",
           "change": "+0.76%"
         },
-        "eurusd": {
-          "value": "1.1257",
-          "change": "+0.07%"
-        },
         "usdjpy": {
           "value": "157.83",
           "change": "-0.06%"
@@ -2874,16 +3248,28 @@
         "jpy_krw": {
           "value": "853.2",
           "change": "-0.81%"
+        },
+        "nasdaq": {
+          "value": "27,190.9",
+          "change": "+1.19%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,177.0",
+          "change": "+0.49%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$84,764",
+          "change": "+0.32%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-10-02",
       "title": "[10.2] 연준 제퍼슨 부의장, 금리인상 판단에 시간 필요. 미국은 이란에 추가 파병 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,666.5",
@@ -2921,10 +3307,6 @@
           "value": "5.237",
           "change": "-1.06%"
         },
-        "eurusd": {
-          "value": "1.1238",
-          "change": "-0.78%"
-        },
         "usdjpy": {
           "value": "158.13",
           "change": "+0.36%"
@@ -2932,16 +3314,28 @@
         "jpy_krw": {
           "value": "861.1",
           "change": "+0.11%"
+        },
+        "nasdaq": {
+          "value": "27,190.9",
+          "change": "+1.19%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,177.0",
+          "change": "+0.49%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$84,497",
+          "change": "-0.42%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-10-01",
       "title": "[10.1] 미국 8월 근원 PCE 물가 상승률, 예상치 하회. 장기 국채금리는 상승 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,651.5",
@@ -2979,10 +3373,6 @@
           "value": "5.293",
           "change": "+0.72%"
         },
-        "eurusd": {
-          "value": "1.1339",
-          "change": "-0.01%"
-        },
         "usdjpy": {
           "value": "157.94",
           "change": "+0.34%"
@@ -2990,16 +3380,28 @@
         "jpy_krw": {
           "value": "861.3",
           "change": "-0.14%"
+        },
+        "nasdaq": {
+          "value": "26,871.6",
+          "change": "+0.04%",
+          "derived": true
+        },
+        "dow": {
+          "value": "50,926.6",
+          "change": "+0.04%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$84,853",
+          "change": "+1.55%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-09-30",
       "title": "2026년 09월 30일 글로벌 시장 브리핑",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,670.8",
@@ -3037,10 +3439,6 @@
           "value": "5.255",
           "change": "+0.29%"
         },
-        "eurusd": {
-          "value": "1.1343",
-          "change": "-0.26%"
-        },
         "usdjpy": {
           "value": "156.87",
           "change": "-0.31%"
@@ -3048,16 +3446,28 @@
         "jpy_krw": {
           "value": "865.0",
           "change": "+0.56%"
+        },
+        "nasdaq": {
+          "value": "26,861.1",
+          "change": "+0.24%",
+          "derived": true
+        },
+        "dow": {
+          "value": "50,906.1",
+          "change": "-0.86%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$83,554",
+          "change": "-0.08%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-09-29",
       "title": "[9.29] 이란, 미국과의 추가 협상 계획 無. 미국 트럼프 대통령은 자국의 승리 전망 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,683.7",
@@ -3095,27 +3505,35 @@
           "value": "5.240",
           "change": "+1.08%"
         },
-        "eurusd": {
-          "value": "1.1371",
-          "change": "-0.06%"
-        },
         "usdjpy": {
           "value": "157.46",
-          "change": "-0.00%"
+          "change": "0.00%"
         },
         "jpy_krw": {
           "value": "863.4",
           "change": "-0.06%"
+        },
+        "nasdaq": {
+          "value": "26,797.5",
+          "change": "-0.09%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,349.9",
+          "change": "-0.26%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$83,622",
+          "change": "+0.14%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-09-28",
       "title": "[9.28] 미국 트럼프, 이란의 ‘7일 계획’ 거절했으나 금주 내 추가 회담 예상 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,743.4",
@@ -3156,10 +3574,6 @@
           "change": "+0.43%",
           "suspect": true
         },
-        "eurusd": {
-          "value": "1.1388",
-          "change": "+0.12%"
-        },
         "usdjpy": {
           "value": "157.82",
           "change": "-0.63%"
@@ -3167,16 +3581,28 @@
         "jpy_krw": {
           "value": "860.4",
           "change": "-0.24%"
+        },
+        "nasdaq": {
+          "value": "26,820.4",
+          "change": "-0.92%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,481.5",
+          "change": "-0.67%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$83,503",
+          "change": "-1.13%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-09-26",
       "title": "[9.26] 미국 10년물 국채금리, 유가 하락 속 4영업일 만에 하락. 30년물은 추가 상승",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,743.4",
@@ -3216,10 +3642,6 @@
           "value": "5.184",
           "change": "+0.43%"
         },
-        "eurusd": {
-          "value": "1.1392",
-          "change": "+0.15%"
-        },
         "usdjpy": {
           "value": "157.18",
           "change": "-1.02%"
@@ -3227,16 +3649,28 @@
         "jpy_krw": {
           "value": "864.1",
           "change": "+0.37%"
+        },
+        "nasdaq": {
+          "value": "27,068.7",
+          "change": "+0.48%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,828.6",
+          "change": "+0.93%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$84,406",
+          "change": "+0.44%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-09-25",
       "title": "2026년 09월 25일 글로벌 시장 브리핑",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,704.1",
@@ -3276,10 +3710,6 @@
           "value": "5.162",
           "change": "+0.94%"
         },
-        "eurusd": {
-          "value": "1.1374",
-          "change": "-0.07%"
-        },
         "usdjpy": {
           "value": "158.72",
           "change": "+0.29%"
@@ -3288,16 +3718,28 @@
           "value": "863.4",
           "change": "+0.29%",
           "suspect": true
+        },
+        "nasdaq": {
+          "value": "27,068.7",
+          "change": "+0.48%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,828.6",
+          "change": "+0.93%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$84,035",
+          "change": "-0.41%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-09-24",
       "title": "[9.24] 미국 9월 PMI, 5년래 최고치로 상승하며 금리인상 우려 확대 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": false,
       "market_data": {
         "sp500": {
           "value": "7,706.0",
@@ -3335,10 +3777,6 @@
           "value": "5.114",
           "change": "+3.04%"
         },
-        "eurusd": {
-          "value": "1.1382",
-          "change": "-0.58%"
-        },
         "usdjpy": {
           "value": "158.19",
           "change": "+0.46%"
@@ -3346,20 +3784,32 @@
         "jpy_krw": {
           "value": "863.4",
           "change": "+0.29%"
+        },
+        "nasdaq": {
+          "value": "26,939.4",
+          "change": "+0.01%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,350.0",
+          "change": "-0.31%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$84,379",
+          "change": "-0.00%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-09-23",
       "title": "[9.23] 미국 트럼프, 중간선거 이후 이란과 합의 가능. 유가는 2주 만에 최저 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,764.6",
-          "change": "-0.00%"
+          "change": "0.00%"
         },
         "kospi": {
           "value": "7,104.79",
@@ -3393,10 +3843,6 @@
           "value": "4.968",
           "change": "+0.10%"
         },
-        "eurusd": {
-          "value": "1.1452",
-          "change": "-0.11%"
-        },
         "usdjpy": {
           "value": "157.50",
           "change": "+0.08%"
@@ -3404,16 +3850,28 @@
         "jpy_krw": {
           "value": "856.3",
           "change": "-0.54%"
+        },
+        "nasdaq": {
+          "value": "26,936.0",
+          "change": "-1.13%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,511.6",
+          "change": "-0.68%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$84,383",
+          "change": "-2.08%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-09-22",
       "title": "[9.22] 미국 트럼프, 이란 대통령과 대화 가능. 美中 고위급 협상은 안정적 관계 의지 표명 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,764.7",
@@ -3451,10 +3909,6 @@
           "value": "4.963",
           "change": "-0.70%"
         },
-        "eurusd": {
-          "value": "1.1473",
-          "change": "-0.06%"
-        },
         "usdjpy": {
           "value": "157.35",
           "change": "+0.19%"
@@ -3462,16 +3916,28 @@
         "jpy_krw": {
           "value": "865.0",
           "change": "-0.99%"
+        },
+        "nasdaq": {
+          "value": "27,244.3",
+          "change": "+0.45%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,863.7",
+          "change": "-0.36%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$86,172",
+          "change": "-0.50%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-09-21",
       "title": "[9.21] 미국 트럼프, 對이란 대응 결정 단계. 이란은 봉쇄 해제 등 종전 조건 전달 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,650.5",
@@ -3512,10 +3978,6 @@
           "change": "+1.03%",
           "suspect": true
         },
-        "eurusd": {
-          "value": "1.1482",
-          "change": "+0.06%"
-        },
         "usdjpy": {
           "value": "156.96",
           "change": "+0.53%"
@@ -3523,16 +3985,28 @@
         "jpy_krw": {
           "value": "883.0",
           "change": "-0.15%"
+        },
+        "nasdaq": {
+          "value": "27,122.1",
+          "change": "+2.26%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,048.8",
+          "change": "+0.71%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$86,603",
+          "change": "+6.73%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-09-19",
       "title": "[9.19] 미국 트럼프, 후티 반군과 대화 중. 파키스탄은 사우디 지원 의지 확인 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,650.5",
@@ -3564,15 +4038,11 @@
         },
         "dxy": {
           "value": "100.21",
-          "change": "-0.00%"
+          "change": "0.00%"
         },
         "us10y": {
           "value": "4.998",
           "change": "+1.03%"
-        },
-        "eurusd": {
-          "value": "1.1489",
-          "change": "+0.11%"
         },
         "usdjpy": {
           "value": "156.85",
@@ -3581,16 +4051,28 @@
         "jpy_krw": {
           "value": "884.7",
           "change": "-0.10%"
+        },
+        "nasdaq": {
+          "value": "26,522.5",
+          "change": "+0.39%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,682.6",
+          "change": "-0.18%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$81,234",
+          "change": "+0.41%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-09-18",
       "title": "[9.18] 미국 트럼프, 대규모 이란 공격 여부 중대한 기로. 사우디는 원유 공급 확대 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,637.8",
@@ -3628,10 +4110,6 @@
           "value": "4.947",
           "change": "-1.18%"
         },
-        "eurusd": {
-          "value": "1.1482",
-          "change": "+0.11%"
-        },
         "usdjpy": {
           "value": "156.20",
           "change": "+0.12%"
@@ -3639,16 +4117,28 @@
         "jpy_krw": {
           "value": "885.2",
           "change": "-0.10%"
+        },
+        "nasdaq": {
+          "value": "26,522.5",
+          "change": "+0.39%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,682.6",
+          "change": "-0.18%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$80,901",
+          "change": "+5.89%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-09-17",
       "title": "[9.17] 9월 FOMC, 0.25%p 인상. 점도표는 연내 1회의 추가 인상을 시사 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,551.8",
@@ -3686,10 +4176,6 @@
           "value": "5.006",
           "change": "+0.20%"
         },
-        "eurusd": {
-          "value": "1.1469",
-          "change": "-0.59%"
-        },
         "usdjpy": {
           "value": "156.02",
           "change": "+0.48%"
@@ -3697,16 +4183,28 @@
         "jpy_krw": {
           "value": "882.7",
           "change": "+0.10%"
+        },
+        "nasdaq": {
+          "value": "26,418.3",
+          "change": "+1.69%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,778.0",
+          "change": "+0.61%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$76,404",
+          "change": "+0.33%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-09-16",
       "title": "[9.16] 미국 10년물 국채수익률, ‘07년 이후 최고. 트럼프는 지속적인 AI 개발 의지 피력 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,585.7",
@@ -3744,10 +4242,6 @@
           "value": "4.996",
           "change": "+0.71%"
         },
-        "eurusd": {
-          "value": "1.1539",
-          "change": "-0.08%"
-        },
         "usdjpy": {
           "value": "155.30",
           "change": "+0.59%"
@@ -3755,16 +4249,28 @@
         "jpy_krw": {
           "value": "881.5",
           "change": "+0.25%"
+        },
+        "nasdaq": {
+          "value": "25,978.4",
+          "change": "-0.01%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,461.9",
+          "change": "-1.21%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$76,150",
+          "change": "+0.71%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-09-15",
       "title": "[9.15] 미국 트럼프, AI 개발 속도 조절 주장 강하게 비판. 유가와 국채금리 상승은 지속 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,620.0",
@@ -3802,10 +4308,6 @@
           "value": "4.961",
           "change": "-0.28%"
         },
-        "eurusd": {
-          "value": "1.1547",
-          "change": "-0.40%"
-        },
         "usdjpy": {
           "value": "154.58",
           "change": "+0.75%"
@@ -3813,16 +4315,28 @@
         "jpy_krw": {
           "value": "872.1",
           "change": "-0.23%"
+        },
+        "nasdaq": {
+          "value": "25,981.6",
+          "change": "-0.78%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,093.1",
+          "change": "-0.63%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$75,613",
+          "change": "-3.26%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-09-14",
       "title": "[9.14] 9월 FOMC, 금리인상 전망 많은 편. 일부 완화적 신호 발신 여부에 관심 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,657.0",
@@ -3863,10 +4377,6 @@
           "change": "+0.63%",
           "suspect": true
         },
-        "eurusd": {
-          "value": "1.1596",
-          "change": "-0.12%"
-        },
         "usdjpy": {
           "value": "153.48",
           "change": "-0.65%"
@@ -3874,16 +4384,28 @@
         "jpy_krw": {
           "value": "876.7",
           "change": "+0.33%"
+        },
+        "nasdaq": {
+          "value": "26,186.4",
+          "change": "-0.56%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,421.2",
+          "change": "-0.29%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$78,163",
+          "change": "+1.72%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-09-12",
       "title": "[9.12] 미국, 근원 CPI 예상치 상회로 9월 금리인상 기대 확대",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,657.0",
@@ -3921,10 +4443,6 @@
           "value": "4.975",
           "change": "+0.63%"
         },
-        "eurusd": {
-          "value": "1.1602",
-          "change": "-0.07%"
-        },
         "usdjpy": {
           "value": "153.55",
           "change": "-0.60%"
@@ -3932,16 +4450,28 @@
         "jpy_krw": {
           "value": "874.7",
           "change": "-0.05%"
+        },
+        "nasdaq": {
+          "value": "26,333.0",
+          "change": "+0.96%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,573.3",
+          "change": "+0.98%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$77,270",
+          "change": "+0.12%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-09-11",
       "title": "[9.11] 미국 국채금리 및 유가, 동반 급등. 9월 FOMC 앞두고 금리인상 가능성 증가 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,591.7",
@@ -3979,10 +4509,6 @@
           "value": "4.944",
           "change": "+2.21%"
         },
-        "eurusd": {
-          "value": "1.1616",
-          "change": "-0.16%"
-        },
         "usdjpy": {
           "value": "154.43",
           "change": "+0.56%"
@@ -3990,16 +4516,28 @@
         "jpy_krw": {
           "value": "872.6",
           "change": "-0.29%"
+        },
+        "nasdaq": {
+          "value": "26,333.0",
+          "change": "+0.96%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,573.3",
+          "change": "+0.98%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$77,174",
+          "change": "+0.79%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-09-10",
       "title": "2026년 09월 10일 글로벌 시장 브리핑",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,636.4",
@@ -4037,11 +4575,6 @@
           "value": "4.837",
           "change": "+0.65%"
         },
-        "eurusd": {
-          "value": "1.1635",
-          "change": "+0.06%",
-          "suspect": true
-        },
         "usdjpy": {
           "value": "153.62",
           "change": "+0.09%"
@@ -4049,16 +4582,28 @@
         "jpy_krw": {
           "value": "872.1",
           "change": "-0.24%"
+        },
+        "nasdaq": {
+          "value": "26,081.7",
+          "change": "-0.65%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,064.1",
+          "change": "-0.60%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$76,568",
+          "change": "-2.16%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-09-09",
       "title": "2026년 09월 09일 글로벌 시장 브리핑",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,673.5",
@@ -4096,10 +4641,6 @@
           "value": "4.806",
           "change": "+0.46%"
         },
-        "eurusd": {
-          "value": "1.1635",
-          "change": "+0.06%"
-        },
         "usdjpy": {
           "value": "153.35",
           "change": "-0.33%"
@@ -4107,16 +4648,28 @@
         "jpy_krw": {
           "value": "873.8",
           "change": "+0.11%"
+        },
+        "nasdaq": {
+          "value": "26,253.3",
+          "change": "-0.64%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,380.7",
+          "change": "-0.77%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$78,260",
+          "change": "-0.23%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-09-08",
       "title": "[9.8] 국제 유가, 6주 만에 최고치. 중동 긴장 지속되고 사우디 석유시설은 피격 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,718.6",
@@ -4156,10 +4709,6 @@
           "change": "+0.46%",
           "suspect": true
         },
-        "eurusd": {
-          "value": "1.1632",
-          "change": "+0.15%"
-        },
         "usdjpy": {
           "value": "153.56",
           "change": "-1.69%"
@@ -4167,16 +4716,28 @@
         "jpy_krw": {
           "value": "873.4",
           "change": "-0.03%"
+        },
+        "nasdaq": {
+          "value": "26,421.4",
+          "change": "-0.32%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,786.1",
+          "change": "-1.18%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$78,439",
+          "change": "-0.86%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-09-07",
       "title": "[9.7] 미국과 이란, 무력충돌 지속. 美 8월 근원 소비자물가는 상승세 둔화 예상 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,718.6",
@@ -4217,10 +4778,6 @@
           "change": "+0.46%",
           "suspect": true
         },
-        "eurusd": {
-          "value": "1.1617",
-          "change": "-0.10%"
-        },
         "usdjpy": {
           "value": "156.22",
           "change": "+0.36%",
@@ -4229,16 +4786,28 @@
         "jpy_krw": {
           "value": "861.9",
           "change": "-0.22%"
+        },
+        "nasdaq": {
+          "value": "26,507.0",
+          "change": "-0.29%",
+          "derived": true
+        },
+        "dow": {
+          "value": "53,414.2",
+          "change": "-0.51%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$79,116",
+          "change": "-1.54%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-09-05",
       "title": "[9.5] 미국 8월 비농업고용지수, 예상을 큰 폭 상회하며 급증 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,718.6",
@@ -4276,10 +4845,6 @@
           "value": "4.784",
           "change": "+0.46%"
         },
-        "eurusd": {
-          "value": "1.1621",
-          "change": "-0.06%"
-        },
         "usdjpy": {
           "value": "156.22",
           "change": "+0.36%"
@@ -4287,16 +4852,28 @@
         "jpy_krw": {
           "value": "862.2",
           "change": "-0.91%"
+        },
+        "nasdaq": {
+          "value": "26,507.0",
+          "change": "-0.29%",
+          "derived": true
+        },
+        "dow": {
+          "value": "53,414.2",
+          "change": "-0.51%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$79,824",
+          "change": "+0.19%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-09-04",
       "title": "2026년 09월 04일 글로벌 시장 브리핑",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,747.7",
@@ -4334,10 +4911,6 @@
           "value": "4.762",
           "change": "-0.71%"
         },
-        "eurusd": {
-          "value": "1.1632",
-          "change": "+0.40%"
-        },
         "usdjpy": {
           "value": "155.59",
           "change": "-2.10%"
@@ -4345,16 +4918,28 @@
         "jpy_krw": {
           "value": "872.0",
           "change": "+0.21%"
+        },
+        "nasdaq": {
+          "value": "26,507.0",
+          "change": "-0.29%",
+          "derived": true
+        },
+        "dow": {
+          "value": "53,414.2",
+          "change": "-0.51%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$79,672",
+          "change": "-1.97%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-09-03",
       "title": "2026년 09월 03일 글로벌 시장 브리핑",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,666.6",
@@ -4393,11 +4978,6 @@
           "change": "+0.00%",
           "suspect": true
         },
-        "eurusd": {
-          "value": "1.1592",
-          "change": "-0.03%",
-          "suspect": true
-        },
         "usdjpy": {
           "value": "158.84",
           "change": "-0.85%"
@@ -4405,16 +4985,28 @@
         "jpy_krw": {
           "value": "856.5",
           "change": "-0.03%"
+        },
+        "nasdaq": {
+          "value": "26,584.1",
+          "change": "+1.40%",
+          "derived": true
+        },
+        "dow": {
+          "value": "53,686.1",
+          "change": "+1.18%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$81,272",
+          "change": "+5.14%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-09-02",
       "title": "[9.2] 미국과 이란, 무력공방 지속. 美 재무장관은 對이란 제재·일본 통화정책 지지 강조 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,631.5",
@@ -4452,10 +5044,6 @@
           "value": "4.796",
           "change": "+0.80%"
         },
-        "eurusd": {
-          "value": "1.1592",
-          "change": "-0.22%"
-        },
         "usdjpy": {
           "value": "160.18",
           "change": "+0.27%"
@@ -4463,16 +5051,28 @@
         "jpy_krw": {
           "value": "855.6",
           "change": "-0.35%"
+        },
+        "nasdaq": {
+          "value": "26,217.8",
+          "change": "+0.45%",
+          "derived": true
+        },
+        "dow": {
+          "value": "53,061.9",
+          "change": "+0.56%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$77,300",
+          "change": "-0.13%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-09-01",
       "title": "[9.1] 미국, 이란과 무력 충돌 재개. 재무장관은 국채금리·엔화 환율 관련 자신감 피력 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,686.1",
@@ -4510,10 +5110,6 @@
           "value": "4.758",
           "change": "+0.81%"
         },
-        "eurusd": {
-          "value": "1.1617",
-          "change": "+0.24%"
-        },
         "usdjpy": {
           "value": "159.82",
           "change": "-0.19%"
@@ -4521,16 +5117,28 @@
         "jpy_krw": {
           "value": "857.9",
           "change": "+0.09%"
+        },
+        "nasdaq": {
+          "value": "26,099.8",
+          "change": "-1.03%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,766.9",
+          "change": "-0.79%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$77,404",
+          "change": "-1.46%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-08-31",
       "title": "[8.31] 미국 8월 고용, 전월비 증가 예상. 다만 9월 금리인상 관련 확정적 판단 경계 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,711.8",
@@ -4571,10 +5179,6 @@
           "change": "+1.03%",
           "suspect": true
         },
-        "eurusd": {
-          "value": "1.1596",
-          "change": "-0.52%"
-        },
         "usdjpy": {
           "value": "160.02",
           "change": "+0.44%"
@@ -4582,16 +5186,28 @@
         "jpy_krw": {
           "value": "861.7",
           "change": "-0.09%"
+        },
+        "nasdaq": {
+          "value": "26,370.9",
+          "change": "-0.12%",
+          "derived": true
+        },
+        "dow": {
+          "value": "53,185.9",
+          "change": "-0.70%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$78,549",
+          "change": "+1.13%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-08-29",
       "title": "[8.29] 워시 연준의장, 물가 상승률이 충분히 둔화하지 않으면 추가 대응 필요 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,711.8",
@@ -4629,10 +5245,6 @@
           "value": "4.720",
           "change": "+1.03%"
         },
-        "eurusd": {
-          "value": "1.1587",
-          "change": "-0.59%"
-        },
         "usdjpy": {
           "value": "160.04",
           "change": "+0.45%"
@@ -4640,16 +5252,28 @@
         "jpy_krw": {
           "value": "862.5",
           "change": "-0.54%"
+        },
+        "nasdaq": {
+          "value": "26,402.4",
+          "change": "-0.52%",
+          "derived": true
+        },
+        "dow": {
+          "value": "53,560.0",
+          "change": "-0.02%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$78,246",
+          "change": "+0.53%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-08-28",
       "title": "[8.28] 미국 백악관, 이란에 경제 압박으로 대응. 여타국과의 무역도 강경 기조 유지 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,731.0",
@@ -4687,10 +5311,6 @@
           "value": "4.672",
           "change": "+0.17%"
         },
-        "eurusd": {
-          "value": "1.1650",
-          "change": "-0.05%"
-        },
         "usdjpy": {
           "value": "159.52",
           "change": "+0.17%"
@@ -4698,16 +5318,28 @@
         "jpy_krw": {
           "value": "860.5",
           "change": "-0.76%"
+        },
+        "nasdaq": {
+          "value": "26,402.4",
+          "change": "-0.52%",
+          "derived": true
+        },
+        "dow": {
+          "value": "53,560.0",
+          "change": "-0.02%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$77,830",
+          "change": "-3.03%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-08-27",
       "title": "[8.27] 미국 7월 PCE 물가 상승률, 예상치 상회. Nvidia는 향후 높은 매출 증가율 기대 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,675.7",
@@ -4745,10 +5377,6 @@
           "value": "4.664",
           "change": "+0.54%"
         },
-        "eurusd": {
-          "value": "1.1659",
-          "change": "-0.13%"
-        },
         "usdjpy": {
           "value": "159.34",
           "change": "+0.07%"
@@ -4756,16 +5384,28 @@
         "jpy_krw": {
           "value": "866.9",
           "change": "-0.34%"
+        },
+        "nasdaq": {
+          "value": "26,541.3",
+          "change": "+1.57%",
+          "derived": true
+        },
+        "dow": {
+          "value": "53,569.4",
+          "change": "+0.20%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$80,258",
+          "change": "+1.56%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-08-26",
       "title": "[8.25] 미국, 對이란 경제적 고립 제재 강화. 재무부의 대규모 장기 국채 매입도 예상 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,677.3",
@@ -4803,10 +5443,6 @@
           "value": "4.639",
           "change": "-1.38%"
         },
-        "eurusd": {
-          "value": "1.1680",
-          "change": "+0.10%"
-        },
         "usdjpy": {
           "value": "159.19",
           "change": "+0.03%"
@@ -4814,16 +5450,28 @@
         "jpy_krw": {
           "value": "868.9",
           "change": "-0.09%"
+        },
+        "nasdaq": {
+          "value": "26,130.2",
+          "change": "-0.08%",
+          "derived": true
+        },
+        "dow": {
+          "value": "53,463.9",
+          "change": "-0.21%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$79,027",
+          "change": "+0.59%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-08-25",
       "title": "[8.24] 미국 트럼프, 이란은 ‘올바른 합의’ 준비 부족. 캐나다에는 협상 결렬로 50% 관세 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,652.9",
@@ -4861,10 +5509,6 @@
           "value": "4.704",
           "change": "-0.72%"
         },
-        "eurusd": {
-          "value": "1.1669",
-          "change": "-0.11%"
-        },
         "usdjpy": {
           "value": "159.09",
           "change": "+0.12%"
@@ -4872,16 +5516,28 @@
         "jpy_krw": {
           "value": "869.7",
           "change": "-0.33%"
+        },
+        "nasdaq": {
+          "value": "26,151.3",
+          "change": "+0.66%",
+          "derived": true
+        },
+        "dow": {
+          "value": "53,577.4",
+          "change": "+0.30%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$78,565",
+          "change": "-0.51%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-08-24",
       "title": "주간 이슈(8.24) : 잭슨홀 미팅, 중동 상황, 미국 PCE, 엔비디아, 금통위회의에 주목",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,674.4",
@@ -4924,10 +5580,6 @@
           "change": "+0.89%",
           "suspect": true
         },
-        "eurusd": {
-          "value": "1.1680",
-          "change": "-0.07%"
-        },
         "usdjpy": {
           "value": "158.96",
           "change": "+0.05%"
@@ -4935,16 +5587,28 @@
         "jpy_krw": {
           "value": "872.8",
           "change": "-0.53%"
+        },
+        "nasdaq": {
+          "value": "25,980.2",
+          "change": "-0.77%",
+          "derived": true
+        },
+        "dow": {
+          "value": "53,417.2",
+          "change": "+0.26%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$78,964",
+          "change": "+1.55%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-08-22",
       "title": "[8.22] 주요국 8월 PMI 예비치, 민간부문 경제활동 개선 시사",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,674.4",
@@ -4983,10 +5647,6 @@
           "value": "4.738",
           "change": "+0.89%"
         },
-        "eurusd": {
-          "value": "1.1678",
-          "change": "-0.08%"
-        },
         "usdjpy": {
           "value": "158.86",
           "change": "-0.01%"
@@ -4994,16 +5654,28 @@
         "jpy_krw": {
           "value": "872.7",
           "change": "-0.53%"
+        },
+        "nasdaq": {
+          "value": "26,180.5",
+          "change": "+0.43%",
+          "derived": true
+        },
+        "dow": {
+          "value": "53,277.0",
+          "change": "+0.98%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$77,083",
+          "change": "-1.60%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-08-21",
       "title": "[8.20] 美 재무부, 장기 국채 바이백(buybacks) 상한을 최소 40억 달러로 2배 가량 확대 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,641.2",
@@ -5041,10 +5713,6 @@
           "value": "4.696",
           "change": "+0.92%"
         },
-        "eurusd": {
-          "value": "1.1686",
-          "change": "+0.11%"
-        },
         "usdjpy": {
           "value": "158.95",
           "change": "+0.43%"
@@ -5052,16 +5720,28 @@
         "jpy_krw": {
           "value": "877.2",
           "change": "-0.26%"
+        },
+        "nasdaq": {
+          "value": "26,180.5",
+          "change": "+0.43%",
+          "derived": true
+        },
+        "dow": {
+          "value": "53,277.0",
+          "change": "+0.98%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$78,335",
+          "change": "+7.26%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-08-20",
       "title": "[8.19] 이란, 호르무즈 개방 불가. 미국 트럼프 대통령도 이란과의 대화 없다고 강조 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,708.0",
@@ -5099,10 +5779,6 @@
           "value": "4.653",
           "change": "-1.13%"
         },
-        "eurusd": {
-          "value": "1.1681",
-          "change": "+0.88%"
-        },
         "usdjpy": {
           "value": "158.12",
           "change": "-0.90%"
@@ -5110,16 +5786,28 @@
         "jpy_krw": {
           "value": "879.4",
           "change": "-0.68%"
+        },
+        "nasdaq": {
+          "value": "26,067.2",
+          "change": "-1.00%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,759.2",
+          "change": "-1.32%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$73,033",
+          "change": "+5.44%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-08-19",
       "title": "[8.18] 미국 트럼프, 對이란 종전 합의 서두르지 않을 방침. 종전에는 이란 항복이 필요 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,691.8",
@@ -5157,10 +5845,6 @@
           "value": "4.706",
           "change": "-0.38%"
         },
-        "eurusd": {
-          "value": "1.1579",
-          "change": "-0.03%"
-        },
         "usdjpy": {
           "value": "159.60",
           "change": "+0.16%"
@@ -5168,16 +5852,28 @@
         "jpy_krw": {
           "value": "885.5",
           "change": "-0.41%"
+        },
+        "nasdaq": {
+          "value": "26,331.1",
+          "change": "+0.16%",
+          "derived": true
+        },
+        "dow": {
+          "value": "53,463.1",
+          "change": "+0.22%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$69,266",
+          "change": "+7.09%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-08-18",
       "title": "[8.17] 美 경제민심 악화, 11월 중간선거에서 공화당 부담요인으로 작용할 가능성 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,745.1",
@@ -5217,10 +5913,6 @@
           "value": "4.724",
           "change": "+0.60%"
         },
-        "eurusd": {
-          "value": "1.1583",
-          "change": "+0.08%"
-        },
         "usdjpy": {
           "value": "159.42",
           "change": "+0.12%"
@@ -5228,16 +5920,28 @@
         "jpy_krw": {
           "value": "889.1",
           "change": "-0.15%"
+        },
+        "nasdaq": {
+          "value": "26,289.7",
+          "change": "-1.33%",
+          "derived": true
+        },
+        "dow": {
+          "value": "53,343.4",
+          "change": "-0.22%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$64,681",
+          "change": "+0.27%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-08-17",
       "title": "[8.15] 미국 7월 소매판매 및 미시간대 8월 소비자 심리지수 모두 예상치 하회",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,785.8",
@@ -5281,10 +5985,6 @@
           "change": "+1.19%",
           "suspect": true
         },
-        "eurusd": {
-          "value": "1.1575",
-          "change": "+0.35%"
-        },
         "usdjpy": {
           "value": "159.26",
           "change": "-0.10%"
@@ -5292,16 +5992,28 @@
         "jpy_krw": {
           "value": "890.8",
           "change": "+0.04%"
+        },
+        "nasdaq": {
+          "value": "26,644.9",
+          "change": "-0.32%",
+          "derived": true
+        },
+        "dow": {
+          "value": "53,459.8",
+          "change": "-0.51%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$64,506",
+          "change": "+2.69%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-08-15",
       "title": "2026년 08월 15일 글로벌 시장 브리핑",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,785.8",
@@ -5339,10 +6051,6 @@
           "value": "4.696",
           "change": "+1.19%"
         },
-        "eurusd": {
-          "value": "1.1573",
-          "change": "+0.32%"
-        },
         "usdjpy": {
           "value": "159.30",
           "change": "-0.08%"
@@ -5350,16 +6058,28 @@
         "jpy_krw": {
           "value": "890.3",
           "change": "-0.02%"
+        },
+        "nasdaq": {
+          "value": "26,729.2",
+          "change": "-0.28%",
+          "derived": true
+        },
+        "dow": {
+          "value": "53,732.4",
+          "change": "-0.20%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$63,024",
+          "change": "+0.08%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-08-14",
       "title": "[8.13] 미국 7월 근원 소비자물가, 전월비 상승세 둔화. 9월 금리동결 전망 강화 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,799.0",
@@ -5397,10 +6117,6 @@
           "value": "4.641",
           "change": "-0.88%"
         },
-        "eurusd": {
-          "value": "1.1537",
-          "change": "+0.06%"
-        },
         "usdjpy": {
           "value": "159.46",
           "change": "+0.08%"
@@ -5408,16 +6124,28 @@
         "jpy_krw": {
           "value": "890.4",
           "change": "+0.03%"
+        },
+        "nasdaq": {
+          "value": "26,729.2",
+          "change": "-0.28%",
+          "derived": true
+        },
+        "dow": {
+          "value": "53,732.4",
+          "change": "-0.20%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$62,976",
+          "change": "-0.67%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-08-13",
       "title": "[8.12] 파키스탄, 미국과 이란은 일종의 합의에 근접. 이란은 호르무즈 개방 불가 강조 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,748.5",
@@ -5455,10 +6183,6 @@
           "value": "4.682",
           "change": "-0.04%"
         },
-        "eurusd": {
-          "value": "1.1530",
-          "change": "-0.12%"
-        },
         "usdjpy": {
           "value": "159.36",
           "change": "+0.06%"
@@ -5466,16 +6190,28 @@
         "jpy_krw": {
           "value": "890.2",
           "change": "+0.37%"
+        },
+        "nasdaq": {
+          "value": "26,803.0",
+          "change": "+0.81%",
+          "derived": true
+        },
+        "dow": {
+          "value": "53,840.0",
+          "change": "+0.13%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$63,402",
+          "change": "+0.00%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-08-12",
       "title": "[8.11] 미국 트럼프, 이란에 배상금 요구할 방침. 참모에게는 핵합의 없는 종전 시사  등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,728.2",
@@ -5514,10 +6250,6 @@
           "value": "4.684",
           "change": "-0.32%"
         },
-        "eurusd": {
-          "value": "1.1547",
-          "change": "+0.01%"
-        },
         "usdjpy": {
           "value": "159.26",
           "change": "+0.07%",
@@ -5526,16 +6258,28 @@
         "jpy_krw": {
           "value": "887.0",
           "change": "-0.46%"
+        },
+        "nasdaq": {
+          "value": "26,588.5",
+          "change": "+0.54%",
+          "derived": true
+        },
+        "dow": {
+          "value": "53,770.3",
+          "change": "-0.04%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$63,402",
+          "change": "-0.24%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-08-11",
       "title": "[8.10] 미국 트럼프, 이란에 低강도 대응. 이란은 미군 철수·전쟁 피해 배상 등을 요구 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,753.1",
@@ -5573,10 +6317,6 @@
           "value": "4.699",
           "change": "+0.84%"
         },
-        "eurusd": {
-          "value": "1.1546",
-          "change": "-0.09%"
-        },
         "usdjpy": {
           "value": "159.26",
           "change": "+0.86%"
@@ -5584,16 +6324,28 @@
         "jpy_krw": {
           "value": "891.1",
           "change": "-0.40%"
+        },
+        "nasdaq": {
+          "value": "26,445.4",
+          "change": "-0.60%",
+          "derived": true
+        },
+        "dow": {
+          "value": "53,791.9",
+          "change": "-0.34%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$63,552",
+          "change": "-0.56%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-08-10",
       "title": "주간 이슈(8.10) : 호르무즈 협상, 미국 CPI, 영국 2Q GDP, MSCI 분기점검에 주목",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,757.6",
@@ -5636,10 +6388,6 @@
           "change": "-0.21%",
           "suspect": true
         },
-        "eurusd": {
-          "value": "1.1558",
-          "change": "+0.29%"
-        },
         "usdjpy": {
           "value": "157.92",
           "change": "-0.31%"
@@ -5647,16 +6395,28 @@
         "jpy_krw": {
           "value": "894.6",
           "change": "-0.49%"
+        },
+        "nasdaq": {
+          "value": "26,605.4",
+          "change": "-0.32%",
+          "derived": true
+        },
+        "dow": {
+          "value": "53,976.0",
+          "change": "-0.11%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$63,911",
+          "change": "-1.44%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-08-08",
       "title": "[8.8] 미국 7월 비농업 고용 2.3만명 감소. 9월 금리인상 전망 축소(57%→44%) 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,757.6",
@@ -5694,10 +6454,6 @@
           "value": "4.660",
           "change": "-0.21%"
         },
-        "eurusd": {
-          "value": "1.1562",
-          "change": "+0.32%"
-        },
         "usdjpy": {
           "value": "157.74",
           "change": "-0.42%"
@@ -5705,16 +6461,28 @@
         "jpy_krw": {
           "value": "893.8",
           "change": "-0.58%"
+        },
+        "nasdaq": {
+          "value": "26,690.6",
+          "change": "+1.30%",
+          "derived": true
+        },
+        "dow": {
+          "value": "54,036.9",
+          "change": "+0.28%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$64,905",
+          "change": "+0.04%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-08-07",
       "title": "[8.7] 이란, 미국·이스라엘 선박의 호르무즈 통항 금지 검토. 트럼프는 조속한 종전 기대 등",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,710.0",
@@ -5752,10 +6520,6 @@
           "value": "4.670",
           "change": "+1.15%"
         },
-        "eurusd": {
-          "value": "1.1525",
-          "change": "-0.28%"
-        },
         "usdjpy": {
           "value": "158.34",
           "change": "+0.47%"
@@ -5763,16 +6527,28 @@
         "jpy_krw": {
           "value": "896.8",
           "change": "-0.25%"
+        },
+        "nasdaq": {
+          "value": "26,690.6",
+          "change": "+1.30%",
+          "derived": true
+        },
+        "dow": {
+          "value": "54,036.9",
+          "change": "+0.28%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$64,880",
+          "change": "+0.96%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-08-06",
       "title": "2026년 08월 06일 글로벌 시장 브리핑",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,723.5",
@@ -5810,10 +6586,6 @@
           "value": "4.617",
           "change": "-0.22%"
         },
-        "eurusd": {
-          "value": "1.1558",
-          "change": "+0.22%"
-        },
         "usdjpy": {
           "value": "157.64",
           "change": "-0.03%"
@@ -5821,16 +6593,28 @@
         "jpy_krw": {
           "value": "902.7",
           "change": "+0.04%"
+        },
+        "nasdaq": {
+          "value": "26,348.3",
+          "change": "-0.06%",
+          "derived": true
+        },
+        "dow": {
+          "value": "53,885.1",
+          "change": "-0.85%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$64,262",
+          "change": "-0.52%",
+          "derived": true
         }
       }
     },
     {
       "date": "2026-08-05",
       "title": "2026년 08월 05일 글로벌 시장 브리핑",
-      "has_bull": true,
-      "has_bear": true,
-      "has_quant": true,
-      "has_buffett": true,
+      "has_ai": true,
       "market_data": {
         "sp500": {
           "value": "7,736.5",
@@ -5868,10 +6652,6 @@
           "value": "4.627",
           "change": "-1.26%"
         },
-        "eurusd": {
-          "value": "1.1534",
-          "change": "+0.23%"
-        },
         "usdjpy": {
           "value": "157.79",
           "change": "+0.17%"
@@ -5879,6 +6659,1952 @@
         "jpy_krw": {
           "value": "907.0",
           "change": "-0.01%"
+        },
+        "nasdaq": {
+          "value": "26,363.4",
+          "change": "-0.83%",
+          "derived": true
+        },
+        "dow": {
+          "value": "54,349.1",
+          "change": "+0.49%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$64,598",
+          "change": "+0.85%",
+          "derived": true
+        }
+      }
+    },
+    {
+      "date": "2026-08-04",
+      "title": "2026년 08월 04일 글로벌 시장 브리핑",
+      "has_ai": true,
+      "market_data": {
+        "sp500": {
+          "value": "7,600.5",
+          "change": "+1.48%"
+        },
+        "kospi": {
+          "value": "6,257.45",
+          "change": "+0.00%"
+        },
+        "kosdaq": {
+          "value": "737.35",
+          "change": "+0.00%"
+        },
+        "usd_krw": {
+          "value": "1,429.1",
+          "change": "-0.46%"
+        },
+        "wti": {
+          "value": "79.93",
+          "change": "-5.60%"
+        },
+        "gold": {
+          "value": "4,108.4",
+          "change": "+1.46%"
+        },
+        "vix": {
+          "value": "15.86",
+          "change": "-0.81%"
+        },
+        "dxy": {
+          "value": "99.99",
+          "change": "+0.19%"
+        },
+        "us10y": {
+          "value": "4.686",
+          "change": "-1.24%"
+        },
+        "usdjpy": {
+          "value": "157.42",
+          "change": "-0.10%"
+        },
+        "jpy_krw": {
+          "value": "909.2",
+          "change": "-0.04%"
+        },
+        "nasdaq": {
+          "value": "26,585.0",
+          "change": "+2.59%",
+          "derived": true
+        },
+        "dow": {
+          "value": "54,085.9",
+          "change": "+1.71%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$64,056",
+          "change": "+0.94%",
+          "derived": true
+        }
+      }
+    },
+    {
+      "date": "2026-08-03",
+      "title": "2026년 08월 03일 글로벌 시장 브리핑",
+      "has_ai": true,
+      "market_data": {
+        "sp500": {
+          "value": "7,489.7",
+          "change": "+0.70%",
+          "suspect": true
+        },
+        "kospi": {
+          "value": "6,595.45",
+          "change": "+0.00%",
+          "suspect": true
+        },
+        "kosdaq": {
+          "value": "719.76",
+          "change": "+0.00%",
+          "suspect": true
+        },
+        "usd_krw": {
+          "value": "1,439.5",
+          "change": "+1.33%"
+        },
+        "wti": {
+          "value": "81.00",
+          "change": "-4.33%"
+        },
+        "gold": {
+          "value": "4,124.6",
+          "change": "+1.86%"
+        },
+        "vix": {
+          "value": "15.99",
+          "change": "-6.44%",
+          "suspect": true
+        },
+        "dxy": {
+          "value": "99.71",
+          "change": "-0.09%"
+        },
+        "us10y": {
+          "value": "4.745",
+          "change": "+1.76%",
+          "suspect": true
+        },
+        "usdjpy": {
+          "value": "157.79",
+          "change": "-1.49%"
+        },
+        "jpy_krw": {
+          "value": "915.2",
+          "change": "+2.48%"
+        },
+        "nasdaq": {
+          "value": "25,913.9",
+          "change": "+2.13%",
+          "derived": true
+        },
+        "dow": {
+          "value": "53,178.4",
+          "change": "+1.32%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$63,461",
+          "change": "-0.03%",
+          "derived": true
+        }
+      }
+    },
+    {
+      "date": "2026-08-01",
+      "title": "[8.1] 연준 금리인상 소수의견 위원 3인, 고물가 고착화 방지 위한 조기 인상 촉구",
+      "has_ai": true,
+      "market_data": {
+        "sp500": {
+          "value": "7,489.7",
+          "change": "+0.70%"
+        },
+        "kospi": {
+          "value": "6,595.45",
+          "change": "+17.91%"
+        },
+        "usd_krw": {
+          "value": "1,436.6",
+          "change": "+1.13%"
+        },
+        "wti": {
+          "value": "84.67",
+          "change": "+1.29%"
+        },
+        "gold": {
+          "value": "4,107.0",
+          "change": "+0.17%"
+        },
+        "vix": {
+          "value": "15.99",
+          "change": "-6.44%"
+        },
+        "dxy": {
+          "value": "99.80",
+          "change": "-0.21%"
+        },
+        "us10y": {
+          "value": "4.745",
+          "change": "+1.76%"
+        },
+        "usdjpy": {
+          "value": "157.40",
+          "change": "-1.74%"
+        },
+        "nasdaq": {
+          "value": "25,373.8",
+          "change": "+1.00%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,485.0",
+          "change": "+0.53%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$62,763",
+          "change": "-0.08%",
+          "derived": true
+        }
+      }
+    },
+    {
+      "date": "2026-07-31",
+      "title": "[7.30] 7월 FOMC, 금리 동결 속 인플레이션 목표 달성 강조. 3명은 인상 의견 제시 등",
+      "has_ai": true,
+      "market_data": {
+        "sp500": {
+          "value": "7,437.6",
+          "change": "+1.66%"
+        },
+        "kospi": {
+          "value": "5,663.24",
+          "change": "-5.98%"
+        },
+        "usd_krw": {
+          "value": "1,421.4",
+          "change": "-1.45%"
+        },
+        "wti": {
+          "value": "84.22",
+          "change": "-0.28%"
+        },
+        "gold": {
+          "value": "4,166.7",
+          "change": "+3.27%"
+        },
+        "vix": {
+          "value": "17.09",
+          "change": "-17.28%"
+        },
+        "dxy": {
+          "value": "99.97",
+          "change": "-0.82%"
+        },
+        "us10y": {
+          "value": "4.663",
+          "change": "+0.89%"
+        },
+        "usdjpy": {
+          "value": "159.71",
+          "change": "-2.20%"
+        },
+        "nasdaq": {
+          "value": "25,373.8",
+          "change": "+1.00%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,485.0",
+          "change": "+0.53%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$62,814",
+          "change": "-2.95%",
+          "derived": true
+        }
+      }
+    },
+    {
+      "date": "2026-07-30",
+      "title": "[7.29] 미국 트럼프, 이란과의 핵협상 순조롭게 진행. 결렬 시 이란 기반시설 공격 등",
+      "has_ai": false,
+      "market_data": {
+        "sp500": {
+          "value": "7,316.1",
+          "change": "-1.52%"
+        },
+        "kospi": {
+          "value": "6,023.66",
+          "change": "-10.84%"
+        },
+        "usd_krw": {
+          "value": "1,443.8",
+          "change": "-0.64%"
+        },
+        "wti": {
+          "value": "84.25",
+          "change": "+6.30%"
+        },
+        "gold": {
+          "value": "4,132.2",
+          "change": "+2.38%"
+        },
+        "vix": {
+          "value": "20.66",
+          "change": "+13.45%"
+        },
+        "dxy": {
+          "value": "100.80",
+          "change": "-0.57%"
+        },
+        "us10y": {
+          "value": "4.622",
+          "change": "+0.39%"
+        },
+        "usdjpy": {
+          "value": "163.43",
+          "change": "-0.26%"
+        },
+        "nasdaq": {
+          "value": "25,122.2",
+          "change": "+2.78%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,208.1",
+          "change": "+1.19%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$64,725",
+          "change": "+1.28%",
+          "derived": true
+        }
+      }
+    },
+    {
+      "date": "2026-07-28",
+      "title": "[7.27] 미국과 이란, 상호 간 공격 일시 중단. 외교적 해결 가능 여부는 불투명 등",
+      "has_ai": false,
+      "market_data": {
+        "sp500": {
+          "value": "7,413.2",
+          "change": "+0.02%"
+        },
+        "kospi": {
+          "value": "6,690.62",
+          "change": "-5.72%"
+        },
+        "usd_krw": {
+          "value": "1,464.9",
+          "change": "+0.47%"
+        },
+        "wti": {
+          "value": "81.95",
+          "change": "-8.24%"
+        },
+        "gold": {
+          "value": "4,077.7",
+          "change": "+0.25%"
+        },
+        "vix": {
+          "value": "18.67",
+          "change": "+0.48%"
+        },
+        "dxy": {
+          "value": "101.51",
+          "change": "+0.04%"
+        },
+        "us10y": {
+          "value": "4.641",
+          "change": "-0.81%"
+        },
+        "usdjpy": {
+          "value": "163.74",
+          "change": "+0.08%"
+        },
+        "nasdaq": {
+          "value": "24,876.9",
+          "change": "-0.22%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,747.3",
+          "change": "+1.03%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$63,871",
+          "change": "+0.23%",
+          "derived": true
+        }
+      }
+    },
+    {
+      "date": "2026-07-27",
+      "title": "주간 이슈(7.27) : FOMC 회의, 중동상황, 미국 및 유로존 2Q GDP, 빅테크 실적에 주목",
+      "has_ai": false,
+      "market_data": {
+        "sp500": {
+          "value": "7,412.0",
+          "change": "+0.05%"
+        },
+        "kospi": {
+          "value": "6,690.62",
+          "change": "-5.72%"
+        },
+        "usd_krw": {
+          "value": "1,459.4",
+          "change": "-0.99%"
+        },
+        "wti": {
+          "value": "83.93",
+          "change": "-6.02%"
+        },
+        "gold": {
+          "value": "4,090.9",
+          "change": "+0.57%"
+        },
+        "vix": {
+          "value": "18.58",
+          "change": "-0.64%"
+        },
+        "dxy": {
+          "value": "101.29",
+          "change": "-0.18%"
+        },
+        "us10y": {
+          "value": "4.679",
+          "change": "-0.51%"
+        },
+        "usdjpy": {
+          "value": "163.69",
+          "change": "-0.08%"
+        },
+        "nasdaq": {
+          "value": "24,932.1",
+          "change": "-0.17%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,210.1",
+          "change": "+0.51%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$63,725",
+          "change": "-2.47%",
+          "derived": true
+        }
+      }
+    },
+    {
+      "date": "2026-07-24",
+      "title": "[7.23] 미국 트럼프, 對이란 공격 확대 경고. 이란과의 협상 복귀 기대는 점차 감소 등",
+      "has_ai": false,
+      "market_data": {
+        "sp500": {
+          "value": "7,408.3",
+          "change": "-1.21%"
+        },
+        "kospi": {
+          "value": "6,797.70",
+          "change": "+0.74%"
+        },
+        "usd_krw": {
+          "value": "1,474.1",
+          "change": "-0.10%"
+        },
+        "wti": {
+          "value": "92.16",
+          "change": "+6.14%"
+        },
+        "gold": {
+          "value": "4,052.0",
+          "change": "-2.29%"
+        },
+        "vix": {
+          "value": "18.70",
+          "change": "+12.38%"
+        },
+        "dxy": {
+          "value": "101.44",
+          "change": "+0.29%"
+        },
+        "us10y": {
+          "value": "4.703",
+          "change": "+0.99%"
+        },
+        "usdjpy": {
+          "value": "163.85",
+          "change": "+0.47%"
+        },
+        "nasdaq": {
+          "value": "24,975.8",
+          "change": "-0.64%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,947.2",
+          "change": "+0.46%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$64,098",
+          "change": "-1.46%",
+          "derived": true
+        }
+      }
+    },
+    {
+      "date": "2026-07-22",
+      "title": "[7.21] 미국 트럼프, 이란에 보복 경고. 이란은 미국과의 외교적 접촉 진행 등",
+      "has_ai": false,
+      "market_data": {
+        "sp500": {
+          "value": "7,509.2",
+          "change": "+0.89%"
+        },
+        "kospi": {
+          "value": "6,516.27",
+          "change": "-4.46%"
+        },
+        "usd_krw": {
+          "value": "1,480.6",
+          "change": "+0.38%"
+        },
+        "wti": {
+          "value": "84.61",
+          "change": "+1.66%"
+        },
+        "gold": {
+          "value": "4,084.9",
+          "change": "+1.86%"
+        },
+        "vix": {
+          "value": "17.05",
+          "change": "-8.58%"
+        },
+        "dxy": {
+          "value": "101.19",
+          "change": "+0.20%"
+        },
+        "us10y": {
+          "value": "4.628",
+          "change": "+0.65%"
+        },
+        "usdjpy": {
+          "value": "163.18",
+          "change": "+0.43%"
+        },
+        "nasdaq": {
+          "value": "25,690.9",
+          "change": "-0.57%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,218.6",
+          "change": "-0.01%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$66,101",
+          "change": "-0.61%",
+          "derived": true
+        }
+      }
+    },
+    {
+      "date": "2026-07-21",
+      "title": "[7.20] 미국, 對이란 공격 지속. 이란 최고지도자는 전면적 공격으로의 전환 위협 등",
+      "has_ai": false,
+      "market_data": {
+        "sp500": {
+          "value": "7,443.3",
+          "change": "-0.19%"
+        },
+        "kospi": {
+          "value": "6,820.60",
+          "change": "-6.37%"
+        },
+        "usd_krw": {
+          "value": "1,475.3",
+          "change": "-0.81%"
+        },
+        "wti": {
+          "value": "82.58",
+          "change": "+0.11%"
+        },
+        "gold": {
+          "value": "4,010.8",
+          "change": "-0.05%"
+        },
+        "vix": {
+          "value": "18.65",
+          "change": "-0.64%"
+        },
+        "dxy": {
+          "value": "101.00",
+          "change": "+0.25%"
+        },
+        "us10y": {
+          "value": "4.598",
+          "change": "+1.26%"
+        },
+        "usdjpy": {
+          "value": "162.50",
+          "change": "-0.01%"
+        },
+        "nasdaq": {
+          "value": "25,837.2",
+          "change": "+1.29%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,224.6",
+          "change": "+0.74%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$66,505",
+          "change": "+1.95%",
+          "derived": true
+        }
+      }
+    },
+    {
+      "date": "2026-07-20",
+      "title": "주간 이슈(7.20) : 중동상황, 트럼프 관세, ECB, 영국 총리 취임, 중국 AI 모델 여파에 주목",
+      "has_ai": false,
+      "market_data": {
+        "sp500": {
+          "value": "7,457.7",
+          "change": "-1.01%"
+        },
+        "kospi": {
+          "value": "6,820.60",
+          "change": "-6.37%"
+        },
+        "usd_krw": {
+          "value": "1,486.7",
+          "change": "+0.53%"
+        },
+        "wti": {
+          "value": "84.10",
+          "change": "+1.95%"
+        },
+        "gold": {
+          "value": "4,002.4",
+          "change": "-0.26%"
+        },
+        "vix": {
+          "value": "18.77",
+          "change": "+12.19%"
+        },
+        "dxy": {
+          "value": "100.83",
+          "change": "+0.08%"
+        },
+        "us10y": {
+          "value": "4.541",
+          "change": "-0.61%"
+        },
+        "usdjpy": {
+          "value": "162.52",
+          "change": "+0.09%"
+        },
+        "nasdaq": {
+          "value": "25,508.1",
+          "change": "-0.05%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,839.3",
+          "change": "-0.59%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$65,230",
+          "change": "+0.83%",
+          "derived": true
+        }
+      }
+    },
+    {
+      "date": "2026-07-16",
+      "title": "[7.15] 미국 6월 소비자물가 상승률, 예상치 하회. 연준 워시 의장은 물가안정 강조 등",
+      "has_ai": false,
+      "market_data": {
+        "sp500": {
+          "value": "7,572.4",
+          "change": "+0.38%"
+        },
+        "kospi": {
+          "value": "6,856.83",
+          "change": "+0.73%"
+        },
+        "usd_krw": {
+          "value": "1,486.7",
+          "change": "-0.08%"
+        },
+        "wti": {
+          "value": "80.26",
+          "change": "+1.16%"
+        },
+        "gold": {
+          "value": "4,068.5",
+          "change": "+0.18%"
+        },
+        "vix": {
+          "value": "15.67",
+          "change": "-5.03%"
+        },
+        "dxy": {
+          "value": "100.50",
+          "change": "-0.44%"
+        },
+        "us10y": {
+          "value": "4.545",
+          "change": "-0.87%"
+        },
+        "usdjpy": {
+          "value": "162.09",
+          "change": "-0.06%"
+        },
+        "nasdaq": {
+          "value": "25,881.9",
+          "change": "-1.47%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,553.0",
+          "change": "-0.20%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$63,789",
+          "change": "-1.43%",
+          "derived": true
+        }
+      }
+    },
+    {
+      "date": "2026-07-15",
+      "title": "[7.14] 미국, 對이란 해상봉쇄 재개. 호르무즈 통과 화물에는 수수료 20% 부과 등",
+      "has_ai": false,
+      "market_data": {
+        "sp500": {
+          "value": "7,543.6",
+          "change": "+0.38%"
+        },
+        "kospi": {
+          "value": "6,806.93",
+          "change": "-8.95%"
+        },
+        "usd_krw": {
+          "value": "1,488.4",
+          "change": "-0.62%"
+        },
+        "wti": {
+          "value": "79.97",
+          "change": "+2.34%"
+        },
+        "gold": {
+          "value": "4,056.9",
+          "change": "+1.50%"
+        },
+        "vix": {
+          "value": "16.50",
+          "change": "-3.85%"
+        },
+        "dxy": {
+          "value": "100.94",
+          "change": "-0.33%"
+        },
+        "us10y": {
+          "value": "4.585",
+          "change": "-0.52%"
+        },
+        "usdjpy": {
+          "value": "162.21",
+          "change": "-0.13%"
+        },
+        "nasdaq": {
+          "value": "26,269.2",
+          "change": "+0.62%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,658.6",
+          "change": "+0.29%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$64,712",
+          "change": "-0.38%",
+          "derived": true
+        }
+      }
+    },
+    {
+      "date": "2026-07-14",
+      "title": "[7.13] 이란, 호르무즈 봉쇄. 미국과 이란의 강대강 대치 지속되며 중동 불확실성 증폭 등",
+      "has_ai": false,
+      "market_data": {
+        "sp500": {
+          "value": "7,515.3",
+          "change": "-0.79%"
+        },
+        "kospi": {
+          "value": "7,475.94",
+          "change": "+2.52%"
+        },
+        "usd_krw": {
+          "value": "1,497.0",
+          "change": "-0.10%"
+        },
+        "wti": {
+          "value": "77.92",
+          "change": "+9.12%"
+        },
+        "gold": {
+          "value": "4,012.0",
+          "change": "-2.24%"
+        },
+        "vix": {
+          "value": "17.16",
+          "change": "+14.17%"
+        },
+        "dxy": {
+          "value": "101.28",
+          "change": "+0.30%"
+        },
+        "us10y": {
+          "value": "4.609",
+          "change": "+0.88%"
+        },
+        "usdjpy": {
+          "value": "162.42",
+          "change": "+0.33%"
+        },
+        "nasdaq": {
+          "value": "26,107.0",
+          "change": "+0.90%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,508.3",
+          "change": "+0.02%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$64,956",
+          "change": "+4.37%",
+          "derived": true
+        }
+      }
+    },
+    {
+      "date": "2026-07-08",
+      "title": "[7.7] 미국 6월 ISM 서비스업 PMI, 전월비 소폭 하락. 트럼프는 이란에 합의 압박 등",
+      "has_ai": true,
+      "market_data": {
+        "sp500": {
+          "value": "7,503.9",
+          "change": "-0.45%"
+        },
+        "kospi": {
+          "value": "8,051.33",
+          "change": "-0.46%"
+        },
+        "usd_krw": {
+          "value": "1,514.4",
+          "change": "-0.94%"
+        },
+        "wti": {
+          "value": "72.32",
+          "change": "+5.50%"
+        },
+        "gold": {
+          "value": "4,113.6",
+          "change": "-1.00%"
+        },
+        "vix": {
+          "value": "16.13",
+          "change": "+3.60%"
+        },
+        "dxy": {
+          "value": "101.12",
+          "change": "+0.27%"
+        },
+        "us10y": {
+          "value": "4.529",
+          "change": "+0.98%"
+        },
+        "usdjpy": {
+          "value": "162.14",
+          "change": "+0.03%"
+        },
+        "nasdaq": {
+          "value": "25,870.7",
+          "change": "+0.20%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,348.4",
+          "change": "-1.09%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$62,258",
+          "change": "-1.64%",
+          "derived": true
+        }
+      }
+    },
+    {
+      "date": "2026-07-07",
+      "title": "[7.6] 미국과 이란, 11일 협상 재개 예상. 이란 핵 프로그램 논의도 가능할 전망 등",
+      "has_ai": true,
+      "market_data": {
+        "sp500": {
+          "value": "7,537.4",
+          "change": "+0.72%"
+        },
+        "kospi": {
+          "value": "8,088.34",
+          "change": "+5.76%"
+        },
+        "usd_krw": {
+          "value": "1,529.8",
+          "change": "-0.08%"
+        },
+        "wti": {
+          "value": "68.67",
+          "change": "-0.03%"
+        },
+        "gold": {
+          "value": "4,178.6",
+          "change": "+1.60%"
+        },
+        "vix": {
+          "value": "15.57",
+          "change": "-3.59%"
+        },
+        "dxy": {
+          "value": "100.86",
+          "change": "0.00%"
+        },
+        "us10y": {
+          "value": "4.479",
+          "change": "-0.13%"
+        },
+        "usdjpy": {
+          "value": "162.07",
+          "change": "+0.38%"
+        },
+        "nasdaq": {
+          "value": "25,818.7",
+          "change": "-1.16%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,925.1",
+          "change": "-0.25%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$63,297",
+          "change": "-1.09%",
+          "derived": true
+        }
+      }
+    },
+    {
+      "date": "2026-07-02",
+      "title": "[7.1] 이란, 양해각서 이행 내용 평가 후 대화 여부 결정. 호르무즈 통항량은 증가 등",
+      "has_ai": true,
+      "market_data": {
+        "sp500": {
+          "value": "7,483.2",
+          "change": "-0.22%"
+        },
+        "kospi": {
+          "value": "8,476.48",
+          "change": "+0.97%"
+        },
+        "usd_krw": {
+          "value": "1,552.6",
+          "change": "+0.26%"
+        },
+        "wti": {
+          "value": "68.02",
+          "change": "-2.13%"
+        },
+        "gold": {
+          "value": "4,049.0",
+          "change": "+0.65%"
+        },
+        "vix": {
+          "value": "16.59",
+          "change": "+0.85%"
+        },
+        "dxy": {
+          "value": "101.41",
+          "change": "+0.22%"
+        },
+        "us10y": {
+          "value": "4.475",
+          "change": "+2.36%"
+        },
+        "usdjpy": {
+          "value": "162.54",
+          "change": "-0.05%"
+        },
+        "nasdaq": {
+          "value": "25,832.7",
+          "change": "-0.80%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,900.1",
+          "change": "+1.14%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$61,485",
+          "change": "+2.47%",
+          "derived": true
+        }
+      }
+    },
+    {
+      "date": "2026-07-01",
+      "title": "[6.30]  미국 트럼프, 이란과 회담 개최 예정. 이란은 참석 부인하고 호르무즈 통제 강조 등",
+      "has_ai": true,
+      "market_data": {
+        "sp500": {
+          "value": "7,499.4",
+          "change": "+0.79%"
+        },
+        "kospi": {
+          "value": "8,394.65",
+          "change": "-0.20%"
+        },
+        "usd_krw": {
+          "value": "1,545.7",
+          "change": "+0.26%"
+        },
+        "wti": {
+          "value": "69.95",
+          "change": "-1.13%"
+        },
+        "gold": {
+          "value": "4,027.9",
+          "change": "+0.14%"
+        },
+        "vix": {
+          "value": "16.45",
+          "change": "-6.80%"
+        },
+        "dxy": {
+          "value": "101.17",
+          "change": "+0.06%"
+        },
+        "us10y": {
+          "value": "4.418",
+          "change": "+1.05%"
+        },
+        "usdjpy": {
+          "value": "162.61",
+          "change": "+0.42%"
+        },
+        "nasdaq": {
+          "value": "26,040.0",
+          "change": "-0.66%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,305.2",
+          "change": "-0.03%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$60,004",
+          "change": "+2.47%",
+          "derived": true
+        }
+      }
+    },
+    {
+      "date": "2026-06-30",
+      "title": "[6.29] 미국과 이란, 서로에 대한 공격 중단 합의. 분쟁 해결을 위한 대화도 예정 등",
+      "has_ai": true,
+      "market_data": {
+        "sp500": {
+          "value": "7,440.4",
+          "change": "+1.18%"
+        },
+        "kospi": {
+          "value": "8,411.21",
+          "change": "-5.81%"
+        },
+        "usd_krw": {
+          "value": "1,542.0",
+          "change": "+0.44%"
+        },
+        "wti": {
+          "value": "70.39",
+          "change": "+1.68%"
+        },
+        "gold": {
+          "value": "4,034.0",
+          "change": "-1.10%"
+        },
+        "vix": {
+          "value": "17.65",
+          "change": "-4.13%"
+        },
+        "dxy": {
+          "value": "101.11",
+          "change": "-0.25%"
+        },
+        "us10y": {
+          "value": "4.374",
+          "change": "+0.05%"
+        },
+        "usdjpy": {
+          "value": "161.92",
+          "change": "+0.08%"
+        },
+        "nasdaq": {
+          "value": "26,213.7",
+          "change": "+1.52%",
+          "derived": true
+        },
+        "dow": {
+          "value": "52,319.2",
+          "change": "+0.26%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$58,559",
+          "change": "-2.63%",
+          "derived": true
+        }
+      }
+    },
+    {
+      "date": "2026-06-26",
+      "title": "[6.25] 미국 트럼프, 이란 크게 양보했다며 압박. Micron Technology 실적은 예상 상회 등",
+      "has_ai": true,
+      "market_data": {
+        "sp500": {
+          "value": "7,357.5",
+          "change": "-0.01%"
+        },
+        "kospi": {
+          "value": "8,471.02",
+          "change": "+3.26%"
+        },
+        "usd_krw": {
+          "value": "1,544.2",
+          "change": "+0.09%"
+        },
+        "wti": {
+          "value": "71.45",
+          "change": "+1.58%"
+        },
+        "gold": {
+          "value": "4,037.7",
+          "change": "+1.19%"
+        },
+        "vix": {
+          "value": "18.89",
+          "change": "+1.40%"
+        },
+        "dxy": {
+          "value": "101.44",
+          "change": "-0.17%"
+        },
+        "us10y": {
+          "value": "4.392",
+          "change": "-1.33%"
+        },
+        "usdjpy": {
+          "value": "161.76",
+          "change": "+0.00%"
+        },
+        "nasdaq": {
+          "value": "25,297.6",
+          "change": "-0.24%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,876.1",
+          "change": "-0.09%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$60,016",
+          "change": "+0.49%",
+          "derived": true
+        }
+      }
+    },
+    {
+      "date": "2026-06-25",
+      "title": "[6.24] 미국과 이란, 이견 불구 호르무즈 통과 선박 증가. 美 증시는 기술주 우려 증폭 등",
+      "has_ai": true,
+      "market_data": {
+        "sp500": {
+          "value": "7,358.2",
+          "change": "-0.10%"
+        },
+        "kospi": {
+          "value": "8,203.84",
+          "change": "-9.99%"
+        },
+        "usd_krw": {
+          "value": "1,539.6",
+          "change": "+0.29%"
+        },
+        "wti": {
+          "value": "69.85",
+          "change": "-4.59%"
+        },
+        "gold": {
+          "value": "4,016.8",
+          "change": "-2.74%"
+        },
+        "vix": {
+          "value": "18.63",
+          "change": "-4.41%"
+        },
+        "dxy": {
+          "value": "101.58",
+          "change": "+0.17%"
+        },
+        "us10y": {
+          "value": "4.402",
+          "change": "-1.10%"
+        },
+        "usdjpy": {
+          "value": "161.74",
+          "change": "+0.09%"
+        },
+        "nasdaq": {
+          "value": "25,358.6",
+          "change": "-0.46%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,920.6",
+          "change": "+0.14%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$59,722",
+          "change": "-2.09%",
+          "derived": true
+        }
+      }
+    },
+    {
+      "date": "2026-06-23",
+      "title": "[6.22] 미국과 이란, 협상 일시 중단 이후 재개. 헤즈볼라 문제 등 불안 요인 여전 등",
+      "has_ai": true,
+      "market_data": {
+        "sp500": {
+          "value": "7,472.8",
+          "change": "-0.37%"
+        },
+        "kospi": {
+          "value": "9,052.42",
+          "change": "-0.13%"
+        },
+        "usd_krw": {
+          "value": "1,536.1",
+          "change": "+0.31%"
+        },
+        "wti": {
+          "value": "74.20",
+          "change": "-3.13%"
+        },
+        "gold": {
+          "value": "4,210.4",
+          "change": "-0.32%"
+        },
+        "vix": {
+          "value": "17.28",
+          "change": "+5.37%"
+        },
+        "dxy": {
+          "value": "101.00",
+          "change": "+0.14%"
+        },
+        "us10y": {
+          "value": "4.509",
+          "change": "+1.30%"
+        },
+        "usdjpy": {
+          "value": "161.60",
+          "change": "+0.11%"
+        },
+        "nasdaq": {
+          "value": "25,587.0",
+          "change": "-2.22%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,666.8",
+          "change": "-0.09%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$62,668",
+          "change": "-2.01%",
+          "derived": true
+        }
+      }
+    },
+    {
+      "date": "2026-06-19",
+      "title": "[6.18] 6월 FOMC, 금리 동결. 다만 금년 금리전망 상향 등으로 매파적 기조 강화 등",
+      "has_ai": false,
+      "market_data": {
+        "sp500": {
+          "value": "7,500.6",
+          "change": "+1.08%"
+        },
+        "kospi": {
+          "value": "8,864.24",
+          "change": "+1.58%"
+        },
+        "usd_krw": {
+          "value": "1,536.4",
+          "change": "+0.72%"
+        },
+        "wti": {
+          "value": "75.59",
+          "change": "-1.56%"
+        },
+        "gold": {
+          "value": "4,223.5",
+          "change": "-3.11%"
+        },
+        "vix": {
+          "value": "16.40",
+          "change": "-11.06%"
+        },
+        "dxy": {
+          "value": "100.81",
+          "change": "+0.72%"
+        },
+        "us10y": {
+          "value": "4.451",
+          "change": "-0.80%"
+        },
+        "usdjpy": {
+          "value": "161.34",
+          "change": "+0.46%"
+        },
+        "nasdaq": {
+          "value": "26,517.9",
+          "change": "+1.91%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,564.7",
+          "change": "+0.14%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$63,541",
+          "change": "+1.03%",
+          "derived": true
+        }
+      }
+    },
+    {
+      "date": "2026-06-17",
+      "title": "[6.16] 미국과 이란, 종전 양해각서에 서명. 60일 동안 호르무즈 해협 통행료 없이 개방 등",
+      "has_ai": true,
+      "market_data": {
+        "sp500": {
+          "value": "7,511.4",
+          "change": "-0.57%"
+        },
+        "kospi": {
+          "value": "8,545.98",
+          "change": "+5.20%"
+        },
+        "usd_krw": {
+          "value": "1,512.9",
+          "change": "-0.03%"
+        },
+        "wti": {
+          "value": "75.98",
+          "change": "-5.91%"
+        },
+        "gold": {
+          "value": "4,351.2",
+          "change": "+0.54%"
+        },
+        "vix": {
+          "value": "16.41",
+          "change": "+1.30%"
+        },
+        "dxy": {
+          "value": "99.54",
+          "change": "-0.09%"
+        },
+        "us10y": {
+          "value": "4.428",
+          "change": "-1.31%"
+        },
+        "usdjpy": {
+          "value": "160.41",
+          "change": "+0.11%"
+        },
+        "nasdaq": {
+          "value": "26,021.7",
+          "change": "-1.34%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,492.6",
+          "change": "-0.98%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$64,418",
+          "change": "-1.80%",
+          "derived": true
+        }
+      }
+    },
+    {
+      "date": "2026-06-16",
+      "title": "중동 전쟁 및 국제유가 동향(6.15)",
+      "has_ai": true,
+      "market_data": {
+        "sp500": {
+          "value": "7,554.3",
+          "change": "+1.65%"
+        },
+        "kospi": {
+          "value": "8,123.62",
+          "change": "+4.63%"
+        },
+        "usd_krw": {
+          "value": "1,514.0",
+          "change": "+0.30%"
+        },
+        "wti": {
+          "value": "81.17",
+          "change": "-4.37%"
+        },
+        "gold": {
+          "value": "4,332.3",
+          "change": "+2.78%"
+        },
+        "vix": {
+          "value": "16.20",
+          "change": "-8.37%"
+        },
+        "dxy": {
+          "value": "99.66",
+          "change": "-0.09%"
+        },
+        "us10y": {
+          "value": "4.469",
+          "change": "-0.40%"
+        },
+        "usdjpy": {
+          "value": "160.32",
+          "change": "+0.23%"
+        },
+        "nasdaq": {
+          "value": "26,376.3",
+          "change": "-1.15%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,999.7",
+          "change": "+0.64%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$65,601",
+          "change": "-1.04%",
+          "derived": true
+        }
+      }
+    },
+    {
+      "date": "2026-06-12",
+      "title": "[6.11] 미국 트럼프, 對이란 보복 공습 단행. 추가 공격도 가능하다며 경고 등",
+      "has_ai": true,
+      "market_data": {
+        "sp500": {
+          "value": "7,394.3",
+          "change": "+1.75%"
+        },
+        "kospi": {
+          "value": "7,730.82",
+          "change": "-4.52%"
+        },
+        "usd_krw": {
+          "value": "1,516.0",
+          "change": "-0.59%"
+        },
+        "wti": {
+          "value": "85.82",
+          "change": "-4.68%"
+        },
+        "gold": {
+          "value": "4,228.9",
+          "change": "+2.94%"
+        },
+        "vix": {
+          "value": "19.44",
+          "change": "-12.51%"
+        },
+        "dxy": {
+          "value": "99.68",
+          "change": "-0.28%"
+        },
+        "us10y": {
+          "value": "4.463",
+          "change": "-1.74%"
+        },
+        "usdjpy": {
+          "value": "160.03",
+          "change": "-0.31%"
+        },
+        "nasdaq": {
+          "value": "25,888.8",
+          "change": "+0.31%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,202.3",
+          "change": "+0.70%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$63,543",
+          "change": "-0.03%",
+          "derived": true
+        }
+      }
+    },
+    {
+      "date": "2026-06-11",
+      "title": "중동 전쟁 및 국제유가 동향(6.10)",
+      "has_ai": true,
+      "market_data": {
+        "sp500": {
+          "value": "7,267.0",
+          "change": "-1.62%"
+        },
+        "kospi": {
+          "value": "8,096.93",
+          "change": "+8.18%"
+        },
+        "usd_krw": {
+          "value": "1,520.5",
+          "change": "-0.35%"
+        },
+        "wti": {
+          "value": "92.20",
+          "change": "+4.54%"
+        },
+        "gold": {
+          "value": "4,068.2",
+          "change": "-4.50%"
+        },
+        "vix": {
+          "value": "22.22",
+          "change": "+11.83%"
+        },
+        "dxy": {
+          "value": "100.08",
+          "change": "+0.17%"
+        },
+        "us10y": {
+          "value": "4.542",
+          "change": "+0.31%"
+        },
+        "usdjpy": {
+          "value": "160.53",
+          "change": "+0.09%"
+        },
+        "nasdaq": {
+          "value": "25,809.7",
+          "change": "+2.54%",
+          "derived": true
+        },
+        "dow": {
+          "value": "50,848.8",
+          "change": "+1.86%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$63,561",
+          "change": "+3.44%",
+          "derived": true
+        }
+      }
+    },
+    {
+      "date": "2026-06-10",
+      "title": "[6.9] 이란·이스라엘, 트럼프 요청대로 상호 공격 중단. 일부 불안 요인도 존재 등",
+      "has_ai": true,
+      "market_data": {
+        "sp500": {
+          "value": "7,386.6",
+          "change": "-0.26%"
+        },
+        "kospi": {
+          "value": "7,484.41",
+          "change": "-8.29%"
+        },
+        "usd_krw": {
+          "value": "1,527.2",
+          "change": "-0.11%"
+        },
+        "wti": {
+          "value": "88.81",
+          "change": "-2.73%"
+        },
+        "gold": {
+          "value": "4,278.1",
+          "change": "-1.33%"
+        },
+        "vix": {
+          "value": "19.87",
+          "change": "+5.02%"
+        },
+        "dxy": {
+          "value": "100.00",
+          "change": "-0.05%"
+        },
+        "us10y": {
+          "value": "4.528",
+          "change": "-0.53%"
+        },
+        "usdjpy": {
+          "value": "160.36",
+          "change": "+0.11%"
+        },
+        "nasdaq": {
+          "value": "25,169.5",
+          "change": "-1.98%",
+          "derived": true
+        },
+        "dow": {
+          "value": "49,918.8",
+          "change": "-1.87%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$61,449",
+          "change": "-0.32%",
+          "derived": true
+        }
+      }
+    },
+    {
+      "date": "2026-06-05",
+      "title": "[26.5월] 국제금융 INSIGHT",
+      "has_ai": true,
+      "market_data": {
+        "sp500": {
+          "value": "7,584.3",
+          "change": "+0.41%"
+        },
+        "kospi": {
+          "value": "8,801.49",
+          "change": "+0.15%"
+        },
+        "usd_krw": {
+          "value": "1,532.6",
+          "change": "+0.16%"
+        },
+        "wti": {
+          "value": "92.70",
+          "change": "-3.46%"
+        },
+        "gold": {
+          "value": "4,504.9",
+          "change": "+1.54%"
+        },
+        "vix": {
+          "value": "15.40",
+          "change": "-4.11%"
+        },
+        "dxy": {
+          "value": "99.43",
+          "change": "-0.10%"
+        },
+        "us10y": {
+          "value": "4.477",
+          "change": "-0.31%"
+        },
+        "usdjpy": {
+          "value": "159.98",
+          "change": "+0.03%"
+        },
+        "nasdaq": {
+          "value": "25,709.4",
+          "change": "-4.18%",
+          "derived": true
+        },
+        "dow": {
+          "value": "50,866.8",
+          "change": "-1.35%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$60,923",
+          "change": "-4.51%",
+          "derived": true
+        }
+      }
+    },
+    {
+      "date": "2026-06-04",
+      "title": "[26.4월] 국제금융 INSIGHT",
+      "has_ai": true,
+      "market_data": {
+        "sp500": {
+          "value": "7,553.7",
+          "change": "-0.74%"
+        },
+        "kospi": {
+          "value": "8,801.49",
+          "change": "+0.15%"
+        },
+        "usd_krw": {
+          "value": "1,532.2",
+          "change": "+1.03%"
+        },
+        "wti": {
+          "value": "95.71",
+          "change": "+2.08%"
+        },
+        "gold": {
+          "value": "4,452.9",
+          "change": "-0.81%"
+        },
+        "vix": {
+          "value": "16.06",
+          "change": "+1.84%"
+        },
+        "dxy": {
+          "value": "99.55",
+          "change": "+0.33%"
+        },
+        "us10y": {
+          "value": "4.491",
+          "change": "+0.81%"
+        },
+        "usdjpy": {
+          "value": "160.02",
+          "change": "+0.03%"
+        },
+        "nasdaq": {
+          "value": "26,831.0",
+          "change": "-0.09%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,561.9",
+          "change": "+1.73%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$63,802",
+          "change": "-0.33%",
+          "derived": true
+        }
+      }
+    },
+    {
+      "date": "2026-06-02",
+      "title": "중동 전쟁 및 국제유가 동향(6.1)",
+      "has_ai": true,
+      "market_data": {
+        "sp500": {
+          "value": "7,574.3",
+          "change": "-0.08%"
+        },
+        "kospi": {
+          "value": "업데이트 중",
+          "change": "—"
+        },
+        "usd_krw": {
+          "value": "1,512.2",
+          "change": "+1.13%"
+        },
+        "wti": {
+          "value": "94.36",
+          "change": "+8.01%"
+        },
+        "gold": {
+          "value": "4,485.3",
+          "change": "-1.65%"
+        },
+        "vix": {
+          "value": "16.06",
+          "change": "+4.83%"
+        },
+        "dxy": {
+          "value": "99.33",
+          "change": "+0.43%"
+        },
+        "us10y": {
+          "value": "4.510",
+          "change": "+1.28%"
+        },
+        "usdjpy": {
+          "value": "159.72",
+          "change": "+0.28%"
+        },
+        "nasdaq": {
+          "value": "27,093.9",
+          "change": "+0.03%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,307.8",
+          "change": "+0.45%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$66,704",
+          "change": "-6.47%",
+          "derived": true
+        }
+      }
+    },
+    {
+      "date": "2026-06-01",
+      "title": "주간 이슈(6.1) : 미국-이란 합의 여부, 미국 고용지표, OECD 경제전망, 유로존 CPI에 주목",
+      "has_ai": true,
+      "market_data": {
+        "sp500": {
+          "value": "7,577.9",
+          "change": "-0.03%"
+        },
+        "kospi": {
+          "value": "8,788.38",
+          "change": "+3.68%"
+        },
+        "usd_krw": {
+          "value": "1,509.4",
+          "change": "+0.94%"
+        },
+        "wti": {
+          "value": "94.24",
+          "change": "+7.88%"
+        },
+        "gold": {
+          "value": "4,490.6",
+          "change": "-1.53%"
+        },
+        "vix": {
+          "value": "16.14",
+          "change": "+5.35%"
+        },
+        "dxy": {
+          "value": "99.28",
+          "change": "+0.38%"
+        },
+        "us10y": {
+          "value": "4.516",
+          "change": "+1.41%"
+        },
+        "usdjpy": {
+          "value": "159.66",
+          "change": "+0.24%"
+        },
+        "nasdaq": {
+          "value": "27,086.8",
+          "change": "+0.42%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,078.9",
+          "change": "+0.09%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$71,320",
+          "change": "-3.07%",
+          "derived": true
+        }
+      }
+    },
+    {
+      "date": "2026-05-30",
+      "title": "주요뉴스",
+      "has_ai": true,
+      "market_data": {
+        "sp500": {
+          "value": "7,580.1",
+          "change": "+0.22%"
+        },
+        "kospi": {
+          "value": "8,476.15",
+          "change": "+3.55%"
+        },
+        "usd_krw": {
+          "value": "1,507.1",
+          "change": "+0.79%"
+        },
+        "wti": {
+          "value": "87.36",
+          "change": "-1.73%"
+        },
+        "gold": {
+          "value": "4,560.5",
+          "change": "+1.36%"
+        },
+        "vix": {
+          "value": "15.32",
+          "change": "-2.67%"
+        },
+        "dxy": {
+          "value": "98.91",
+          "change": "-0.11%"
+        },
+        "usdjpy": {
+          "value": "159.26",
+          "change": "-0.01%"
+        },
+        "nasdaq": {
+          "value": "26,972.6",
+          "change": "+0.20%",
+          "derived": true
+        },
+        "dow": {
+          "value": "51,032.5",
+          "change": "+0.72%",
+          "derived": true
+        },
+        "btc": {
+          "value": "$73,755",
+          "change": "+0.52%",
+          "derived": true
         }
       }
     }

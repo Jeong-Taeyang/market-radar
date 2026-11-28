@@ -39,10 +39,6 @@
       "value": "4.989",
       "change": "-1.11%"
     },
-    "eurusd": {
-      "value": "1.1198",
-      "change": "+0.38%"
-    },
     "usdjpy": {
       "value": "157.48",
       "change": "-0.22%"
@@ -50,61 +46,21 @@
     "jpy_krw": {
       "value": "849.7",
       "change": "-0.03%"
+    },
+    "nasdaq": {
+      "value": "25,437.0",
+      "change": "-2.86%",
+      "derived": true
+    },
+    "dow": {
+      "value": "51,770.3",
+      "change": "-1.09%",
+      "derived": true
+    },
+    "btc": {
+      "value": "$77,198",
+      "change": "-0.74%",
+      "derived": true
     }
-  },
-  "synthesis": "⚠️ 종합 결론 생성 실패: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CgXboSim93WmVmewZoSp6'}",
-  "percentiles": {
-    "sp500": {
-      "rank": 89,
-      "desc": "상위권"
-    },
-    "kospi": {
-      "rank": 44,
-      "desc": "평균 범위"
-    },
-    "kosdaq": {
-      "rank": 2,
-      "desc": "하위권"
-    },
-    "usd_krw": {
-      "rank": 5,
-      "desc": "하위권"
-    },
-    "wti": {
-      "rank": 96,
-      "desc": "상위권"
-    },
-    "gold": {
-      "rank": 4,
-      "desc": "하위권"
-    },
-    "vix": {
-      "rank": 52,
-      "desc": "평균 범위"
-    },
-    "dxy": {
-      "rank": 91,
-      "desc": "상위권"
-    },
-    "us10y": {
-      "rank": 89,
-      "desc": "상위권"
-    },
-    "eurusd": {
-      "rank": 2,
-      "desc": "하위권"
-    },
-    "usdjpy": {
-      "rank": 40,
-      "desc": "평균 범위"
-    },
-    "jpy_krw": {
-      "rank": 7,
-      "desc": "하위권"
-    }
-  },
-  "bull": "⚠️ 분석 생성 실패: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CgXboPSZrHLsY3tUYes1T'}",
-  "bear": "⚠️ 분석 생성 실패: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CgXboQdm7ZiVTJHYmkkig'}",
-  "quant": "⚠️ 분석 생성 실패: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CgXboRLAnECJBnzrD2NTh'}",
-  "buffett": "⚠️ 분석 생성 실패: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CgXboRy824mbGkFm8pr6r'}"
+  }
 }

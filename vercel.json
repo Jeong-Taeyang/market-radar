@@ -1,6 +1,10 @@
 {
   "outputDirectory": "public",
-  "rewrites": [
-    { "source": "/(.*)", "destination": "/$1" }
+  "cleanUrls": false,
+  "headers": [
+    {
+      "source": "/data/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=300" }]
+    }
   ]
 }
