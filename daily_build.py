@@ -797,7 +797,9 @@ def main() -> int:
     update_news_file(news, kcif, status)
 
     # 로컬에서는 --deploy를 줘야 배포하고, CI(GitHub Actions)에서는 항상 배포한다.
-    if args.deploy or os.getenv("GITHUB_ACTIONS", "").lower() == "true":
+    in_ci = (os.getenv("GITHUB_ACTIONS", "").lower() == "true"
+             or os.getenv("CI", "").lower() == "true")
+    if args.deploy or in_ci:
         print("\n[배포]")
         git_deploy(trade_date)
 
