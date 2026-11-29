@@ -26,6 +26,7 @@
   python daily_build.py --backfill-history    # 없는 지표의 5년 히스토리 생성
   python daily_build.py --date 2026-11-27     # 날짜 강제 지정
   python daily_build.py --deploy              # git add/commit/push (기본은 비활성)
+                                              # 단, GitHub Actions(GITHUB_ACTIONS=true)에서는 자동 수행
 
 AI 분석 (선택)
   환경변수 중 하나만 있으면 자동으로 붙습니다.
@@ -795,7 +796,8 @@ def main() -> int:
     update_summary_file(quotes, trade_date)
     update_news_file(news, kcif, status)
 
-    if args.deploy:
+    # 로컬에서는 --deploy를 줘야 배포하고, CI(GitHub Actions)에서는 항상 배포한다.
+    if args.deploy or os.getenv("GITHUB_ACTIONS", "").lower() == "true":
         print("\n[배포]")
         git_deploy(trade_date)
 
