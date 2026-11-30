@@ -1,0 +1,125 @@
+{
+  "date": "2026-11-30",
+  "title": "[11.30] 미국 11월 고용보고서, 견조한 증가세 지속 예상. 블랙프라이데이 소비는 양호 등",
+  "source_url": "https://www.kcif.or.kr/annual/reportView?rpt_no=37751&mn=001002",
+  "market_data": {
+    "sp500": {
+      "value": "7,297.5",
+      "change": "+1.60%"
+    },
+    "nasdaq": {
+      "value": "24,129.5",
+      "change": "+2.31%"
+    },
+    "dow": {
+      "value": "50,774.9",
+      "change": "+1.18%"
+    },
+    "vix": {
+      "value": "23.81",
+      "change": "-11.16%"
+    },
+    "dxy": {
+      "value": "104.18",
+      "change": "+0.16%"
+    },
+    "us10y": {
+      "value": "4.936",
+      "change": "+1.81%"
+    },
+    "usdjpy": {
+      "value": "159.54",
+      "change": "+0.01%"
+    },
+    "kospi": {
+      "value": "5,134.34",
+      "change": "+4.45%"
+    },
+    "kosdaq": {
+      "value": "733.50",
+      "change": "+3.46%"
+    },
+    "usd_krw": {
+      "value": "₩1,332.8",
+      "change": "-0.02%"
+    },
+    "jpy_krw": {
+      "value": "₩835.7",
+      "change": "-0.34%"
+    },
+    "gold": {
+      "value": "$3,696.6",
+      "change": "+0.77%"
+    },
+    "wti": {
+      "value": "$83.83",
+      "change": "+0.90%"
+    },
+    "btc": {
+      "value": "$60,260",
+      "change": "+1.72%"
+    }
+  },
+  "news": [
+    {
+      "title": "코스피, 4%대 급등…매수 사이드카 발동",
+      "link": "https://www.yna.co.kr/view/AKR20261130090000008",
+      "source": "연합뉴스",
+      "published": "2026-11-30T12:26:57+09:00"
+    },
+    {
+      "title": "[속보] 코스피 4%대 급등…매수 사이드카 발동",
+      "link": "https://www.yna.co.kr/view/AKR20261130089500008",
+      "source": "연합뉴스",
+      "published": "2026-11-30T12:17:42+09:00"
+    },
+    {
+      "title": "글로벌 자산운용사 브룩필드 \"서울 경쟁력 높아…투자 확대\"(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261129030651004",
+      "source": "연합뉴스",
+      "published": "2026-11-30T12:10:43+09:00"
+    },
+    {
+      "title": "새도약기금, 15만3천명 빚 2.3조원 소각…첫 상환능력 심사",
+      "link": "https://www.yna.co.kr/view/AKR20261130058900002",
+      "source": "연합뉴스",
+      "published": "2026-11-30T12:00:12+09:00"
+    },
+    {
+      "title": "10월 외화예금 1천570억달러…넉달 연속 역대 최대",
+      "link": "https://www.yna.co.kr/view/AKR20261130059900002",
+      "source": "연합뉴스",
+      "published": "2026-11-30T12:00:08+09:00"
+    },
+    {
+      "title": "국제유가 6월 이후 첫 월간 하락 전망...이달 약 20% 급락",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UYUFFbkxjM1d3b20yVnhFdGhOTkplTjQ4RUtMem1aUjNGa1lZNHBGODd0Qy1qTk5IMndwblpscmtYT05RUENyMV9xam9kUnNzczFhRXNKUTRvdE43MXc?oc=5",
+      "source": "YTN",
+      "published": "2026-11-30T10:14:00+09:00"
+    },
+    {
+      "title": "[달러-원 POLL] 박스에 갇힌 환율…12월 저점 1,311원·고점 1,365원",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aenctVTJybVliWHE3ejVXQ0tKeFlidUhhM1g0X21kUXBQdjJZcjV1NWJrMnBxazhreXJNZUtzd2xzZUhfN0R4NFp6VFdaeTlDem5ldHJRR0RBRnZTXzdSLXRtd21NYmItb3Nzb2dlbkw?oc=5",
+      "source": "연합인포맥스",
+      "published": "2026-11-30T10:00:04+09:00"
+    },
+    {
+      "title": "“10달러로 100달러 주식에 투자”…美 주식 토큰, 80%는 ‘잘게 나누기’",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBTGxzbklTcVZhc1FlVWNyS0xzNmJRLVNlTVZYSGJaUnA0NkZhQ1FLVFBqUkc3V09jR1RLWGNhSkxwMFhBbEo2S3BYU3BlN1ZDckE?oc=5",
+      "source": "매일경제 마켓",
+      "published": "2026-11-30T09:52:26+09:00"
+    },
+    {
+      "title": "코스피·코스닥, 상승 출발...'증시안정펀드' 기대감",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FSGlKYTFLVUptcE9teC00WXMzS0QxZUZtMWt5cDhidjdXSjJPRHNlTGtEdWRDRFRFVGJyZ3RNb0dnSWdwSjd6Q0pMenB1RHd4SkhYZUwwYnA5Qm01Tnc?oc=5",
+      "source": "YTN",
+      "published": "2026-11-30T09:29:00+09:00"
+    },
+    {
+      "title": "프랑스 제친 K-뷰티, 전용 상장지수펀드로 미국 증시 입성",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNnM5dlczUXJic3ZPS0lRVUFKWTgyUDdsbWZwT2RoWG16UWVBTncwc0hMSnJxbnQzQllaNFgyek5FSXRVUVc1Qk1kVnRnQmYtSHRMUU1rcGN1eWVRMGg1Z0pBeGgzZTZNUTN1QUg3bUdoaWY1cjZxTFpsZmdJZm4ydEJXMkwxU1Fi?oc=5",
+      "source": "글로벌이코노믹",
+      "published": "2026-11-30T05:00:00+09:00"
+    }
+  ]
+}

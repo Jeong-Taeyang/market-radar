@@ -1,66 +1,69 @@
 {
-  "updated_at": "2026-11-28 19:50 KST",
-  "kcif": null,
+  "updated_at": "2026-11-30 12:38 KST",
+  "kcif": {
+    "title": "[11.30] 미국 11월 고용보고서, 견조한 증가세 지속 예상. 블랙프라이데이 소비는 양호 등",
+    "url": "https://www.kcif.or.kr/annual/reportView?rpt_no=37751&mn=001002"
+  },
   "items": [
     {
-      "title": "예년만 못한 미국 쇼핑 대목 블랙프라이데이...'롤러코스터' 증시 영향",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aWWxNRFJuT2tzeVhKWGZGSTIwWHdqTHRCQkJ5UEpRZUZQWGxqSUs1dmNENmtQRVg4eGoyRUlDNkV2UDJuYzJOYmJwNnN4bTFoR2k1X29ZemhETUN1NXc?oc=5",
+      "title": "코스피, 4%대 급등…매수 사이드카 발동",
+      "link": "https://www.yna.co.kr/view/AKR20261130090000008",
+      "source": "연합뉴스",
+      "published": "2026-11-30T12:26:57+09:00"
+    },
+    {
+      "title": "[속보] 코스피 4%대 급등…매수 사이드카 발동",
+      "link": "https://www.yna.co.kr/view/AKR20261130089500008",
+      "source": "연합뉴스",
+      "published": "2026-11-30T12:17:42+09:00"
+    },
+    {
+      "title": "글로벌 자산운용사 브룩필드 \"서울 경쟁력 높아…투자 확대\"(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261129030651004",
+      "source": "연합뉴스",
+      "published": "2026-11-30T12:10:43+09:00"
+    },
+    {
+      "title": "새도약기금, 15만3천명 빚 2.3조원 소각…첫 상환능력 심사",
+      "link": "https://www.yna.co.kr/view/AKR20261130058900002",
+      "source": "연합뉴스",
+      "published": "2026-11-30T12:00:12+09:00"
+    },
+    {
+      "title": "10월 외화예금 1천570억달러…넉달 연속 역대 최대",
+      "link": "https://www.yna.co.kr/view/AKR20261130059900002",
+      "source": "연합뉴스",
+      "published": "2026-11-30T12:00:08+09:00"
+    },
+    {
+      "title": "국제유가 6월 이후 첫 월간 하락 전망...이달 약 20% 급락",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UYUFFbkxjM1d3b20yVnhFdGhOTkplTjQ4RUtMem1aUjNGa1lZNHBGODd0Qy1qTk5IMndwblpscmtYT05RUENyMV9xam9kUnNzczFhRXNKUTRvdE43MXc?oc=5",
       "source": "YTN",
-      "published": "2026-11-28T15:11:00+09:00"
+      "published": "2026-11-30T10:14:00+09:00"
     },
     {
-      "title": "국민銀 \"내년 평균 환율 1,320원…상고하저에 1,200원대도\"",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xSHRfLW9tNFdIUnAtNkRLMXJ5bWt4Q1VVSktQdW5wMWMtRmFMSTlKVGdETEh3ZVNuNFZfcGVreUlNY21oU2NLMXVRbFc5cVZic2ZUSUpXN0owQ0FCVGZJQmhHdnVsT2M2M2dycjY4Unc?oc=5",
+      "title": "[달러-원 POLL] 박스에 갇힌 환율…12월 저점 1,311원·고점 1,365원",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aenctVTJybVliWHE3ejVXQ0tKeFlidUhhM1g0X21kUXBQdjJZcjV1NWJrMnBxazhreXJNZUtzd2xzZUhfN0R4NFp6VFdaeTlDem5ldHJRR0RBRnZTXzdSLXRtd21NYmItb3Nzb2dlbkw?oc=5",
       "source": "연합인포맥스",
-      "published": "2026-11-28T13:56:48+09:00"
+      "published": "2026-11-30T10:00:04+09:00"
     },
     {
-      "title": "코스피 5000선 뚫을까…증안펀드·젠슨 황에 쏠린 눈[다음주 주요변수 미리보기]",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82a0RFYUxkVWIzbThES1hQMm9VZS1MTDhYOTlmYmJqUi1SdVpqakNxYU9CWVJyQ21FYzRVRW5YN3p3OVhva1g1MTR6aGtJT2xZaXJvSEZzcS1wZw?oc=5",
-      "source": "한국경제",
-      "published": "2026-11-28T12:00:04+09:00"
+      "title": "“10달러로 100달러 주식에 투자”…美 주식 토큰, 80%는 ‘잘게 나누기’",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBTGxzbklTcVZhc1FlVWNyS0xzNmJRLVNlTVZYSGJaUnA0NkZhQ1FLVFBqUkc3V09jR1RLWGNhSkxwMFhBbEo2S3BYU3BlN1ZDckE?oc=5",
+      "source": "매일경제 마켓",
+      "published": "2026-11-30T09:52:26+09:00"
     },
     {
-      "title": "[마켓노트] 강세장은 비관 속에서 태어난다",
-      "link": "https://www.yna.co.kr/view/AKR20261127065700980",
-      "source": "연합뉴스",
-      "published": "2026-11-28T10:30:03+09:00"
+      "title": "코스피·코스닥, 상승 출발...'증시안정펀드' 기대감",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FSGlKYTFLVUptcE9teC00WXMzS0QxZUZtMWt5cDhidjdXSjJPRHNlTGtEdWRDRFRFVGJyZ3RNb0dnSWdwSjd6Q0pMenB1RHd4SkhYZUwwYnA5Qm01Tnc?oc=5",
+      "source": "YTN",
+      "published": "2026-11-30T09:29:00+09:00"
     },
     {
-      "title": "뉴욕증시 AI 기술주 강세에 상승 마감...주간 나스닥 4월 이후 최대 상승",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMktmekZYMldHX2dqZ2lody0tb2VxVmpna3BLZE14U0lLaE9EMTF4WUh3YmdZejhWcTZnVG50SW81eHNyVnJaV09UYXBzN3ExWVp1empjNkRsOW5QZEFmMHFzZllLajZ6VGtwNlMwcjc2ZGk5a0RMdDFmYl9tTjR6TA?oc=5",
-      "source": "조선일보",
-      "published": "2026-11-28T10:06:42+09:00"
-    },
-    {
-      "title": "美 10년물 국채금리 8거래일 연속 하락 뒤 반등",
-      "link": "https://www.yna.co.kr/view/AKR20261128022400009",
-      "source": "연합뉴스",
-      "published": "2026-11-28T09:39:16+09:00"
-    },
-    {
-      "title": "\"미국, 베네수엘라·이라크에 OPEC 탈퇴 압박\"",
-      "link": "https://www.yna.co.kr/view/AKR20261128020300009",
-      "source": "연합뉴스",
-      "published": "2026-11-28T09:19:30+09:00"
-    },
-    {
-      "title": "\"AI가 다 빨아들인다\"…데이터센터 탓 美방산업까지 생산차질",
-      "link": "https://www.yna.co.kr/view/AKR20261128020200009",
-      "source": "연합뉴스",
-      "published": "2026-11-28T09:09:30+09:00"
-    },
-    {
-      "title": "[IPO챗] 연말 IPO 한파 속 내주 8개사 수요예측 예정",
-      "link": "https://www.yna.co.kr/view/AKR20261127122000008",
-      "source": "연합뉴스",
-      "published": "2026-11-28T09:00:03+09:00"
-    },
-    {
-      "title": "뉴욕증시, AI 우려 완화에 일제히 상승…나스닥 2.31%↑",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xSHNBMWpPcndyTHhJQzE5UGZ2ZHhnemthSDF0emhUaW5yZlZCUnVhUEtvVlVjYUFVMFl3XzdrV3ZMVEtQcFBRSkt0ZHFRa0s3b0lJdTJsU2RZdm1oWlpsSk1mY0t1RGoyVmQw?oc=5",
-      "source": "BBS불교방송",
-      "published": "2026-11-28T08:30:00+09:00"
+      "title": "프랑스 제친 K-뷰티, 전용 상장지수펀드로 미국 증시 입성",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNnM5dlczUXJic3ZPS0lRVUFKWTgyUDdsbWZwT2RoWG16UWVBTncwc0hMSnJxbnQzQllaNFgyek5FSXRVUVc1Qk1kVnRnQmYtSHRMUU1rcGN1eWVRMGg1Z0pBeGgzZTZNUTN1QUg3bUdoaWY1cjZxTFpsZmdJZm4ydEJXMkwxU1Fi?oc=5",
+      "source": "글로벌이코노믹",
+      "published": "2026-11-30T05:00:00+09:00"
     }
   ],
   "source_status": [
