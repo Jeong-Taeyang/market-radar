@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-03",
+  "title": "2026-12-03 글로벌 시장 브리핑",
+  "source_url": "",
+  "market_data": {
+    "sp500": {
+      "value": "7,418.5",
+      "change": "+0.19%"
+    },
+    "nasdaq": {
+      "value": "24,730.8",
+      "change": "-0.28%"
+    },
+    "dow": {
+      "value": "51,342.4",
+      "change": "+0.80%"
+    },
+    "vix": {
+      "value": "18.60",
+      "change": "-3.43%"
+    },
+    "dxy": {
+      "value": "104.85",
+      "change": "+0.13%"
+    },
+    "us10y": {
+      "value": "5.068",
+      "change": "+0.28%"
+    },
+    "usdjpy": {
+      "value": "160.81",
+      "change": "+0.02%"
+    },
+    "kospi": {
+      "value": "5,348.86",
+      "change": "+1.22%"
+    },
+    "kosdaq": {
+      "value": "732.20",
+      "change": "+0.07%"
+    },
+    "usd_krw": {
+      "value": "₩1,325.4",
+      "change": "-0.22%"
+    },
+    "jpy_krw": {
+      "value": "₩824.7",
+      "change": "-0.19%"
+    },
+    "gold": {
+      "value": "$3,673.1",
+      "change": "+1.25%"
+    },
+    "wti": {
+      "value": "$86.67",
+      "change": "+0.30%"
+    },
+    "btc": {
+      "value": "$59,427",
+      "change": "-1.67%"
+    }
+  },
+  "news": [
+    {
+      "title": "국제유가, 호르무즈 기뢰 사고 추가 발표에 95달러대로 상승",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORkl0V3dzTUcycV9pWnRiUmktM3czRFVwc2xRSlkxQ2RMbUJGVWRPWVhHeG42azNtMWlnVENPMnZoemx1YlRjQVNuVW1mLXdMNzZzUE1fNFNMX1R3SlFlaU5NaHRQRmVic1VxQWxIZjJlZXRZcjZhZnJnblU4dDJpWkt1T0hhWGJF?oc=5",
+      "source": "글로벌이코노믹",
+      "published": "2026-12-03T01:00:00+09:00"
+    },
+    {
+      "title": "뉴욕증시, AI 관련주 매도세에 혼조 출발",
+      "link": "https://www.yna.co.kr/view/AKR20261203000600009",
+      "source": "연합뉴스",
+      "published": "2026-12-03T00:08:58+09:00"
+    },
+    {
+      "title": "코인 과세 2년 유예…국내 거래소 고객 이탈 우려 덜어",
+      "link": "https://www.yna.co.kr/view/AKR20261202191500002",
+      "source": "연합뉴스",
+      "published": "2026-12-02T22:50:15+09:00"
+    },
+    {
+      "title": "코스닥社 임원이 PEF 임원에 인수정보 흘려…200억대 부당이득(종합2보)",
+      "link": "https://www.yna.co.kr/view/AKR20261202100451002",
+      "source": "연합뉴스",
+      "published": "2026-12-02T20:12:09+09:00"
+    },
+    {
+      "title": "[亞증시-종합] 기술주 매수세에도 혼조…日·中↑홍콩·臺↓",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56UU5fcDJ4b1BXcFhHZjlPRXR1RVVmQkRXcF9PSWR2WUZIOTl6NlJBdkU5Ym5zbzdkTG4tN2JpVmVBRGo1ZnpsZEw3M2oyeFd3ejQzVDc1NElqRHgzV1JRTVlKODVWTmVVNVVaQjZtd1I?oc=5",
+      "source": "연합인포맥스",
+      "published": "2026-12-02T19:13:45+09:00"
+    },
+    {
+      "title": "더코디, 30억원 제3자배정 유상증자",
+      "link": "https://www.yna.co.kr/view/AKR20261202172200008",
+      "source": "연합뉴스",
+      "published": "2026-12-02T18:11:04+09:00"
+    },
+    {
+      "title": "코나아이, 애프터마켓서 10%대 급등",
+      "link": "https://www.yna.co.kr/view/AKR20261202170400008",
+      "source": "연합뉴스",
+      "published": "2026-12-02T18:10:14+09:00"
+    },
+    {
+      "title": "달러 강세에도 원/달러 환율 보합권…원/엔 또 최저치",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1b0xIYlp3YnBfdmFhN2NoeXV4bzR1N0dCOWNHOGJldW1EbjlkR3dfQzhwZ0hPTTRFdWM5MnBmLWd1YlBkUkc5QW1NVXUtQnAweXUxQ3BnTlZWT2PSAWBBVV95cUxQbWx2UVY0QWltbUs3ZFdINTlOQ0NkUV96aENhY3V0WHpkMkZwQzNLUDVkdUVJRHNIWl96RENNZnBGdk5mWHp1RldsYmtxUmsxMDZtOHBhWDJkaWpQdkh3cG8?oc=5",
+      "source": "연합뉴스",
+      "published": "2026-12-02T15:51:47+09:00"
+    },
+    {
+      "title": "코스피·코스닥 나란히 상승 마감",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBhd3JfcU5NWEdudVpURTdJOHg3aVpvUkdUOEdjQW5PNHVoVTdFaTdwd2RvNnVrUG1nTWg4RlBvNU5JU3VBYlZPaE1uMA?oc=5",
+      "source": "뉴스1",
+      "published": "2026-12-02T15:50:24+09:00"
+    },
+    {
+      "title": "[오늘의증시] 12월 2일 코스피 코스닥",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zWWtseVJMTjBKX0hQQjRoLXl3TmhwdjdWRTlIa2JTLUxWUV9LZ3BFSXNqdjkybndYWEJ5WlIzNU5kQ05wdnZHNlZlNA?oc=5",
+      "source": "뉴스1",
+      "published": "2026-12-02T15:38:31+09:00"
+    }
+  ]
+}
