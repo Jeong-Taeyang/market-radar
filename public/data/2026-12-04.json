@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-04",
+  "title": "[12.3] 미국 11월 ADP 민간 고용, 전월비 증가세 소폭 강화. 12월 금리인상 전망 지속 등",
+  "source_url": "https://www.kcif.or.kr/annual/reportView?rpt_no=37764&mn=001002",
+  "market_data": {
+    "sp500": {
+      "value": "7,406.0",
+      "change": "+0.06%"
+    },
+    "nasdaq": {
+      "value": "24,773.0",
+      "change": "+0.34%"
+    },
+    "dow": {
+      "value": "51,156.9",
+      "change": "-0.20%"
+    },
+    "vix": {
+      "value": "18.46",
+      "change": "+0.43%"
+    },
+    "dxy": {
+      "value": "105.04",
+      "change": "+0.20%"
+    },
+    "us10y": {
+      "value": "5.076",
+      "change": "+0.00%"
+    },
+    "usdjpy": {
+      "value": "160.87",
+      "change": "+0.07%"
+    },
+    "kospi": {
+      "value": "5,518.27",
+      "change": "+3.17%"
+    },
+    "kosdaq": {
+      "value": "756.13",
+      "change": "+3.27%"
+    },
+    "usd_krw": {
+      "value": "₩1,318.1",
+      "change": "-0.62%"
+    },
+    "jpy_krw": {
+      "value": "₩821.5",
+      "change": "-0.46%"
+    },
+    "gold": {
+      "value": "$3,763.2",
+      "change": "+2.27%"
+    },
+    "wti": {
+      "value": "$84.28",
+      "change": "-3.12%"
+    },
+    "btc": {
+      "value": "$53,582",
+      "change": "-9.32%"
+    }
+  },
+  "news": [
+    {
+      "title": "국제유가, 공급 과잉 우려에 사흘 만에 하락…WTI 3%↓",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UaG1TUDI2X3BvSVI1SXIyWFdINGhSMlA2Smo4bFA3LUdHOGxqcHhVRkVteTgtLWlPZVFpaW1UN1pfWFlYQS1BaWZGNEphRE1uc2RQRE9mLVVfOS1uN3RXNUtLcnNhdw?oc=5",
+      "source": "KBS 뉴스",
+      "published": "2026-12-04T06:33:00+09:00"
+    },
+    {
+      "title": "뉴욕증시, AI발 보안 위협 우려 속 혼조…다우 8거래일만에 하락",
+      "link": "https://www.yna.co.kr/view/AKR20261204009300072",
+      "source": "연합뉴스",
+      "published": "2026-12-04T06:14:36+09:00"
+    },
+    {
+      "title": "[코스피·코스닥 전 거래일(3일) 주요공시]",
+      "link": "https://www.yna.co.kr/view/AKR20261203188100008",
+      "source": "연합뉴스",
+      "published": "2026-12-04T06:05:00+09:00"
+    },
+    {
+      "title": "증시 급락에 증권사 3분기 순익 60% 급감…3.1조원 줄어",
+      "link": "https://www.yna.co.kr/view/AKR20261203185300002",
+      "source": "연합뉴스",
+      "published": "2026-12-04T06:00:02+09:00"
+    },
+    {
+      "title": "비트코인 5만달러선까지 추락…美 양자·AI 보안경고에 시장공포",
+      "link": "https://www.yna.co.kr/view/AKR20261204003700091",
+      "source": "연합뉴스",
+      "published": "2026-12-04T03:36:22+09:00"
+    },
+    {
+      "title": "AI發 암호체계 위협에 가상화폐주 급락·사이버 보안주 급등",
+      "link": "https://www.yna.co.kr/view/AKR20261204000800072",
+      "source": "연합뉴스",
+      "published": "2026-12-04T00:42:17+09:00"
+    },
+    {
+      "title": "잠들지 않는 미국 증시…국내서도 24시간 거래 열린다",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xUkF5SFIzV21ka0kwUi1GQ1k3aVBFS0w3bU94WW5zNDBUVjRmYlk4dXdCUllyeGNIOEZhaXhRVGlaNHVNa044MC0zUDlqdGFzdVB0dWxHWW93OUZacDE2dnRR?oc=5",
+      "source": "이코노미스트",
+      "published": "2026-12-03T16:38:00+09:00"
+    },
+    {
+      "title": "[美증시 23시간] 잠들지 않는 월가…글로벌 자금 흡수 가속하나",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Ta0ZOT2dXS3FZLVU5SkZ5ZDZzZjAtU01LanRHTkJ6Y21CRFRGX1pfR016aUo4b1F6VWxCYmZKTHpkek5Fd29hMEhDVU9YSGxxSS1saGVTaUx6QzBrYU5rdnpBQ1I0U1NPYV9uYzVDUFc?oc=5",
+      "source": "연합인포맥스",
+      "published": "2026-12-03T12:00:10+09:00"
+    },
+    {
+      "title": "전력주서 튄 '반등' 불꽃, 에너지까지 번졌다…코스피·코스닥 '쌍끌이 축포'",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtZHlpbmQ5OFI2ZEtFQUxhYzRXOWV4RmEzM2NsazlvM1hhZndpdWF5YzhoVHFZWm1BV0dMVEhZRUY5VFVZckJ3b2xCQTdGTlNKTHUzeHhELTNZQTM0eTdzTzZWclpybEEx0gFuQVVfeXFMUEdYR0VnbWFEdmxZUlRGQmdYOTJ0VXVHektaQjJKQVBvMm9xbGtDQ0pWNzQwSzloU1dyOFRMTU5tMk5FWVgxTG5Td0ljMHJYYjd5aHlRcHdVTlFBS3otYjFPdi1fQVBFSUxVWDF3OUE?oc=5",
+      "source": "머니투데이",
+      "published": "2026-12-03T11:32:28+09:00"
+    },
+    {
+      "title": "씽크풀, 미국 증시 '왜 움직이나' AI로 한눈에… 증권사 MTS 공급 확대",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5vVXo5RGRFOExRcWJqei1NX01jZ3AtYUo4WHN6NGh5ZUdtUmpQX2hTQ1cxSkF4Tl9DR3ZtbFZ2by1iVHpPU3Y4elItNnJlUQ?oc=5",
+      "source": "전자신문",
+      "published": "2026-12-03T11:09:32+09:00"
+    }
+  ]
+}

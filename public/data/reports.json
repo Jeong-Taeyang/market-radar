@@ -1,7 +1,70 @@
 {
-  "updated_at": "2026-12-03 02:43 KST",
-  "total": 136,
+  "updated_at": "2026-12-04 06:42 KST",
+  "total": 137,
   "reports": [
+    {
+      "date": "2026-12-04",
+      "title": "[12.3] 미국 11월 ADP 민간 고용, 전월비 증가세 소폭 강화. 12월 금리인상 전망 지속 등",
+      "has_ai": false,
+      "market_data": {
+        "sp500": {
+          "value": "7,406.0",
+          "change": "+0.06%"
+        },
+        "nasdaq": {
+          "value": "24,773.0",
+          "change": "+0.34%"
+        },
+        "dow": {
+          "value": "51,156.9",
+          "change": "-0.20%"
+        },
+        "vix": {
+          "value": "18.46",
+          "change": "+0.43%"
+        },
+        "dxy": {
+          "value": "105.04",
+          "change": "+0.20%"
+        },
+        "us10y": {
+          "value": "5.076",
+          "change": "+0.00%"
+        },
+        "usdjpy": {
+          "value": "160.87",
+          "change": "+0.07%"
+        },
+        "kospi": {
+          "value": "5,518.27",
+          "change": "+3.17%"
+        },
+        "kosdaq": {
+          "value": "756.13",
+          "change": "+3.27%"
+        },
+        "usd_krw": {
+          "value": "₩1,318.1",
+          "change": "-0.62%"
+        },
+        "jpy_krw": {
+          "value": "₩821.5",
+          "change": "-0.46%"
+        },
+        "gold": {
+          "value": "$3,763.2",
+          "change": "+2.27%"
+        },
+        "wti": {
+          "value": "$84.28",
+          "change": "-3.12%"
+        },
+        "btc": {
+          "value": "$53,582",
+          "change": "-9.32%"
+        }
+      }
+    },
     {
       "date": "2026-12-03",
       "title": "2026-12-03 글로벌 시장 브리핑",

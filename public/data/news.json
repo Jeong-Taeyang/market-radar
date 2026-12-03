@@ -1,66 +1,69 @@
 {
-  "updated_at": "2026-12-03 02:43 KST",
-  "kcif": null,
+  "updated_at": "2026-12-04 06:42 KST",
+  "kcif": {
+    "title": "[12.3] 미국 11월 ADP 민간 고용, 전월비 증가세 소폭 강화. 12월 금리인상 전망 지속 등",
+    "url": "https://www.kcif.or.kr/annual/reportView?rpt_no=37764&mn=001002"
+  },
   "items": [
     {
-      "title": "국제유가, 호르무즈 기뢰 사고 추가 발표에 95달러대로 상승",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORkl0V3dzTUcycV9pWnRiUmktM3czRFVwc2xRSlkxQ2RMbUJGVWRPWVhHeG42azNtMWlnVENPMnZoemx1YlRjQVNuVW1mLXdMNzZzUE1fNFNMX1R3SlFlaU5NaHRQRmVic1VxQWxIZjJlZXRZcjZhZnJnblU4dDJpWkt1T0hhWGJF?oc=5",
-      "source": "글로벌이코노믹",
-      "published": "2026-12-03T01:00:00+09:00"
+      "title": "국제유가, 공급 과잉 우려에 사흘 만에 하락…WTI 3%↓",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UaG1TUDI2X3BvSVI1SXIyWFdINGhSMlA2Smo4bFA3LUdHOGxqcHhVRkVteTgtLWlPZVFpaW1UN1pfWFlYQS1BaWZGNEphRE1uc2RQRE9mLVVfOS1uN3RXNUtLcnNhdw?oc=5",
+      "source": "KBS 뉴스",
+      "published": "2026-12-04T06:33:00+09:00"
     },
     {
-      "title": "뉴욕증시, AI 관련주 매도세에 혼조 출발",
-      "link": "https://www.yna.co.kr/view/AKR20261203000600009",
+      "title": "뉴욕증시, AI발 보안 위협 우려 속 혼조…다우 8거래일만에 하락",
+      "link": "https://www.yna.co.kr/view/AKR20261204009300072",
       "source": "연합뉴스",
-      "published": "2026-12-03T00:08:58+09:00"
+      "published": "2026-12-04T06:14:36+09:00"
     },
     {
-      "title": "코인 과세 2년 유예…국내 거래소 고객 이탈 우려 덜어",
-      "link": "https://www.yna.co.kr/view/AKR20261202191500002",
+      "title": "[코스피·코스닥 전 거래일(3일) 주요공시]",
+      "link": "https://www.yna.co.kr/view/AKR20261203188100008",
       "source": "연합뉴스",
-      "published": "2026-12-02T22:50:15+09:00"
+      "published": "2026-12-04T06:05:00+09:00"
     },
     {
-      "title": "코스닥社 임원이 PEF 임원에 인수정보 흘려…200억대 부당이득(종합2보)",
-      "link": "https://www.yna.co.kr/view/AKR20261202100451002",
+      "title": "증시 급락에 증권사 3분기 순익 60% 급감…3.1조원 줄어",
+      "link": "https://www.yna.co.kr/view/AKR20261203185300002",
       "source": "연합뉴스",
-      "published": "2026-12-02T20:12:09+09:00"
+      "published": "2026-12-04T06:00:02+09:00"
     },
     {
-      "title": "[亞증시-종합] 기술주 매수세에도 혼조…日·中↑홍콩·臺↓",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56UU5fcDJ4b1BXcFhHZjlPRXR1RVVmQkRXcF9PSWR2WUZIOTl6NlJBdkU5Ym5zbzdkTG4tN2JpVmVBRGo1ZnpsZEw3M2oyeFd3ejQzVDc1NElqRHgzV1JRTVlKODVWTmVVNVVaQjZtd1I?oc=5",
+      "title": "비트코인 5만달러선까지 추락…美 양자·AI 보안경고에 시장공포",
+      "link": "https://www.yna.co.kr/view/AKR20261204003700091",
+      "source": "연합뉴스",
+      "published": "2026-12-04T03:36:22+09:00"
+    },
+    {
+      "title": "AI發 암호체계 위협에 가상화폐주 급락·사이버 보안주 급등",
+      "link": "https://www.yna.co.kr/view/AKR20261204000800072",
+      "source": "연합뉴스",
+      "published": "2026-12-04T00:42:17+09:00"
+    },
+    {
+      "title": "잠들지 않는 미국 증시…국내서도 24시간 거래 열린다",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xUkF5SFIzV21ka0kwUi1GQ1k3aVBFS0w3bU94WW5zNDBUVjRmYlk4dXdCUllyeGNIOEZhaXhRVGlaNHVNa044MC0zUDlqdGFzdVB0dWxHWW93OUZacDE2dnRR?oc=5",
+      "source": "이코노미스트",
+      "published": "2026-12-03T16:38:00+09:00"
+    },
+    {
+      "title": "[美증시 23시간] 잠들지 않는 월가…글로벌 자금 흡수 가속하나",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Ta0ZOT2dXS3FZLVU5SkZ5ZDZzZjAtU01LanRHTkJ6Y21CRFRGX1pfR016aUo4b1F6VWxCYmZKTHpkek5Fd29hMEhDVU9YSGxxSS1saGVTaUx6QzBrYU5rdnpBQ1I0U1NPYV9uYzVDUFc?oc=5",
       "source": "연합인포맥스",
-      "published": "2026-12-02T19:13:45+09:00"
+      "published": "2026-12-03T12:00:10+09:00"
     },
     {
-      "title": "더코디, 30억원 제3자배정 유상증자",
-      "link": "https://www.yna.co.kr/view/AKR20261202172200008",
-      "source": "연합뉴스",
-      "published": "2026-12-02T18:11:04+09:00"
+      "title": "전력주서 튄 '반등' 불꽃, 에너지까지 번졌다…코스피·코스닥 '쌍끌이 축포'",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtZHlpbmQ5OFI2ZEtFQUxhYzRXOWV4RmEzM2NsazlvM1hhZndpdWF5YzhoVHFZWm1BV0dMVEhZRUY5VFVZckJ3b2xCQTdGTlNKTHUzeHhELTNZQTM0eTdzTzZWclpybEEx0gFuQVVfeXFMUEdYR0VnbWFEdmxZUlRGQmdYOTJ0VXVHektaQjJKQVBvMm9xbGtDQ0pWNzQwSzloU1dyOFRMTU5tMk5FWVgxTG5Td0ljMHJYYjd5aHlRcHdVTlFBS3otYjFPdi1fQVBFSUxVWDF3OUE?oc=5",
+      "source": "머니투데이",
+      "published": "2026-12-03T11:32:28+09:00"
     },
     {
-      "title": "코나아이, 애프터마켓서 10%대 급등",
-      "link": "https://www.yna.co.kr/view/AKR20261202170400008",
-      "source": "연합뉴스",
-      "published": "2026-12-02T18:10:14+09:00"
-    },
-    {
-      "title": "달러 강세에도 원/달러 환율 보합권…원/엔 또 최저치",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1b0xIYlp3YnBfdmFhN2NoeXV4bzR1N0dCOWNHOGJldW1EbjlkR3dfQzhwZ0hPTTRFdWM5MnBmLWd1YlBkUkc5QW1NVXUtQnAweXUxQ3BnTlZWT2PSAWBBVV95cUxQbWx2UVY0QWltbUs3ZFdINTlOQ0NkUV96aENhY3V0WHpkMkZwQzNLUDVkdUVJRHNIWl96RENNZnBGdk5mWHp1RldsYmtxUmsxMDZtOHBhWDJkaWpQdkh3cG8?oc=5",
-      "source": "연합뉴스",
-      "published": "2026-12-02T15:51:47+09:00"
-    },
-    {
-      "title": "코스피·코스닥 나란히 상승 마감",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBhd3JfcU5NWEdudVpURTdJOHg3aVpvUkdUOEdjQW5PNHVoVTdFaTdwd2RvNnVrUG1nTWg4RlBvNU5JU3VBYlZPaE1uMA?oc=5",
-      "source": "뉴스1",
-      "published": "2026-12-02T15:50:24+09:00"
-    },
-    {
-      "title": "[오늘의증시] 12월 2일 코스피 코스닥",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zWWtseVJMTjBKX0hQQjRoLXl3TmhwdjdWRTlIa2JTLUxWUV9LZ3BFSXNqdjkybndYWEJ5WlIzNU5kQ05wdnZHNlZlNA?oc=5",
-      "source": "뉴스1",
-      "published": "2026-12-02T15:38:31+09:00"
+      "title": "씽크풀, 미국 증시 '왜 움직이나' AI로 한눈에… 증권사 MTS 공급 확대",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5vVXo5RGRFOExRcWJqei1NX01jZ3AtYUo4WHN6NGh5ZUdtUmpQX2hTQ1cxSkF4Tl9DR3ZtbFZ2by1iVHpPU3Y4elItNnJlUQ?oc=5",
+      "source": "전자신문",
+      "published": "2026-12-03T11:09:32+09:00"
     }
   ],
   "source_status": [
