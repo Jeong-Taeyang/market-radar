@@ -1,69 +1,39 @@
 {
-  "updated_at": "2026-12-04 06:42 KST",
+  "updated_at": "2026-12-04 20:11 KST",
   "kcif": {
-    "title": "[12.3] 미국 11월 ADP 민간 고용, 전월비 증가세 소폭 강화. 12월 금리인상 전망 지속 등",
-    "url": "https://www.kcif.or.kr/annual/reportView?rpt_no=37764&mn=001002"
+    "title": "[12.4] 미국 국가안보국, 기존 보안체계 경고. 젠슨 황 CEO는 청문회에서 질의에 대답 등",
+    "url": "https://www.kcif.or.kr/annual/reportView?rpt_no=37768&mn=001002"
   },
   "items": [
     {
-      "title": "국제유가, 공급 과잉 우려에 사흘 만에 하락…WTI 3%↓",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UaG1TUDI2X3BvSVI1SXIyWFdINGhSMlA2Smo4bFA3LUdHOGxqcHhVRkVteTgtLWlPZVFpaW1UN1pfWFlYQS1BaWZGNEphRE1uc2RQRE9mLVVfOS1uN3RXNUtLcnNhdw?oc=5",
-      "source": "KBS 뉴스",
-      "published": "2026-12-04T06:33:00+09:00"
-    },
-    {
-      "title": "뉴욕증시, AI발 보안 위협 우려 속 혼조…다우 8거래일만에 하락",
-      "link": "https://www.yna.co.kr/view/AKR20261204009300072",
+      "title": "서울전자통신, 151억원 제3자 배정 유상증자",
+      "link": "https://www.yna.co.kr/view/AKR20261204161200008",
       "source": "연합뉴스",
-      "published": "2026-12-04T06:14:36+09:00"
+      "published": "2026-12-04T18:19:10+09:00"
     },
     {
-      "title": "[코스피·코스닥 전 거래일(3일) 주요공시]",
-      "link": "https://www.yna.co.kr/view/AKR20261203188100008",
+      "title": "[표] 주간 코스닥 외국인 순매수도 상위종목",
+      "link": "https://www.yna.co.kr/view/AKR20261204159900008",
       "source": "연합뉴스",
-      "published": "2026-12-04T06:05:00+09:00"
+      "published": "2026-12-04T18:11:40+09:00"
     },
     {
-      "title": "증시 급락에 증권사 3분기 순익 60% 급감…3.1조원 줄어",
-      "link": "https://www.yna.co.kr/view/AKR20261203185300002",
+      "title": "[표] 주간 코스닥 기관 순매수도 상위종목",
+      "link": "https://www.yna.co.kr/view/AKR20261204160000008",
       "source": "연합뉴스",
-      "published": "2026-12-04T06:00:02+09:00"
+      "published": "2026-12-04T18:11:30+09:00"
     },
     {
-      "title": "비트코인 5만달러선까지 추락…美 양자·AI 보안경고에 시장공포",
-      "link": "https://www.yna.co.kr/view/AKR20261204003700091",
+      "title": "[표] 주간 거래소 외국인 순매수도 상위종목",
+      "link": "https://www.yna.co.kr/view/AKR20261204160100008",
       "source": "연합뉴스",
-      "published": "2026-12-04T03:36:22+09:00"
+      "published": "2026-12-04T18:11:19+09:00"
     },
     {
-      "title": "AI發 암호체계 위협에 가상화폐주 급락·사이버 보안주 급등",
-      "link": "https://www.yna.co.kr/view/AKR20261204000800072",
+      "title": "[표] 주간 거래소 기관 순매수도 상위종목",
+      "link": "https://www.yna.co.kr/view/AKR20261204160200008",
       "source": "연합뉴스",
-      "published": "2026-12-04T00:42:17+09:00"
-    },
-    {
-      "title": "잠들지 않는 미국 증시…국내서도 24시간 거래 열린다",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xUkF5SFIzV21ka0kwUi1GQ1k3aVBFS0w3bU94WW5zNDBUVjRmYlk4dXdCUllyeGNIOEZhaXhRVGlaNHVNa044MC0zUDlqdGFzdVB0dWxHWW93OUZacDE2dnRR?oc=5",
-      "source": "이코노미스트",
-      "published": "2026-12-03T16:38:00+09:00"
-    },
-    {
-      "title": "[美증시 23시간] 잠들지 않는 월가…글로벌 자금 흡수 가속하나",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Ta0ZOT2dXS3FZLVU5SkZ5ZDZzZjAtU01LanRHTkJ6Y21CRFRGX1pfR016aUo4b1F6VWxCYmZKTHpkek5Fd29hMEhDVU9YSGxxSS1saGVTaUx6QzBrYU5rdnpBQ1I0U1NPYV9uYzVDUFc?oc=5",
-      "source": "연합인포맥스",
-      "published": "2026-12-03T12:00:10+09:00"
-    },
-    {
-      "title": "전력주서 튄 '반등' 불꽃, 에너지까지 번졌다…코스피·코스닥 '쌍끌이 축포'",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtZHlpbmQ5OFI2ZEtFQUxhYzRXOWV4RmEzM2NsazlvM1hhZndpdWF5YzhoVHFZWm1BV0dMVEhZRUY5VFVZckJ3b2xCQTdGTlNKTHUzeHhELTNZQTM0eTdzTzZWclpybEEx0gFuQVVfeXFMUEdYR0VnbWFEdmxZUlRGQmdYOTJ0VXVHektaQjJKQVBvMm9xbGtDQ0pWNzQwSzloU1dyOFRMTU5tMk5FWVgxTG5Td0ljMHJYYjd5aHlRcHdVTlFBS3otYjFPdi1fQVBFSUxVWDF3OUE?oc=5",
-      "source": "머니투데이",
-      "published": "2026-12-03T11:32:28+09:00"
-    },
-    {
-      "title": "씽크풀, 미국 증시 '왜 움직이나' AI로 한눈에… 증권사 MTS 공급 확대",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5vVXo5RGRFOExRcWJqei1NX01jZ3AtYUo4WHN6NGh5ZUdtUmpQX2hTQ1cxSkF4Tl9DR3ZtbFZ2by1iVHpPU3Y4elItNnJlUQ?oc=5",
-      "source": "전자신문",
-      "published": "2026-12-03T11:09:32+09:00"
+      "published": "2026-12-04T18:11:06+09:00"
     }
   ],
   "source_status": [
@@ -74,18 +44,21 @@
     },
     {
       "name": "구글뉴스",
-      "ok": true,
-      "count": 3
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError"
     },
     {
       "name": "구글뉴스",
-      "ok": true,
-      "count": 3
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError"
     },
     {
       "name": "구글뉴스",
-      "ok": true,
-      "count": 2
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError"
     }
   ]
 }

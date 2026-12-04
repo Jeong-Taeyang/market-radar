@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-04 06:42 KST",
+  "updated_at": "2026-12-04 20:11 KST",
   "total": 137,
   "reports": [
     {
       "date": "2026-12-04",
-      "title": "[12.3] 미국 11월 ADP 민간 고용, 전월비 증가세 소폭 강화. 12월 금리인상 전망 지속 등",
+      "title": "[12.4] 미국 국가안보국, 기존 보안체계 경고. 젠슨 황 CEO는 청문회에서 질의에 대답 등",
       "has_ai": false,
       "market_data": {
         "sp500": {
@@ -20,48 +20,48 @@
           "change": "-0.20%"
         },
         "vix": {
-          "value": "18.46",
-          "change": "+0.43%"
+          "value": "20.52",
+          "change": "+11.14%"
         },
         "dxy": {
-          "value": "105.04",
-          "change": "+0.20%"
+          "value": "105.28",
+          "change": "+0.23%"
         },
         "us10y": {
           "value": "5.076",
           "change": "+0.00%"
         },
         "usdjpy": {
-          "value": "160.87",
-          "change": "+0.07%"
+          "value": "161.08",
+          "change": "+0.16%"
         },
         "kospi": {
-          "value": "5,518.27",
-          "change": "+3.17%"
+          "value": "5,241.55",
+          "change": "-5.01%"
         },
         "kosdaq": {
-          "value": "756.13",
-          "change": "+3.27%"
+          "value": "711.39",
+          "change": "-5.92%"
         },
         "usd_krw": {
-          "value": "₩1,318.1",
-          "change": "-0.62%"
+          "value": "₩1,321.8",
+          "change": "+0.33%"
         },
         "jpy_krw": {
-          "value": "₩821.5",
-          "change": "-0.46%"
+          "value": "₩821.2",
+          "change": "-0.03%"
         },
         "gold": {
-          "value": "$3,763.2",
-          "change": "+2.27%"
+          "value": "$3,668.0",
+          "change": "-2.73%"
         },
         "wti": {
-          "value": "$84.28",
-          "change": "-3.12%"
+          "value": "$82.69",
+          "change": "-1.98%"
         },
         "btc": {
-          "value": "$53,582",
-          "change": "-9.32%"
+          "value": "$51,156",
+          "change": "-2.36%"
         }
       }
     },
