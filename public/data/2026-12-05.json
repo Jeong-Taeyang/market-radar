@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-05",
+  "title": "[12.5] 미국 11월 비농업 고용 예상 밖 감소(-0.6만명), 실업률 하락(4.1%→4.0%) 등",
+  "source_url": "https://www.kcif.or.kr/annual/reportView?rpt_no=37770&mn=001002",
+  "market_data": {
+    "sp500": {
+      "value": "7,297.1",
+      "change": "-1.47%"
+    },
+    "nasdaq": {
+      "value": "24,186.8",
+      "change": "-2.37%"
+    },
+    "dow": {
+      "value": "50,760.8",
+      "change": "-0.77%"
+    },
+    "vix": {
+      "value": "21.67",
+      "change": "+17.39%"
+    },
+    "dxy": {
+      "value": "104.90",
+      "change": "+0.00%"
+    },
+    "us10y": {
+      "value": "5.022",
+      "change": "-1.06%"
+    },
+    "usdjpy": {
+      "value": "160.71",
+      "change": "-0.07%"
+    },
+    "kospi": {
+      "value": "5,241.55",
+      "change": "-5.01%"
+    },
+    "kosdaq": {
+      "value": "711.39",
+      "change": "-5.92%"
+    },
+    "usd_krw": {
+      "value": "₩1,322.7",
+      "change": "+0.39%"
+    },
+    "jpy_krw": {
+      "value": "₩821.1",
+      "change": "-0.05%"
+    },
+    "gold": {
+      "value": "$3,820.1",
+      "change": "+1.30%"
+    },
+    "wti": {
+      "value": "$83.07",
+      "change": "-1.53%"
+    },
+    "btc": {
+      "value": "$43,970",
+      "change": "-15.35%"
+    }
+  },
+  "news": [
+    {
+      "title": "'황 리스크'에 출렁…AI주 급락에도 S&P 500 주간 보합",
+      "link": "https://www.yna.co.kr/view/AKR20261205028700009",
+      "source": "연합뉴스",
+      "published": "2026-12-05T11:16:41+09:00"
+    },
+    {
+      "title": "[그래픽] 미국 뉴욕증시 주요 반도체주 하락률",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qTFp6cktobXpuSnBOc1YzYms3Zk8xaUxMeWFyam84SExPOGljRjB0R19qN1hKOHBjQnp6NFk4TkpScVdvVHRObmFpeFdIdlhYTHRqWnFqNjhMaklPRF9naExwWktzZXlheGwzb3ZNdndvd3R2?oc=5",
+      "source": "연합뉴스 한민족센터",
+      "published": "2026-12-05T11:07:47+09:00"
+    },
+    {
+      "title": "미국 증시, 6일부터 야간거래 도입…하루 23시간 거래",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80SjJUcnRFb0Z1RzAwQnJkbUF4bFZuZ0xEVVFmX2ZoVmcwLUdENXJRZ1hEdloyQWc5Q0lGdzFlS0M2aE9BTFctejlaSjZ2enZSSUdNOU54SkZYX1VDa3doOGtickVvbWM?oc=5",
+      "source": "연합뉴스TV",
+      "published": "2026-12-05T10:50:00+09:00"
+    },
+    {
+      "title": "美증시, 6일부터 야간거래 도입…하루 23시간 거래",
+      "link": "https://www.yna.co.kr/view/AKR20261205027400009",
+      "source": "연합뉴스",
+      "published": "2026-12-05T10:43:43+09:00"
+    },
+    {
+      "title": "\"네덜란드, ASML 중국수출 규제 완화안도 거부…폐기 입장\"",
+      "link": "https://www.yna.co.kr/view/AKR20261205022700009",
+      "source": "연합뉴스",
+      "published": "2026-12-05T09:34:20+09:00"
+    },
+    {
+      "title": "\"유튜브, 광고 거래를 외부 플랫폼에 개방 검토\"",
+      "link": "https://www.yna.co.kr/view/AKR20261205021600009",
+      "source": "연합뉴스",
+      "published": "2026-12-05T09:29:45+09:00"
+    },
+    {
+      "title": "전국 주유소 기름값 29주 연속 하락…국제유가 상승에 반등 우려",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfVEl6ZG1GUHBPTF9MYWhqdDU0RGdOa0VFbDR4TGhXeUlXSG9JdlhUbTFGU2YxV3hLUnVyQnROZkJYTVloNGNZempIYWhMalZWQmRPSER1SjQzajNEQzRjekVmSnBWTmp3TnU3SFNsY0bSAXRBVV95cUxOOURjSGIwYTdFTFN2TnBLZmFIMERUakFoUUNzdVFfWnNSVzBraWpUdTkzX2w3QnBISkdHMllqdm5WdDdXMjFvaklDTVFhODh5ejFmcXluSElfSjFlbW1VaDBSbmZVTVBXSFo1SkRXckxOUGYtOQ?oc=5",
+      "source": "산경투데이",
+      "published": "2026-12-05T09:18:24+09:00"
+    },
+    {
+      "title": "[IPO챗] 내주 신규 상장 없이 7개사 수요예측",
+      "link": "https://www.yna.co.kr/view/AKR20261204139500008",
+      "source": "연합뉴스",
+      "published": "2026-12-05T09:00:04+09:00"
+    },
+    {
+      "title": "국제유가, 미국 원유재고 증가 등 영향 이틀째 하락",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90S1FUNWFCbWJiQmMxS2dvYjh3dk50SXlKeWJPOVRvdE1tS21FMWZGb21HOGR2WHZOX203NkxUV1hsQllhck01WXZ0ZW9wa2h1RU5XTHdaVThKRkJvX3NF?oc=5",
+      "source": "포커스온경제",
+      "published": "2026-12-05T07:47:47+09:00"
+    },
+    {
+      "title": "파랗게 물든 증시…코스피·코스닥 동반 하락",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5hOGhCSXlqTU5YQVRQT2ZZcGxVOU5ZWjc3bE9kd1NManV3eWlEdllVY3pldUxVaVpvU0hOQ0h1OVhLLUZpQThpaUw2UQ?oc=5",
+      "source": "뉴스1",
+      "published": "2026-12-04T15:53:02+09:00"
+    }
+  ]
+}
