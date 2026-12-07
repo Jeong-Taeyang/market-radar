@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-05 12:43 KST",
-  "trade_date": "2026-12-05",
-  "note": "직전 거래일 종가 기준",
+  "updated_at": "2026-12-07 12:42 KST",
+  "trade_date": "2026-12-07",
+  "note": "장 마감 기준",
   "groups": [
     {
       "key": "us",
@@ -39,8 +39,8 @@
         {
           "key": "dxy",
           "label": "달러인덱스",
-          "value": "104.90",
-          "change": "+0.00%",
+          "value": "105.00",
+          "change": "+0.09%",
           "suspect": false
         },
         {
@@ -53,8 +53,8 @@
         {
           "key": "usdjpy",
           "label": "USD/JPY",
-          "value": "160.71",
-          "change": "-0.07%",
+          "value": "160.92",
+          "change": "+0.14%",
           "suspect": false
         }
       ]
@@ -67,29 +67,29 @@
         {
           "key": "kospi",
           "label": "KOSPI",
-          "value": "5,241.55",
-          "change": "-5.01%",
+          "value": "5,292.56",
+          "change": "+0.97%",
           "suspect": false
         },
         {
           "key": "kosdaq",
           "label": "KOSDAQ",
-          "value": "711.39",
-          "change": "-5.92%",
+          "value": "712.34",
+          "change": "+0.13%",
           "suspect": false
         },
         {
           "key": "usd_krw",
           "label": "원/달러",
-          "value": "₩1,322.7",
-          "change": "+0.39%",
+          "value": "₩1,314.0",
+          "change": "-0.31%",
           "suspect": false
         },
         {
           "key": "jpy_krw",
           "label": "원/엔(100엔)",
-          "value": "₩821.1",
-          "change": "-0.05%",
+          "value": "₩817.0",
+          "change": "-0.62%",
           "suspect": false
         }
       ]
@@ -102,22 +102,22 @@
         {
           "key": "gold",
           "label": "금",
-          "value": "$3,820.1",
-          "change": "+1.30%",
+          "value": "$3,799.1",
+          "change": "+0.42%",
           "suspect": false
         },
         {
           "key": "wti",
           "label": "WTI 원유",
-          "value": "$83.07",
-          "change": "-1.53%",
+          "value": "$84.32",
+          "change": "+1.41%",
           "suspect": false
         },
         {
           "key": "btc",
           "label": "비트코인",
-          "value": "$43,970",
-          "change": "-15.35%",
+          "value": "$46,970",
+          "change": "+6.52%",
           "suspect": false
         }
       ]

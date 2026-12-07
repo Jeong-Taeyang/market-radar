@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-07",
+  "title": "[12.7] 12월 FOMC, 금리인상 예상. 시장 관심은 점도표 등 향후 전망에 집중 등",
+  "source_url": "https://www.kcif.or.kr/annual/reportView?rpt_no=37773&mn=001002",
+  "market_data": {
+    "sp500": {
+      "value": "7,297.1",
+      "change": "-1.47%"
+    },
+    "nasdaq": {
+      "value": "24,186.8",
+      "change": "-2.37%"
+    },
+    "dow": {
+      "value": "50,760.8",
+      "change": "-0.77%"
+    },
+    "vix": {
+      "value": "21.67",
+      "change": "+17.39%"
+    },
+    "dxy": {
+      "value": "105.00",
+      "change": "+0.09%"
+    },
+    "us10y": {
+      "value": "5.022",
+      "change": "-1.06%"
+    },
+    "usdjpy": {
+      "value": "160.92",
+      "change": "+0.14%"
+    },
+    "kospi": {
+      "value": "5,292.56",
+      "change": "+0.97%"
+    },
+    "kosdaq": {
+      "value": "712.34",
+      "change": "+0.13%"
+    },
+    "usd_krw": {
+      "value": "₩1,314.0",
+      "change": "-0.31%"
+    },
+    "jpy_krw": {
+      "value": "₩817.0",
+      "change": "-0.62%"
+    },
+    "gold": {
+      "value": "$3,799.1",
+      "change": "+0.42%"
+    },
+    "wti": {
+      "value": "$84.32",
+      "change": "+1.41%"
+    },
+    "btc": {
+      "value": "$46,970",
+      "change": "+6.52%"
+    }
+  },
+  "news": [
+    {
+      "title": "10대 그룹사 중 9곳 올해 회사채 순상환…금리 상승에 조달 부담",
+      "link": "https://www.yna.co.kr/view/AKR20261207083700008",
+      "source": "연합뉴스",
+      "published": "2026-12-07T12:32:14+09:00"
+    },
+    {
+      "title": "[특징주] 고려아연, 게르마늄 가격 상승 수혜 기대에 급등세",
+      "link": "https://www.yna.co.kr/view/AKR20261207082900008",
+      "source": "연합뉴스",
+      "published": "2026-12-07T12:29:06+09:00"
+    },
+    {
+      "title": "자본시장대위원위 비판에…유진증권, 다올 인수조건 재검토 시사",
+      "link": "https://www.yna.co.kr/view/AKR20261207068300008",
+      "source": "연합뉴스",
+      "published": "2026-12-07T12:11:54+09:00"
+    },
+    {
+      "title": "코스피·코스닥, 장중 등락 오가며 '갈팡질팡'",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlRHpnWjEta0paREtNTGtuQWFDOGpoUTdnZTg3RkxzQUlpc2FzOUZLendFS0JieFN2QjJqSHhST3AxQmo4ZVFZcmd0Tm9PZF9TbWNNQ0NDRTJOLXZOVHc?oc=5",
+      "source": "YTN",
+      "published": "2026-12-07T12:10:00+09:00"
+    },
+    {
+      "title": "금감원, 발행어음·IMA 정보교류 차단장치 마련 주문",
+      "link": "https://www.yna.co.kr/view/AKR20261207068400002",
+      "source": "연합뉴스",
+      "published": "2026-12-07T12:00:11+09:00"
+    },
+    {
+      "title": "증권사 사칭 리딩방의 덫…50·60대 노후자금 노렸다",
+      "link": "https://www.yna.co.kr/view/AKR20261207079800002",
+      "source": "연합뉴스",
+      "published": "2026-12-07T12:00:02+09:00"
+    },
+    {
+      "title": "코스피, 장중 반등해 5,300선 탈환 시도…코스닥도 상승 전환(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tZER6b3RUMUpUVkpNcXBoOEkzTFE3cm9jeFJ4Rll2Z3FzTkUwR241bnZzQjlCSk4wVEo5MGpQVWpNbVZaX2c0NWVVN294a1hadVVHM0hRalFSbnPSAWBBVV95cUxPMzFVMFd3clF5T0dEWWpIRHZfQXhBMHNfd1RRYldOODNkVGpuNmFqbHBDM0hpc0loVFpPS2ZNQkNlN0hpVWhyYUFucEUyWmlWQWtPVWFCTmhmRnQ4bnJGQUE?oc=5",
+      "source": "연합뉴스",
+      "published": "2026-12-07T11:21:09+09:00"
+    },
+    {
+      "title": "유가·환율 '쌍끌이 하락'…하락장 일제히 급등한 '○○○'",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wb3A4RW5tMzRRM0NicWJCbjc3ZHlGNDhXQ1RZUzd0S2djS2pDYWg2dkYzYS15VWZvS3ZaY1Q1ZGI0U3VOdmpOeHZmR1N4UmdKTkhuYnZfclAydw?oc=5",
+      "source": "한국경제",
+      "published": "2026-12-07T10:41:05+09:00"
+    },
+    {
+      "title": "美 증시 하루 23시간 거래 시대 열렸다… 서학개미 반기는데 월가는 시큰둥",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc3VuWl92aU02M1VCSjdtUlJMNGtkRi14Sm9SMjM0NjEzdnltRmpZT2lsa3hXeG9Mb2lhbzM2VGFiZk5reHNVeW9KU3B5SEs5R0R4bC1QSHhkY19FVGNWOUJ0WEZoWFhmaVY0b2I3b0xyeTlyenpiU1dKV205bWtINXRpZGNzSlZrSURJNUg2ZDhJdDB4U2I5bVJscXBiUQ?oc=5",
+      "source": "조선일보",
+      "published": "2026-12-07T08:47:00+09:00"
+    },
+    {
+      "title": "“미국 증시 ‘23시간 거래 확대’에 월가 회의적 시각도”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JOWlueUg2d04wY19lR0xHWFJrOUV1Rk42YlV0REVnMUNqbmI2VmdLVlJnRjhyczRrUk43WVFMNlFRYWZlenNwQ2FQN2s4dWo2NkU5UmpSSzdHdmM?oc=5",
+      "source": "KBS 뉴스",
+      "published": "2026-12-07T08:26:00+09:00"
+    }
+  ]
+}

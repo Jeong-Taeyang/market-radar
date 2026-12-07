@@ -1,69 +1,69 @@
 {
-  "updated_at": "2026-12-05 12:43 KST",
+  "updated_at": "2026-12-07 12:42 KST",
   "kcif": {
-    "title": "[12.5] 미국 11월 비농업 고용 예상 밖 감소(-0.6만명), 실업률 하락(4.1%→4.0%) 등",
-    "url": "https://www.kcif.or.kr/annual/reportView?rpt_no=37770&mn=001002"
+    "title": "[12.7] 12월 FOMC, 금리인상 예상. 시장 관심은 점도표 등 향후 전망에 집중 등",
+    "url": "https://www.kcif.or.kr/annual/reportView?rpt_no=37773&mn=001002"
   },
   "items": [
     {
-      "title": "'황 리스크'에 출렁…AI주 급락에도 S&P 500 주간 보합",
-      "link": "https://www.yna.co.kr/view/AKR20261205028700009",
+      "title": "10대 그룹사 중 9곳 올해 회사채 순상환…금리 상승에 조달 부담",
+      "link": "https://www.yna.co.kr/view/AKR20261207083700008",
       "source": "연합뉴스",
-      "published": "2026-12-05T11:16:41+09:00"
+      "published": "2026-12-07T12:32:14+09:00"
     },
     {
-      "title": "[그래픽] 미국 뉴욕증시 주요 반도체주 하락률",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qTFp6cktobXpuSnBOc1YzYms3Zk8xaUxMeWFyam84SExPOGljRjB0R19qN1hKOHBjQnp6NFk4TkpScVdvVHRObmFpeFdIdlhYTHRqWnFqNjhMaklPRF9naExwWktzZXlheGwzb3ZNdndvd3R2?oc=5",
-      "source": "연합뉴스 한민족센터",
-      "published": "2026-12-05T11:07:47+09:00"
-    },
-    {
-      "title": "미국 증시, 6일부터 야간거래 도입…하루 23시간 거래",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80SjJUcnRFb0Z1RzAwQnJkbUF4bFZuZ0xEVVFmX2ZoVmcwLUdENXJRZ1hEdloyQWc5Q0lGdzFlS0M2aE9BTFctejlaSjZ2enZSSUdNOU54SkZYX1VDa3doOGtickVvbWM?oc=5",
-      "source": "연합뉴스TV",
-      "published": "2026-12-05T10:50:00+09:00"
-    },
-    {
-      "title": "美증시, 6일부터 야간거래 도입…하루 23시간 거래",
-      "link": "https://www.yna.co.kr/view/AKR20261205027400009",
+      "title": "[특징주] 고려아연, 게르마늄 가격 상승 수혜 기대에 급등세",
+      "link": "https://www.yna.co.kr/view/AKR20261207082900008",
       "source": "연합뉴스",
-      "published": "2026-12-05T10:43:43+09:00"
+      "published": "2026-12-07T12:29:06+09:00"
     },
     {
-      "title": "\"네덜란드, ASML 중국수출 규제 완화안도 거부…폐기 입장\"",
-      "link": "https://www.yna.co.kr/view/AKR20261205022700009",
+      "title": "자본시장대위원위 비판에…유진증권, 다올 인수조건 재검토 시사",
+      "link": "https://www.yna.co.kr/view/AKR20261207068300008",
       "source": "연합뉴스",
-      "published": "2026-12-05T09:34:20+09:00"
+      "published": "2026-12-07T12:11:54+09:00"
     },
     {
-      "title": "\"유튜브, 광고 거래를 외부 플랫폼에 개방 검토\"",
-      "link": "https://www.yna.co.kr/view/AKR20261205021600009",
+      "title": "코스피·코스닥, 장중 등락 오가며 '갈팡질팡'",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlRHpnWjEta0paREtNTGtuQWFDOGpoUTdnZTg3RkxzQUlpc2FzOUZLendFS0JieFN2QjJqSHhST3AxQmo4ZVFZcmd0Tm9PZF9TbWNNQ0NDRTJOLXZOVHc?oc=5",
+      "source": "YTN",
+      "published": "2026-12-07T12:10:00+09:00"
+    },
+    {
+      "title": "금감원, 발행어음·IMA 정보교류 차단장치 마련 주문",
+      "link": "https://www.yna.co.kr/view/AKR20261207068400002",
       "source": "연합뉴스",
-      "published": "2026-12-05T09:29:45+09:00"
+      "published": "2026-12-07T12:00:11+09:00"
     },
     {
-      "title": "전국 주유소 기름값 29주 연속 하락…국제유가 상승에 반등 우려",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfVEl6ZG1GUHBPTF9MYWhqdDU0RGdOa0VFbDR4TGhXeUlXSG9JdlhUbTFGU2YxV3hLUnVyQnROZkJYTVloNGNZempIYWhMalZWQmRPSER1SjQzajNEQzRjekVmSnBWTmp3TnU3SFNsY0bSAXRBVV95cUxOOURjSGIwYTdFTFN2TnBLZmFIMERUakFoUUNzdVFfWnNSVzBraWpUdTkzX2w3QnBISkdHMllqdm5WdDdXMjFvaklDTVFhODh5ejFmcXluSElfSjFlbW1VaDBSbmZVTVBXSFo1SkRXckxOUGYtOQ?oc=5",
-      "source": "산경투데이",
-      "published": "2026-12-05T09:18:24+09:00"
-    },
-    {
-      "title": "[IPO챗] 내주 신규 상장 없이 7개사 수요예측",
-      "link": "https://www.yna.co.kr/view/AKR20261204139500008",
+      "title": "증권사 사칭 리딩방의 덫…50·60대 노후자금 노렸다",
+      "link": "https://www.yna.co.kr/view/AKR20261207079800002",
       "source": "연합뉴스",
-      "published": "2026-12-05T09:00:04+09:00"
+      "published": "2026-12-07T12:00:02+09:00"
     },
     {
-      "title": "국제유가, 미국 원유재고 증가 등 영향 이틀째 하락",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90S1FUNWFCbWJiQmMxS2dvYjh3dk50SXlKeWJPOVRvdE1tS21FMWZGb21HOGR2WHZOX203NkxUV1hsQllhck01WXZ0ZW9wa2h1RU5XTHdaVThKRkJvX3NF?oc=5",
-      "source": "포커스온경제",
-      "published": "2026-12-05T07:47:47+09:00"
+      "title": "코스피, 장중 반등해 5,300선 탈환 시도…코스닥도 상승 전환(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tZER6b3RUMUpUVkpNcXBoOEkzTFE3cm9jeFJ4Rll2Z3FzTkUwR241bnZzQjlCSk4wVEo5MGpQVWpNbVZaX2c0NWVVN294a1hadVVHM0hRalFSbnPSAWBBVV95cUxPMzFVMFd3clF5T0dEWWpIRHZfQXhBMHNfd1RRYldOODNkVGpuNmFqbHBDM0hpc0loVFpPS2ZNQkNlN0hpVWhyYUFucEUyWmlWQWtPVWFCTmhmRnQ4bnJGQUE?oc=5",
+      "source": "연합뉴스",
+      "published": "2026-12-07T11:21:09+09:00"
     },
     {
-      "title": "파랗게 물든 증시…코스피·코스닥 동반 하락",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5hOGhCSXlqTU5YQVRQT2ZZcGxVOU5ZWjc3bE9kd1NManV3eWlEdllVY3pldUxVaVpvU0hOQ0h1OVhLLUZpQThpaUw2UQ?oc=5",
-      "source": "뉴스1",
-      "published": "2026-12-04T15:53:02+09:00"
+      "title": "유가·환율 '쌍끌이 하락'…하락장 일제히 급등한 '○○○'",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wb3A4RW5tMzRRM0NicWJCbjc3ZHlGNDhXQ1RZUzd0S2djS2pDYWg2dkYzYS15VWZvS3ZaY1Q1ZGI0U3VOdmpOeHZmR1N4UmdKTkhuYnZfclAydw?oc=5",
+      "source": "한국경제",
+      "published": "2026-12-07T10:41:05+09:00"
+    },
+    {
+      "title": "美 증시 하루 23시간 거래 시대 열렸다… 서학개미 반기는데 월가는 시큰둥",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc3VuWl92aU02M1VCSjdtUlJMNGtkRi14Sm9SMjM0NjEzdnltRmpZT2lsa3hXeG9Mb2lhbzM2VGFiZk5reHNVeW9KU3B5SEs5R0R4bC1QSHhkY19FVGNWOUJ0WEZoWFhmaVY0b2I3b0xyeTlyenpiU1dKV205bWtINXRpZGNzSlZrSURJNUg2ZDhJdDB4U2I5bVJscXBiUQ?oc=5",
+      "source": "조선일보",
+      "published": "2026-12-07T08:47:00+09:00"
+    },
+    {
+      "title": "“미국 증시 ‘23시간 거래 확대’에 월가 회의적 시각도”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JOWlueUg2d04wY19lR0xHWFJrOUV1Rk42YlV0REVnMUNqbmI2VmdLVlJnRjhyczRrUk43WVFMNlFRYWZlenNwQ2FQN2s4dWo2NkU5UmpSSzdHdmM?oc=5",
+      "source": "KBS 뉴스",
+      "published": "2026-12-07T08:26:00+09:00"
     }
   ],
   "source_status": [
