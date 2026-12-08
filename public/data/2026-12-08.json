@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-08",
+  "title": "[12.8] 미국 뉴욕 연은, 1년 기대 인플레이션 둔화. 증시에서는 Nvidia 우려 지속 등",
+  "source_url": "https://www.kcif.or.kr/annual/reportView?rpt_no=37777&mn=001002",
+  "market_data": {
+    "sp500": {
+      "value": "7,222.5",
+      "change": "-1.02%"
+    },
+    "nasdaq": {
+      "value": "23,826.0",
+      "change": "-1.49%"
+    },
+    "dow": {
+      "value": "50,420.6",
+      "change": "-0.67%"
+    },
+    "vix": {
+      "value": "23.26",
+      "change": "+7.34%"
+    },
+    "dxy": {
+      "value": "104.67",
+      "change": "+0.03%"
+    },
+    "us10y": {
+      "value": "5.004",
+      "change": "-0.36%"
+    },
+    "usdjpy": {
+      "value": "160.52",
+      "change": "+0.13%"
+    },
+    "kospi": {
+      "value": "5,328.41",
+      "change": "+2.00%"
+    },
+    "kosdaq": {
+      "value": "729.53",
+      "change": "+3.15%"
+    },
+    "usd_krw": {
+      "value": "₩1,321.9",
+      "change": "+0.71%"
+    },
+    "jpy_krw": {
+      "value": "₩823.9",
+      "change": "+0.64%"
+    },
+    "gold": {
+      "value": "$3,804.5",
+      "change": "+0.52%"
+    },
+    "wti": {
+      "value": "$81.58",
+      "change": "-0.01%"
+    },
+    "btc": {
+      "value": "$47,584",
+      "change": "-0.55%"
+    }
+  },
+  "news": [
+    {
+      "title": "국고채 금리 일제히 하락…3년물 연 3.682%",
+      "link": "https://www.yna.co.kr/view/AKR20261208153100008",
+      "source": "연합뉴스",
+      "published": "2026-12-08T16:40:20+09:00"
+    },
+    {
+      "title": "'조명 장치' 칼선, 코넥스 상장 신청",
+      "link": "https://www.yna.co.kr/view/AKR20261208151200008",
+      "source": "연합뉴스",
+      "published": "2026-12-08T16:37:07+09:00"
+    },
+    {
+      "title": "거래소, 단일가 매매 대상 저유동성 종목 14개 예비 선정",
+      "link": "https://www.yna.co.kr/view/AKR20261208149600008",
+      "source": "연합뉴스",
+      "published": "2026-12-08T16:36:24+09:00"
+    },
+    {
+      "title": "[표] 코스피 지수선물·옵션 시세표(8일)-3",
+      "link": "https://www.yna.co.kr/view/AKR20261208150200008",
+      "source": "연합뉴스",
+      "published": "2026-12-08T16:32:15+09:00"
+    },
+    {
+      "title": "[표] 코스피 지수선물·옵션 시세표(8일)-2",
+      "link": "https://www.yna.co.kr/view/AKR20261208150100008",
+      "source": "연합뉴스",
+      "published": "2026-12-08T16:32:02+09:00"
+    },
+    {
+      "title": "[속보] 코스피, 반등 성공해 2% 오른 5328…코스닥도 3%대↑",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KZm9pYUFYdV81T2hHNlpOS3FGaEs5cUxoY3F3eXNIYk1Rd2tfUUljT3hySmd0YnBlbTZYZklUX3FEcEVIeXFEV3F0Z1EzSEVybmc?oc=5",
+      "source": "매일경제",
+      "published": "2026-12-08T15:40:09+09:00"
+    },
+    {
+      "title": "원달러 환율 2년만에 최저...1200원대 진입 초읽기",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11bEF2REdYanhaTFFhSWROSkVxalZnSGN4Q19hMmpBQ00tY1ZGRkZYTWhfbTgySl94SGVUQXM4ekhiMGxVbk5TZWExaVFTQlAwend3bjYxbDFnT3ExbVAwVTg1cjI?oc=5",
+      "source": "매일일보",
+      "published": "2026-12-08T14:37:04+09:00"
+    },
+    {
+      "title": "코스피·코스닥 동반 약세 출발...반도체주 내림세",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xM2pGUDJuVEVKbjJwanNDZm10amxEZzRZazZJdWNqeW5sTmVaaXJYR1dCLXRpb1hvSjVqcEluY3MyYmZ4Mzl5VlBoY2pNS1c0OXAtUnU1eENSTUc1TVE?oc=5",
+      "source": "YTN",
+      "published": "2026-12-08T09:44:00+09:00"
+    },
+    {
+      "title": "국제유가, 혼조세 끝 1.9% 하락 마감…공급 과잉 전망 우세",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jQTkzc0xzQmcyQzQxUGdrT2NvOWo0MTdGN3paWWtMTWRnazNFWVdfcTNCYWpYRkpPMDg2YU1YVVdBenhlVTFpWk94d2ctVUtDM1pzLWdtTnE4bknSAWBBVV95cUxPeXRyU2JmZ191WElqN1c0cEpQR04zVl8tTEJ4VmhWSWUxSG1WTFNCVS1CZUlpY2FoYVQyTEIzYUthdmF1eWxidEMwWmZuZ0xwYjByX1hsYTFWRjdEYXc2YUQ?oc=5",
+      "source": "연합뉴스",
+      "published": "2026-12-08T06:27:15+09:00"
+    },
+    {
+      "title": "미 증시 '23시간 시대' 개막...AI 불안·합병 무산에 기술주 '출렁'",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00d1VVYkgyaGRKZ29CcHA0RFp0ZlJGa1QtNFZocG50T01nRGZBMk11RnZnYzN4ekE4amtuMmN2aDdReWpwVmNCWHJQMHloMXZqWXR1YjdMZUNhejUzZC1ad3JRdXhFZ09jUVhBczRoRQ?oc=5",
+      "source": "YTN",
+      "published": "2026-12-08T05:51:00+09:00"
+    }
+  ]
+}

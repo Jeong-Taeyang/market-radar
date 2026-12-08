@@ -1,7 +1,70 @@
 {
-  "updated_at": "2026-12-07 12:42 KST",
-  "total": 139,
+  "updated_at": "2026-12-08 16:49 KST",
+  "total": 140,
   "reports": [
+    {
+      "date": "2026-12-08",
+      "title": "[12.8] 미국 뉴욕 연은, 1년 기대 인플레이션 둔화. 증시에서는 Nvidia 우려 지속 등",
+      "has_ai": false,
+      "market_data": {
+        "sp500": {
+          "value": "7,222.5",
+          "change": "-1.02%"
+        },
+        "nasdaq": {
+          "value": "23,826.0",
+          "change": "-1.49%"
+        },
+        "dow": {
+          "value": "50,420.6",
+          "change": "-0.67%"
+        },
+        "vix": {
+          "value": "23.26",
+          "change": "+7.34%"
+        },
+        "dxy": {
+          "value": "104.67",
+          "change": "+0.03%"
+        },
+        "us10y": {
+          "value": "5.004",
+          "change": "-0.36%"
+        },
+        "usdjpy": {
+          "value": "160.52",
+          "change": "+0.13%"
+        },
+        "kospi": {
+          "value": "5,328.41",
+          "change": "+2.00%"
+        },
+        "kosdaq": {
+          "value": "729.53",
+          "change": "+3.15%"
+        },
+        "usd_krw": {
+          "value": "₩1,321.9",
+          "change": "+0.71%"
+        },
+        "jpy_krw": {
+          "value": "₩823.9",
+          "change": "+0.64%"
+        },
+        "gold": {
+          "value": "$3,804.5",
+          "change": "+0.52%"
+        },
+        "wti": {
+          "value": "$81.58",
+          "change": "-0.01%"
+        },
+        "btc": {
+          "value": "$47,584",
+          "change": "-0.55%"
+        }
+      }
+    },
     {
       "date": "2026-12-07",
       "title": "[12.7] 12월 FOMC, 금리인상 예상. 시장 관심은 점도표 등 향후 전망에 집중 등",
