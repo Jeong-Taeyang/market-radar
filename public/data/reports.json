@@ -1,7 +1,71 @@
 {
-  "updated_at": "2026-12-08 16:49 KST",
-  "total": 140,
+  "updated_at": "2026-12-09 15:57 KST",
+  "total": 141,
   "reports": [
+    {
+      "date": "2026-12-09",
+      "title": "[12.9] Nvidia, 中 정보기관 연루 의혹 가중. Anthropic은 AI 모델의 암호 해독 활용 금지 등",
+      "has_ai": false,
+      "market_data": {
+        "sp500": {
+          "value": "7,257.1",
+          "change": "+0.48%"
+        },
+        "nasdaq": {
+          "value": "24,026.1",
+          "change": "+0.84%"
+        },
+        "dow": {
+          "value": "50,738.8",
+          "change": "+0.63%"
+        },
+        "vix": {
+          "value": "21.83",
+          "change": "-6.15%"
+        },
+        "dxy": {
+          "value": "104.84",
+          "change": "+0.09%"
+        },
+        "us10y": {
+          "value": "5.004",
+          "change": "-50.00%",
+          "suspect": true
+        },
+        "usdjpy": {
+          "value": "161.22",
+          "change": "+0.32%"
+        },
+        "kospi": {
+          "value": "5,260.88",
+          "change": "-1.27%"
+        },
+        "kosdaq": {
+          "value": "724.63",
+          "change": "-0.67%"
+        },
+        "usd_krw": {
+          "value": "₩1,320.3",
+          "change": "+0.16%"
+        },
+        "jpy_krw": {
+          "value": "₩819.1",
+          "change": "-0.21%"
+        },
+        "gold": {
+          "value": "$3,777.5",
+          "change": "-0.52%"
+        },
+        "wti": {
+          "value": "$82.00",
+          "change": "-0.35%"
+        },
+        "btc": {
+          "value": "$47,610",
+          "change": "+0.07%"
+        }
+      }
+    },
     {
       "date": "2026-12-08",
       "title": "[12.8] 미국 뉴욕 연은, 1년 기대 인플레이션 둔화. 증시에서는 Nvidia 우려 지속 등",
