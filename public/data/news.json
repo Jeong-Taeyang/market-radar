@@ -1,69 +1,69 @@
 {
-  "updated_at": "2026-12-10 19:37 KST",
+  "updated_at": "2026-12-11 20:41 KST",
   "kcif": {
-    "title": "[12.10] FOMC, 0.25%p 인상 및 2회 추가 인상 예고. 워시 의장은 물가안정 강조 등",
-    "url": "https://www.kcif.or.kr/annual/reportView?rpt_no=37782&mn=001002"
+    "title": "[12.11] 미국 나스닥지수, 큰 폭 하락. 금리인상 전망 속 AI 데이터센터 건설 우려 증폭 등",
+    "url": "https://www.kcif.or.kr/annual/reportView?rpt_no=37787&mn=001002"
   },
   "items": [
     {
-      "title": "[亞증시-종합] 반도체주 강세에 대부분 상승…홍콩은 혼조",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2S2NwbS03dk1FbWlJcktwM1FEVXlNcFE5UkhlOUhpa3FzS0hpdGdqSXJReUNOaUJvMnB6OFUzTG02OTM2RGdzbnRtT1NGMUNYZUM3SWJ3WjNfUGplNDc2dmVQWjI2Q2FOeG9BaTRTWTU?oc=5",
-      "source": "연합인포맥스",
-      "published": "2026-12-10T19:23:32+09:00"
-    },
-    {
-      "title": "TSMC창업자, 해외이전 언급하다 \"대만 전력 부족\"…당국 반박(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261210151451089",
+      "title": "한국투자금융지주, 카디프생명 인수 계약…\"생명보험업 진출\"(종합2보)",
+      "link": "https://www.yna.co.kr/view/AKR20261211109652008",
       "source": "연합뉴스",
-      "published": "2026-12-10T17:55:15+09:00"
+      "published": "2026-12-11T19:38:26+09:00"
     },
     {
-      "title": "우리투자스팩1호 14일 코스닥 신규 상장",
-      "link": "https://www.yna.co.kr/view/AKR20261210181500008",
+      "title": "태광산업, 케이조선 인수 포기…\"공동투자자 한국카본과 이견\"",
+      "link": "https://www.yna.co.kr/view/AKR20261211167400003",
       "source": "연합뉴스",
-      "published": "2026-12-10T17:52:28+09:00"
+      "published": "2026-12-11T18:40:26+09:00"
     },
     {
-      "title": "자본시장대전환위, 여당과 증시 개혁 입법 협력 논의",
-      "link": "https://www.yna.co.kr/view/AKR20261210175800002",
+      "title": "'홈플러스 사태' 사건심의위 17일 개최…MBK경영진 기소 여부 논의",
+      "link": "https://www.yna.co.kr/view/AKR20261211165900004",
       "source": "연합뉴스",
-      "published": "2026-12-10T17:34:36+09:00"
+      "published": "2026-12-11T18:33:17+09:00"
     },
     {
-      "title": "전자금융·온투업 해킹 47건에 60억 탈취…즉시 계좌동결 추진(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261210120051002",
+      "title": "폴라리스우노 \"TS트릴리온 주식 305억원어치 취득…지분율 51%\"",
+      "link": "https://www.yna.co.kr/view/AKR20261211166200008",
       "source": "연합뉴스",
-      "published": "2026-12-10T17:20:49+09:00"
+      "published": "2026-12-11T18:26:46+09:00"
     },
     {
-      "title": "국고채 금리 대체로 상승…FOMC 결과·코스피 상승 소화(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261210165651008",
+      "title": "TS트릴리온, 150억원 유상증자…우노머티리얼즈에 제3자배정",
+      "link": "https://www.yna.co.kr/view/AKR20261211166300008",
       "source": "연합뉴스",
-      "published": "2026-12-10T17:18:53+09:00"
+      "published": "2026-12-11T18:26:05+09:00"
     },
     {
-      "title": "도쿄증시도 주식 거래시간 연장 추진, 미국 23시간 거래 도입에 대응",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pbkhmS3BqWWRYZVE1SW9Oay1YaUM2S1JMWHB2MjJkcGoxYlNsQ00tQ2tiNFNjeEg2M1B6bElfbjRuM1hFRXYyMlpVcThKeWFEaW9mdUVHaWIxaExVQk4ydEZCNzkyN0RxbE5nYmwyOWtwMFU?oc=5",
-      "source": "비즈니스포스트",
-      "published": "2026-12-10T17:06:12+09:00"
+      "title": "국제유가 하락에 최고가격제 출구전략 고심…\"단계적 완화 검토\"",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YdzIxdkFxR3VtZnpqZU1SWDZJejBVMGV3UGhFR01TQ0lmN3JyTWVGMjh5X2F3ZG5xOEtFQ1l3Y3dqenpwWDhrTi1QYnA1WUlqN3RwTExITXNIaHJ6UnB5cmVGSmFtWU1Hdm5N0gFwQVVfeXFMT0hlcGFINlQweURvMzR4Y1l6TG5iSHlEVVNTZm1pa1kzWGp4dWVEUHdHaDBPZk9nS3llaG1vTGVwMFFCRGt0RFY1LWlCMi1YVEJjMDRyOXhpb0szWkZWdzh0NlFkMDRxYU1pcjQ5OGFKcQ?oc=5",
+      "source": "머니투데이",
+      "published": "2026-12-11T18:02:00+09:00"
     },
     {
-      "title": "코스피, 美반도체 강세에 1.7% 상승 5,351 마감…코스닥 1%대↑(종합)",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16ZWRHS3dERGloTEdlMGdsUXRGa3RHendOa3Z2RW05SUxHc21rb1dHeXA3TThadmFNbDdEd2Y3R2pNczkzeHdDUlN0cXUtZjR5RDdXQ0U4MU01bUXSAWBBVV95cUxNa2RVcHB1bU9WMWtPUzQ5OVRSN2dqdnNlSmtvcGEyZ19nOWtaUkhzLWsya2RUWFBFcUFHRWw3Z3R3SDk2Z0RkWU1kcWpKbzBBQVFNd1ZTV0ZPRTBmdzRaZ1k?oc=5",
-      "source": "연합뉴스",
-      "published": "2026-12-10T16:04:37+09:00"
+      "title": "국제유가 하락에도 가격 통제 이어간다…석유 최고가격 60원씩 인하",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CNU9nZ3BDZWRpMm1QMndCR2E1S0stbmRhcGpueGZhOXo4aUJYUW9ocU80MTBGRlg2cy1kaWg1enJKWVZyMzkxc0tURFR1Vnp1UFlEcHVn?oc=5",
+      "source": "중앙일보",
+      "published": "2026-12-11T18:00:00+09:00"
     },
     {
-      "title": "원/달러 환율, 미국 금리 인상에도 소폭 상승…1,321.2원",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03TFQ2dUtsT3ZWaDdWUVp4UHBKSTJpdXNZbUNuNjEtd2hjeGhXVGVoVXpuQWhWckFFX0loQ3BjOGhkcFFFODhUT3hYaUc4WHpJZzliMXVXajNlY3PSAWBBVV95cUxPengwd3d4eGlHQ3JHRElkckNnR2RuRC1ibkVLMjg2eWJzd1dybjJQa2hDZ3duZm9uQkZSbVhhc1pXV2VCdVU0Z0FTZWo5SEstenBsTFBWanlxWHZzWjBsR1M?oc=5",
-      "source": "연합뉴스",
-      "published": "2026-12-10T15:56:02+09:00"
+      "title": "코스피-코스닥, 동반 하락 마감",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tcFhWTEVocXAxQzRiYVAwRFBVVTJYVFl3OFlwVDZ4WE1fZnJVV2U2Z1VqRVUyRXF3MGxRV3hfR2RYaEpaeEdqcHpkd041WWwtODZWTHd0ZGFPbzlrWFo0Tw?oc=5",
+      "source": "뉴시스",
+      "published": "2026-12-11T16:00:15+09:00"
     },
     {
-      "title": "[환율 전망] 연준의 추가 인상 시사, 오히려 달러는 약세",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pcV9sVmdPbzBjTkMyRW5mWE5mR0V2c2tSa1JXczR2cGRSWS1rYUM5RlkxQlpUejR3d0xrcW0yMWtuYllsNzJqeUFxRjFQYXlGVExuU2FDWWdjcU5WcFp2Xw?oc=5",
-      "source": "KB Think",
-      "published": "2026-12-10T15:54:59+09:00"
+      "title": "코스피, 개장 7분 만에 매도 사이드카…‘미 AI 자금난’ 우려에 5100대",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aVUFsZXRRdVgxNXFqUWs2SlZ1WHliVzV3aDJYamhGeGVxaXZyNWVxYTgwVVlEWV9idkNoM3dlQ05HUGtrS1k1a1FXYTVzNE96Z3UyVkFZS290UDNSRmxYaTN1aUM4UDBEUTdUdWFyNEVfUQ?oc=5",
+      "source": "한겨레",
+      "published": "2026-12-11T13:44:00+09:00"
+    },
+    {
+      "title": "코스피 하루만에 5,100선으로…코스닥도 약세",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjeTJBWFVYQ2taRjNkeHJWRkRxaVJERXRzVkRlTnlKN0E5R1JXZmdPMVZkZWZZQUFyT19fMjBBSS14S3piVzdUMFhpSGVpdjdkTVI4SkozaFR2TDA3a2hOZHBnVG92TTg?oc=5",
+      "source": "연합뉴스TV",
+      "published": "2026-12-11T12:06:00+09:00"
     }
   ],
   "source_status": [
@@ -79,8 +79,9 @@
     },
     {
       "name": "구글뉴스",
-      "ok": true,
-      "count": 3
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError"
     },
     {
       "name": "구글뉴스",

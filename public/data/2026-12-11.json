@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-11",
+  "title": "[12.11] 미국 나스닥지수, 큰 폭 하락. 금리인상 전망 속 AI 데이터센터 건설 우려 증폭 등",
+  "source_url": "https://www.kcif.or.kr/annual/reportView?rpt_no=37787&mn=001002",
+  "market_data": {
+    "sp500": {
+      "value": "7,046.6",
+      "change": "-2.91%"
+    },
+    "nasdaq": {
+      "value": "23,334.3",
+      "change": "-3.03%"
+    },
+    "dow": {
+      "value": "49,148.6",
+      "change": "-3.13%"
+    },
+    "vix": {
+      "value": "25.64",
+      "change": "-2.25%"
+    },
+    "dxy": {
+      "value": "105.14",
+      "change": "-0.50%"
+    },
+    "us10y": {
+      "value": "4.929",
+      "change": "-0.16%"
+    },
+    "usdjpy": {
+      "value": "161.24",
+      "change": "-0.18%"
+    },
+    "kospi": {
+      "value": "5,064.32",
+      "change": "-5.36%"
+    },
+    "kosdaq": {
+      "value": "707.88",
+      "change": "-3.53%"
+    },
+    "usd_krw": {
+      "value": "₩1,324.2",
+      "change": "-0.46%"
+    },
+    "jpy_krw": {
+      "value": "₩821.5",
+      "change": "-0.39%"
+    },
+    "gold": {
+      "value": "$3,753.7",
+      "change": "+0.21%"
+    },
+    "wti": {
+      "value": "$77.56",
+      "change": "-5.31%"
+    },
+    "btc": {
+      "value": "$46,900",
+      "change": "-2.73%"
+    }
+  },
+  "news": [
+    {
+      "title": "한국투자금융지주, 카디프생명 인수 계약…\"생명보험업 진출\"(종합2보)",
+      "link": "https://www.yna.co.kr/view/AKR20261211109652008",
+      "source": "연합뉴스",
+      "published": "2026-12-11T19:38:26+09:00"
+    },
+    {
+      "title": "태광산업, 케이조선 인수 포기…\"공동투자자 한국카본과 이견\"",
+      "link": "https://www.yna.co.kr/view/AKR20261211167400003",
+      "source": "연합뉴스",
+      "published": "2026-12-11T18:40:26+09:00"
+    },
+    {
+      "title": "'홈플러스 사태' 사건심의위 17일 개최…MBK경영진 기소 여부 논의",
+      "link": "https://www.yna.co.kr/view/AKR20261211165900004",
+      "source": "연합뉴스",
+      "published": "2026-12-11T18:33:17+09:00"
+    },
+    {
+      "title": "폴라리스우노 \"TS트릴리온 주식 305억원어치 취득…지분율 51%\"",
+      "link": "https://www.yna.co.kr/view/AKR20261211166200008",
+      "source": "연합뉴스",
+      "published": "2026-12-11T18:26:46+09:00"
+    },
+    {
+      "title": "TS트릴리온, 150억원 유상증자…우노머티리얼즈에 제3자배정",
+      "link": "https://www.yna.co.kr/view/AKR20261211166300008",
+      "source": "연합뉴스",
+      "published": "2026-12-11T18:26:05+09:00"
+    },
+    {
+      "title": "국제유가 하락에 최고가격제 출구전략 고심…\"단계적 완화 검토\"",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YdzIxdkFxR3VtZnpqZU1SWDZJejBVMGV3UGhFR01TQ0lmN3JyTWVGMjh5X2F3ZG5xOEtFQ1l3Y3dqenpwWDhrTi1QYnA1WUlqN3RwTExITXNIaHJ6UnB5cmVGSmFtWU1Hdm5N0gFwQVVfeXFMT0hlcGFINlQweURvMzR4Y1l6TG5iSHlEVVNTZm1pa1kzWGp4dWVEUHdHaDBPZk9nS3llaG1vTGVwMFFCRGt0RFY1LWlCMi1YVEJjMDRyOXhpb0szWkZWdzh0NlFkMDRxYU1pcjQ5OGFKcQ?oc=5",
+      "source": "머니투데이",
+      "published": "2026-12-11T18:02:00+09:00"
+    },
+    {
+      "title": "국제유가 하락에도 가격 통제 이어간다…석유 최고가격 60원씩 인하",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CNU9nZ3BDZWRpMm1QMndCR2E1S0stbmRhcGpueGZhOXo4aUJYUW9ocU80MTBGRlg2cy1kaWg1enJKWVZyMzkxc0tURFR1Vnp1UFlEcHVn?oc=5",
+      "source": "중앙일보",
+      "published": "2026-12-11T18:00:00+09:00"
+    },
+    {
+      "title": "코스피-코스닥, 동반 하락 마감",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tcFhWTEVocXAxQzRiYVAwRFBVVTJYVFl3OFlwVDZ4WE1fZnJVV2U2Z1VqRVUyRXF3MGxRV3hfR2RYaEpaeEdqcHpkd041WWwtODZWTHd0ZGFPbzlrWFo0Tw?oc=5",
+      "source": "뉴시스",
+      "published": "2026-12-11T16:00:15+09:00"
+    },
+    {
+      "title": "코스피, 개장 7분 만에 매도 사이드카…‘미 AI 자금난’ 우려에 5100대",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aVUFsZXRRdVgxNXFqUWs2SlZ1WHliVzV3aDJYamhGeGVxaXZyNWVxYTgwVVlEWV9idkNoM3dlQ05HUGtrS1k1a1FXYTVzNE96Z3UyVkFZS290UDNSRmxYaTN1aUM4UDBEUTdUdWFyNEVfUQ?oc=5",
+      "source": "한겨레",
+      "published": "2026-12-11T13:44:00+09:00"
+    },
+    {
+      "title": "코스피 하루만에 5,100선으로…코스닥도 약세",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjeTJBWFVYQ2taRjNkeHJWRkRxaVJERXRzVkRlTnlKN0E5R1JXZmdPMVZkZWZZQUFyT19fMjBBSS14S3piVzdUMFhpSGVpdjdkTVI4SkozaFR2TDA3a2hOZHBnVG92TTg?oc=5",
+      "source": "연합뉴스TV",
+      "published": "2026-12-11T12:06:00+09:00"
+    }
+  ]
+}
