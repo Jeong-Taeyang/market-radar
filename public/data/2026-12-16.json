@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-16",
+  "title": "[12.15] G20 회의, 의미 있는 성과는 기대난. 세인트루이스 연은 총재 금리인상 예상 등",
+  "source_url": "https://www.kcif.or.kr/annual/reportView?rpt_no=37801&mn=001002",
+  "market_data": {
+    "sp500": {
+      "value": "6,964.6",
+      "change": "-0.28%"
+    },
+    "nasdaq": {
+      "value": "23,362.6",
+      "change": "+0.23%"
+    },
+    "dow": {
+      "value": "48,088.1",
+      "change": "-0.85%"
+    },
+    "vix": {
+      "value": "25.17",
+      "change": "+2.28%"
+    },
+    "dxy": {
+      "value": "105.90",
+      "change": "-0.01%"
+    },
+    "us10y": {
+      "value": "4.863",
+      "change": "+0.08%"
+    },
+    "usdjpy": {
+      "value": "161.96",
+      "change": "+0.15%"
+    },
+    "kospi": {
+      "value": "5,010.04",
+      "change": "-2.36%"
+    },
+    "kosdaq": {
+      "value": "740.52",
+      "change": "+0.86%"
+    },
+    "usd_krw": {
+      "value": "₩1,339.1",
+      "change": "+1.13%"
+    },
+    "jpy_krw": {
+      "value": "₩827.2",
+      "change": "+0.95%"
+    },
+    "gold": {
+      "value": "$3,719.6",
+      "change": "+0.81%"
+    },
+    "wti": {
+      "value": "$76.28",
+      "change": "-1.60%"
+    },
+    "btc": {
+      "value": "$44,945",
+      "change": "-3.99%"
+    }
+  },
+  "news": [
+    {
+      "title": "\"코스피 대형주 주춤, 코스닥은 빠른 순환매\"…연말·연초 증시 전망은",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HN1pJVXpQU3JzZVgyTHJjM3kzODlPaDRTT18zRklPa2ZSTEFjdzY4bzd2cDJTT3J3alE0X01KbXp6Y0gtZXBsRV9lbWhsV3pzWVRKaUJJM2VTWkhZNTdkatIBeEFVX3lxTE1jcENEelZldmFrU05YblZxU1g3elBMemZ5NVZFVXAwa3gtWDRfNzAtRFJtb1QwT2FWR0hkLVcwMHo0aWRSUl9seEx4NW9xd2xJTHVpZmRfcTNTMG90OGI2UnlRQmR4d091RGVoRXluU2JsX2ZBYXVvZA?oc=5",
+      "source": "뉴시스",
+      "published": "2026-12-16T00:00:00+09:00"
+    },
+    {
+      "title": "뉴욕증시, 오라클 실적 서프라이즈 속 혼조 출발",
+      "link": "https://www.yna.co.kr/view/AKR20261215190200009",
+      "source": "연합뉴스",
+      "published": "2026-12-15T23:57:17+09:00"
+    },
+    {
+      "title": "산타 랠리를 기다리며…PPI, 오라클·마이크론 실적, 러트닉 청문회[이번주 美 증시는]",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpLWE0Z0RrRFduSG5vWnZXaGZzVDQ2UWVMNUVUNVJkQ2FSbU1fTkFEV2RMV2d2RDFHMjAya3VjZ3dkSGJsVUM4dU9qdk42TzJ5SkluSkNZSDBEeUlEbzNfakRjekt2Vm9P0gFuQVVfeXFMTlAzREN4OC1TU0NCUmtQanllSjRicmMzWVNnS0pwSzZUOWF5X0ZqM2VSa19nY2NxM3JnZEJYOWlGeDBXa2tTdFg1UkdmM1B6YUM4NWdDMzJITlBrTjcyVHZROVlPQjlFVUpIWWhSM1E?oc=5",
+      "source": "머니투데이",
+      "published": "2026-12-15T22:05:17+09:00"
+    },
+    {
+      "title": "[亞증시-종합] 오라클 실적 발표에도 AI 과잉투자 우려 지속…臺 2%대 ↓",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XSlVZZmcyVXB1TkdwTUlyS0EzT245RU5rNVFpMjBaX0k1V2hBam11YTduLXJBQU5pSzFqSTE1OC1JaUQwaFozWDJjck1PbzdvM1JmRWhiWnpTZkxlQjM1ODY1LXZhNDQ2MGhGTnFmdmw?oc=5",
+      "source": "연합인포맥스",
+      "published": "2026-12-15T19:19:38+09:00"
+    },
+    {
+      "title": "AI 인기 시들? 관록의 차?' 샐러드 제조·AI 기업, 청약 '희비'",
+      "link": "https://www.yna.co.kr/view/AKR20261215180000008",
+      "source": "연합뉴스",
+      "published": "2026-12-15T19:15:44+09:00"
+    },
+    {
+      "title": "위메이드맥스, 애프터마켓서 10%대 급등",
+      "link": "https://www.yna.co.kr/view/AKR20261215179700008",
+      "source": "연합뉴스",
+      "published": "2026-12-15T19:10:03+09:00"
+    },
+    {
+      "title": "계룡건설 \"자회사 케이알디앤디 주식 247억원에 추가취득\"",
+      "link": "https://www.yna.co.kr/view/AKR20261215172700008",
+      "source": "연합뉴스",
+      "published": "2026-12-15T17:47:52+09:00"
+    },
+    {
+      "title": "올릭스, 450억원 규모 제3자 배정 유상증자 결정",
+      "link": "https://www.yna.co.kr/view/AKR20261215169600008",
+      "source": "연합뉴스",
+      "published": "2026-12-15T17:40:53+09:00"
+    },
+    {
+      "title": "미국 증시 하락·달러 강세에 환율 22.1원 급등…1,340원대로",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0ZUJPNVM2Q3pzVFlUOXlWaTg4WllxTWpOVXBIdklKVUU1aFlLYVZzVWNfRXBiblZnRWgtdHAtcGtvU1NYaHo0SXFyazVkMENFOGtGRXNYaXIta0nSAWBBVV95cUxPYXhxaFVNaU41TUNtSnJlbUtnaVRCX1E5WW9SY21McTQ5OWNnOGRid0JxM3JsR3M2NGVYTlFiMDQ3d2Y1Zy1TbjhBeTI2OG8zLVhMaWd5cDFsU0Z3ckFHOUo?oc=5",
+      "source": "연합뉴스",
+      "published": "2026-12-15T16:13:48+09:00"
+    },
+    {
+      "title": "코스피, 5000선 겨우 지킨 채 2%대 하락 마감…코스닥도 내려",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kNmVlU1JnajVtUDQ4UHo0ZTN2blp6VlpqbGZGLVJvM2JMWjVLQmlBVVlCaGYwMVVybW5EaV9rZHp5RUY4QUV2WExqN3NIdTZHRFE?oc=5",
+      "source": "매일경제 마켓",
+      "published": "2026-12-15T15:48:38+09:00"
+    }
+  ]
+}
