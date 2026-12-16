@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 01:09 KST",
+  "updated_at": "2026-12-16 18:56 KST",
   "trade_date": "2026-12-16",
   "note": "장 마감 기준",
   "groups": [
@@ -11,50 +11,50 @@
         {
           "key": "sp500",
           "label": "S&P 500",
-          "value": "6,964.6",
-          "change": "-0.28%",
+          "value": "6,893.5",
+          "change": "-1.30%",
           "suspect": false
         },
         {
           "key": "nasdaq",
           "label": "나스닥",
-          "value": "23,362.6",
-          "change": "+0.23%",
+          "value": "23,106.4",
+          "change": "-0.87%",
           "suspect": false
         },
         {
           "key": "dow",
           "label": "다우존스",
-          "value": "48,088.1",
-          "change": "-0.85%",
+          "value": "47,713.5",
+          "change": "-1.62%",
           "suspect": false
         },
         {
           "key": "vix",
           "label": "VIX",
-          "value": "25.17",
-          "change": "+2.28%",
+          "value": "24.19",
+          "change": "-4.76%",
           "suspect": false
         },
         {
           "key": "dxy",
           "label": "달러인덱스",
-          "value": "105.90",
-          "change": "-0.01%",
+          "value": "106.21",
+          "change": "+0.46%",
           "suspect": false
         },
         {
           "key": "us10y",
           "label": "미국 10년물",
-          "value": "4.863",
-          "change": "+0.08%",
+          "value": "4.839",
+          "change": "-0.41%",
           "suspect": false
         },
         {
           "key": "usdjpy",
           "label": "USD/JPY",
-          "value": "161.96",
-          "change": "+0.15%",
+          "value": "162.06",
+          "change": "+0.18%",
           "suspect": false
         }
       ]
@@ -67,29 +67,29 @@
         {
           "key": "kospi",
           "label": "KOSPI",
-          "value": "5,010.04",
-          "change": "-2.36%",
+          "value": "5,039.69",
+          "change": "+0.59%",
           "suspect": false
         },
         {
           "key": "kosdaq",
           "label": "KOSDAQ",
-          "value": "740.52",
-          "change": "+0.86%",
+          "value": "732.52",
+          "change": "-1.08%",
           "suspect": false
         },
         {
           "key": "usd_krw",
           "label": "원/달러",
-          "value": "₩1,339.1",
-          "change": "+1.13%",
+          "value": "₩1,356.8",
+          "change": "+1.25%",
           "suspect": false
         },
         {
           "key": "jpy_krw",
           "label": "원/엔(100엔)",
-          "value": "₩827.2",
-          "change": "+0.95%",
+          "value": "₩837.0",
+          "change": "+0.99%",
           "suspect": false
         }
       ]
@@ -102,22 +102,22 @@
         {
           "key": "gold",
           "label": "금",
-          "value": "$3,719.6",
-          "change": "+0.81%",
+          "value": "$3,678.9",
+          "change": "-1.58%",
           "suspect": false
         },
         {
           "key": "wti",
           "label": "WTI 원유",
-          "value": "$76.28",
-          "change": "-1.60%",
+          "value": "$76.32",
+          "change": "+0.32%",
           "suspect": false
         },
         {
           "key": "btc",
           "label": "비트코인",
-          "value": "$44,945",
-          "change": "-3.99%",
+          "value": "$43,806",
+          "change": "-2.41%",
           "suspect": false
         }
       ]

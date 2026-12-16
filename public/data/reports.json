@@ -1,67 +1,67 @@
 {
-  "updated_at": "2026-12-16 01:09 KST",
+  "updated_at": "2026-12-16 18:56 KST",
   "total": 146,
   "reports": [
     {
       "date": "2026-12-16",
-      "title": "[12.15] G20 회의, 의미 있는 성과는 기대난. 세인트루이스 연은 총재 금리인상 예상 등",
+      "title": "2026-12-16 글로벌 시장 브리핑",
       "has_ai": false,
       "market_data": {
         "sp500": {
-          "value": "6,964.6",
-          "change": "-0.28%"
+          "value": "6,893.5",
+          "change": "-1.30%"
         },
         "nasdaq": {
-          "value": "23,362.6",
-          "change": "+0.23%"
+          "value": "23,106.4",
+          "change": "-0.87%"
         },
         "dow": {
-          "value": "48,088.1",
-          "change": "-0.85%"
+          "value": "47,713.5",
+          "change": "-1.62%"
         },
         "vix": {
-          "value": "25.17",
-          "change": "+2.28%"
+          "value": "24.19",
+          "change": "-4.76%"
         },
         "dxy": {
-          "value": "105.90",
-          "change": "-0.01%"
+          "value": "106.21",
+          "change": "+0.46%"
         },
         "us10y": {
-          "value": "4.863",
-          "change": "+0.08%"
+          "value": "4.839",
+          "change": "-0.41%"
         },
         "usdjpy": {
-          "value": "161.96",
-          "change": "+0.15%"
+          "value": "162.06",
+          "change": "+0.18%"
         },
         "kospi": {
-          "value": "5,010.04",
-          "change": "-2.36%"
+          "value": "5,039.69",
+          "change": "+0.59%"
         },
         "kosdaq": {
-          "value": "740.52",
-          "change": "+0.86%"
+          "value": "732.52",
+          "change": "-1.08%"
         },
         "usd_krw": {
-          "value": "₩1,339.1",
-          "change": "+1.13%"
+          "value": "₩1,356.8",
+          "change": "+1.25%"
         },
         "jpy_krw": {
-          "value": "₩827.2",
-          "change": "+0.95%"
+          "value": "₩837.0",
+          "change": "+0.99%"
         },
         "gold": {
-          "value": "$3,719.6",
-          "change": "+0.81%"
+          "value": "$3,678.9",
+          "change": "-1.58%"
         },
         "wti": {
-          "value": "$76.28",
-          "change": "-1.60%"
+          "value": "$76.32",
+          "change": "+0.32%"
         },
         "btc": {
-          "value": "$44,945",
-          "change": "-3.99%"
+          "value": "$43,806",
+          "change": "-2.41%"
         }
       }
     },
