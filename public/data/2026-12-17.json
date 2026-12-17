@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-17",
+  "title": "[12.17] 美中 정상회담, 반도체 협력 등에 합의. 美 11월 소매판매는 견조한 소비 시사 등",
+  "source_url": "https://www.kcif.or.kr/annual/reportView?rpt_no=37806&mn=001002",
+  "market_data": {
+    "sp500": {
+      "value": "6,974.1",
+      "change": "+1.17%"
+    },
+    "nasdaq": {
+      "value": "23,448.5",
+      "change": "+1.48%"
+    },
+    "dow": {
+      "value": "47,916.4",
+      "change": "+0.42%"
+    },
+    "vix": {
+      "value": "23.77",
+      "change": "-6.42%"
+    },
+    "dxy": {
+      "value": "106.47",
+      "change": "-0.14%"
+    },
+    "us10y": {
+      "value": "4.895",
+      "change": "+1.16%"
+    },
+    "usdjpy": {
+      "value": "162.13",
+      "change": "-0.01%"
+    },
+    "kospi": {
+      "value": "5,144.67",
+      "change": "+2.08%"
+    },
+    "kosdaq": {
+      "value": "739.64",
+      "change": "+0.97%"
+    },
+    "usd_krw": {
+      "value": "₩1,348.0",
+      "change": "-0.49%"
+    },
+    "jpy_krw": {
+      "value": "₩831.7",
+      "change": "-0.55%"
+    },
+    "gold": {
+      "value": "$3,700.4",
+      "change": "+1.69%"
+    },
+    "wti": {
+      "value": "$79.49",
+      "change": "+1.47%"
+    },
+    "btc": {
+      "value": "$44,874",
+      "change": "+0.20%"
+    }
+  },
+  "news": [
+    {
+      "title": "OPEC 사무총장, 내년 원유 공급과잉 전망 정면반박",
+      "link": "https://www.yna.co.kr/view/AKR20261217089000009",
+      "source": "연합뉴스",
+      "published": "2026-12-17T11:35:19+09:00"
+    },
+    {
+      "title": "美민주, \"아직 빙산의 일각\" 엔비디아 조사확대 시사",
+      "link": "https://www.yna.co.kr/view/AKR20261217088700009",
+      "source": "연합뉴스",
+      "published": "2026-12-17T11:32:24+09:00"
+    },
+    {
+      "title": "코스피, 장중 2% 안팎 상승해 5,100대 등락…코스닥 1%대↑",
+      "link": "https://www.yna.co.kr/view/AKR20261217086400008",
+      "source": "연합뉴스",
+      "published": "2026-12-17T11:17:31+09:00"
+    },
+    {
+      "title": "한국, 'AI 빌더' 밀집도 세계 12위…아태 AI 창업 부상",
+      "link": "https://www.yna.co.kr/view/AKR20261217080400002",
+      "source": "연합뉴스",
+      "published": "2026-12-17T11:13:17+09:00"
+    },
+    {
+      "title": "\"선 넘었다고 생각 안해\"…한은 부서장들도 지방 이전 반발(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261217068951002",
+      "source": "연합뉴스",
+      "published": "2026-12-17T11:04:46+09:00"
+    },
+    {
+      "title": "키움증권USA, 나스닥서 ‘KICK ETF’ 2종 상장 기념 타종",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN3BOUlpxZGlRak13SEpZZGVjVndyT3N6dXVuQ2pQSTZlOGFWampwdzlaSjQtTS1mUVl3X3lVbUNvSFo2ZTRGY0luUUI0NGltUHppSmJPcVpSZUpKYW04Qzdub1VMdFhwZkoyUklzWFpIa0pfcUo5d2JLcm5kNnNGLUphcHo?oc=5",
+      "source": "글로벌이코노믹",
+      "published": "2026-12-17T09:55:17+09:00"
+    },
+    {
+      "title": "코스피, 장초반 1%대 상승 5,100대 회복…코스닥 0.7%↑(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9heXNtUHgyWWtfSDU1Yk9rbEZhcElHZExFVGlDdnBxdXpmOVRwTGVvVi1BdXdNU25kRU9aVFRpRGZXZW9fM0k1Y2RJWExibTh0ejRVVGFyY255ZUXSAWBBVV95cUxPYW9zY3NVWGVXOXNTcDZuYnZKcXliNlU4Q1VvM1BjY3JtMVVEQTdrR24wQjFsWXJHTXR0eVZYanJqVVp1bTIzMG5yQzRhMTVRX0xNZ1NIbmU3TG9VU3BsWE8?oc=5",
+      "source": "연합뉴스",
+      "published": "2026-12-17T09:26:57+09:00"
+    },
+    {
+      "title": "코스피, 반도체주 강세 속 3%대 상승 출발‥코스닥 1% 상승",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GNDBIY2Z1SUVNdmJzUTYzdHd5YnpkU21VU1plYWp2bTdHT2x0NlAzRTE2VW95SVRvQm8zaGw0MTA0RXRhbUp2aHpjbHNhbTI2QWg1TXJqWWF2WDhuX0YxSzd5UnJoSnQxeDBORWJSRElXbE12RUHSAXZBVV95cUxNWFN1YkxOc3NOeUF6TXluQ2J4TjRTWTBSTWZ0ZHV4TlR2U3JHMXQzUml4VWM3bjdZQTBIQXJyX0VjSFVVbTluZ0pLUHlVazVEQmN1MkF1YjdhOFZXdXcwQUFSSGhQWXBwT3lfdEFkZ1VWSFdhU1dB?oc=5",
+      "source": "MBC 뉴스",
+      "published": "2026-12-17T09:14:59+09:00"
+    },
+    {
+      "title": "코스피, 장초반 2%대 상승 5,100대 회복…코스닥 1%대↑",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rbU1vWDVsdXZZb3ZhLThtdUFhVkR1VGktb0lsLU5YNnBWTGZfcGlRbHh1THJTWFhUdTV0dVY2bzVZamdhVXhIc1I1RzRGd2I3Q2R0M3lVOWpJQ3PSAWBBVV95cUxQUV84UWFyMld2QlcyTy1RRExTeGF1VEdyVm9RYUxQdWZUS3dLSTJpYTZCRW9wcThnRGFuZXlydjA2MVJMcVV4dnNKZ3FYZ1pRekh2VXRZeUNZUDlyaVI5dmE?oc=5",
+      "source": "연합뉴스",
+      "published": "2026-12-17T09:05:09+09:00"
+    },
+    {
+      "title": "삼성전자 미국에 960억달러 투자와 뉴욕증시 급등 등 이시각 주요뉴스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vS1Q4RHFJOUJLeDUyQS1YZllNTUZyZGgxazFzZmt2RnhUTmdkQUh1Q1JJT1lCeUVYMExPczZBZ2x3R3A2WEdKWDN1aU5ra293THNhd2YzR2NjdGNhbmJlQXI3d290bGg2U0t2dFFSalnSAXRBVV95cUxPaVZ1UnAwZzhncUVzd0Y0Q2FoejF2aUVKZ2x5TGp0ZnVJZWg5Y0pLQWxYd1N5eFVOOHJuMW05X2YzVWNIM3NLclI2M2YtcFJnalRHUHp4d2I0MlFOcU1MQzNwQWpDeFptZlBjb2NFbEpVeGluMg?oc=5",
+      "source": "연합인포맥스",
+      "published": "2026-12-17T08:44:06+09:00"
+    }
+  ]
+}
