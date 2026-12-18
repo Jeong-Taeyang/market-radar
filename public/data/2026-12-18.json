@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-18",
+  "title": "[12.18] 미국 나스닥지수, 큰 폭 상승. Nvidia 등 반도체 강세 속 AI 투자심리 개선 등",
+  "source_url": "https://www.kcif.or.kr/annual/reportView?rpt_no=37808&mn=001002",
+  "market_data": {
+    "sp500": {
+      "value": "7,196.6",
+      "change": "+3.19%"
+    },
+    "nasdaq": {
+      "value": "24,420.2",
+      "change": "+4.14%"
+    },
+    "dow": {
+      "value": "48,973.8",
+      "change": "+2.21%"
+    },
+    "vix": {
+      "value": "20.38",
+      "change": "-14.26%"
+    },
+    "dxy": {
+      "value": "105.95",
+      "change": "-0.09%"
+    },
+    "us10y": {
+      "value": "4.971",
+      "change": "+1.55%"
+    },
+    "usdjpy": {
+      "value": "161.31",
+      "change": "-0.09%"
+    },
+    "kospi": {
+      "value": "5,168.11",
+      "change": "+0.28%"
+    },
+    "kosdaq": {
+      "value": "749.68",
+      "change": "+0.84%"
+    },
+    "usd_krw": {
+      "value": "₩1,341.6",
+      "change": "+0.13%"
+    },
+    "jpy_krw": {
+      "value": "₩831.9",
+      "change": "+0.18%"
+    },
+    "gold": {
+      "value": "$3,725.0",
+      "change": "-0.26%"
+    },
+    "wti": {
+      "value": "$80.41",
+      "change": "-0.62%"
+    },
+    "btc": {
+      "value": "$45,390",
+      "change": "+0.91%"
+    }
+  },
+  "news": [
+    {
+      "title": "日 11월 근원 소비자물가 2.6% 상승…목표치 2% 3개월째 웃돌아",
+      "link": "https://www.yna.co.kr/view/AKR20261218055100073",
+      "source": "연합뉴스",
+      "published": "2026-12-18T10:26:30+09:00"
+    },
+    {
+      "title": "모더나·머크 mRNA 항암백신 방광암에도 '청신호'",
+      "link": "https://www.yna.co.kr/view/AKR20261218053000009",
+      "source": "연합뉴스",
+      "published": "2026-12-18T10:22:07+09:00"
+    },
+    {
+      "title": "블룸버그 이코노믹스 \"한은 이전, 통화정책 영향 없지만\"…신뢰성 위험 제기",
+      "link": "https://www.yna.co.kr/view/AKR20261218046800008",
+      "source": "연합뉴스",
+      "published": "2026-12-18T10:06:29+09:00"
+    },
+    {
+      "title": "젠슨황 조사 벼르는 미국 의원들, 엔비디아 주식 대거 보유",
+      "link": "https://www.yna.co.kr/view/AKR20261218051500009",
+      "source": "연합뉴스",
+      "published": "2026-12-18T10:03:19+09:00"
+    },
+    {
+      "title": "일반정부 부채 1천400조원 돌파…GDP 대비 53.3% 역대 최고",
+      "link": "https://www.yna.co.kr/view/AKR20261218037400002",
+      "source": "연합뉴스",
+      "published": "2026-12-18T10:00:00+09:00"
+    },
+    {
+      "title": "월가 전문가 \"2027년 증시 파티 마지막 기회…2028년 3대 위험 경계\"",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9uNTN2NGNnSDJDZ2pGZklNeGlxTmNmS3JhRjdTbTdmdVF1a2xNa3NnOEFGc0h5VEFCeXE1RnZhYU1qbG5NRGRfNTZWYzB2bXg0T3Rjem53SzJubWYzMy1adEVBekpyRlpzM0VoWkw0N1bSAXRBVV95cUxOVlRpUjFYbjZldnR1dDRfRVZ3UnhheDNrMkpIN0MyTFJzZVhldEVubzJ3dGU1RDdxQUFrX1VSdzVHdmRZQjYxU2tKR193ei1QSEVsSkExb0VZZGpFb2J3ZUtnNHVBT0syZ2UxRGZYbWJvcExRTw?oc=5",
+      "source": "연합인포맥스",
+      "published": "2026-12-18T09:39:19+09:00"
+    },
+    {
+      "title": "코스피, 보합권 등락하며 방향성 탐색…코스닥 1% 안팎 상승(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MQkMtaHZndlFaWmFVeWxZMkdyQXE1N3h3Z1U1WnhPd3I1OXJPSlBEb2hJQ3VRXzlwOFV6dUNoUUdrZDVFRjgwLTFKNmVUbVFTWDB1X2VFa1RRT1HSAWBBVV95cUxNS0V3dlhFT09NN25MbzZ2TWVRQS1VQ3N3MlpoMWtNb3ltQzVpRjBScFByQ3RyRl9KU0RnTm1HN1laeVdTendTM1h6VWFpZnhmckxLeU43X0VQeXp6d2ZHOU8?oc=5",
+      "source": "연합뉴스",
+      "published": "2026-12-18T09:37:41+09:00"
+    },
+    {
+      "title": "[미국증시] 사상 최대 옵션 만기…반도체 랠리 시험대",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MU1dwYXNpV3RGY2dTWV9tWVNsUG5OSFVxb0FHWVNJOGRoQTNaTDJrZkoxa0FYZWZ5OE1TeUlIYTVSOF85RFZhMmlJUksxNXh4VDE2aFVEMEZkZV9sSThNNkVoMHB5MnZB?oc=5",
+      "source": "자본시장뉴스",
+      "published": "2026-12-18T08:55:00+09:00"
+    },
+    {
+      "title": "국제유가, 잇따른 중동 유조선 피격에 4% 급등",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvaVdsU0R1UHBGRHU4QXdoSlZWaW1PUTlVWGVZLXdnaUR5Y0tVSGg2VDhUVlQ3aWdRdGUzT1padmM2WHdGdmRVN1lESkVPS25FeVBscDdKMHhZWTdoTWJuaWdvdEkwUm5CTkQ4RkhwaUVnR1h0V3fSAXZBVV95cUxOQjBuNmdKYXY3NFFmM2dGT2VJOXdaYkY3TV9wRjBLLTRPRVZUZXd3NDl4NW4zaldjZ3J0dy1ZaU03Tm1HaG9IUE1ISXpwUWhzdTJoUmhuTFpuLU1lcVRIVUxtTXpkaGl3cjZCQ28wS1FsNDFmaU5R?oc=5",
+      "source": "MBC 뉴스",
+      "published": "2026-12-18T05:56:30+09:00"
+    },
+    {
+      "title": "코스피 2.26% 올라 5100대 회복…코스닥은 1.5% 상승",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FQi1Ed05ybnJaMW5UdEZ6NWw1Z19ZdjIwSGYwSlpPRGU3OE10eV9KakZoam5aak5mYTN6blNyLTVLZmhkSDItb3JmUVBFeWFNanJEUTRIeThrR00?oc=5",
+      "source": "KBS 뉴스",
+      "published": "2026-12-17T16:24:00+09:00"
+    }
+  ]
+}
