@@ -1,7 +1,70 @@
 {
-  "updated_at": "2026-12-18 10:38 KST",
-  "total": 148,
+  "updated_at": "2026-12-19 10:29 KST",
+  "total": 149,
   "reports": [
+    {
+      "date": "2026-12-19",
+      "title": "[12.19] 美, 수출통제 대상 확대. 對中 첨단반도체 우회 공급 차단 강화",
+      "has_ai": false,
+      "market_data": {
+        "sp500": {
+          "value": "7,301.3",
+          "change": "+1.46%"
+        },
+        "nasdaq": {
+          "value": "24,888.2",
+          "change": "+1.92%"
+        },
+        "dow": {
+          "value": "49,574.6",
+          "change": "+1.23%"
+        },
+        "vix": {
+          "value": "17.39",
+          "change": "-14.67%"
+        },
+        "dxy": {
+          "value": "106.44",
+          "change": "+0.37%"
+        },
+        "us10y": {
+          "value": "4.979",
+          "change": "+0.16%"
+        },
+        "usdjpy": {
+          "value": "161.78",
+          "change": "+0.20%"
+        },
+        "kospi": {
+          "value": "5,150.48",
+          "change": "-0.06%"
+        },
+        "kosdaq": {
+          "value": "746.92",
+          "change": "+0.47%"
+        },
+        "usd_krw": {
+          "value": "₩1,344.0",
+          "change": "+0.31%"
+        },
+        "jpy_krw": {
+          "value": "₩831.2",
+          "change": "+0.10%"
+        },
+        "gold": {
+          "value": "$3,675.1",
+          "change": "-1.59%"
+        },
+        "wti": {
+          "value": "$81.05",
+          "change": "+0.17%"
+        },
+        "btc": {
+          "value": "$46,836",
+          "change": "+3.69%"
+        }
+      }
+    },
     {
       "date": "2026-12-18",
       "title": "[12.18] 미국 나스닥지수, 큰 폭 상승. Nvidia 등 반도체 강세 속 AI 투자심리 개선 등",
