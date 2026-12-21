@@ -1,69 +1,66 @@
 {
-  "updated_at": "2026-12-19 10:29 KST",
-  "kcif": {
-    "title": "[12.19] 美, 수출통제 대상 확대. 對中 첨단반도체 우회 공급 차단 강화",
-    "url": "https://www.kcif.or.kr/annual/reportView?rpt_no=37816&mn=001002"
-  },
+  "updated_at": "2026-12-21 10:27 KST",
+  "kcif": null,
   "items": [
     {
-      "title": "앤트로픽 시총 2조달러 돌파…나스닥 한 주 만에 5.5%↑",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYQ245bzFpOVRLZk9EZVBhcF8ySmJzZmhuT1NzWnRQT01ZMmtLc0dlbjhoU1Q3V21tTjBfWldpcFhWWGJGbWtLZF9ZR1pYUFZFaWVVa3pTdlNHWFBrdFZ0M3c5bFRwWlZZbi14NkZNYw?oc=5",
-      "source": "전남일보|진일보",
-      "published": "2026-12-19T09:56:17+09:00"
-    },
-    {
-      "title": "AI 투자 붐에 유탄…퀄컴, 글로벌 인력감축 공식화",
-      "link": "https://www.yna.co.kr/view/AKR20261219027500009",
+      "title": "한국상장회사협의회, 창립 53주년 맞아 새 CI 공개",
+      "link": "https://www.yna.co.kr/view/AKR20261221051100008",
       "source": "연합뉴스",
-      "published": "2026-12-19T09:48:46+09:00"
+      "published": "2026-12-21T10:21:19+09:00"
     },
     {
-      "title": "앤트로픽 시총 2조달러…AI 낙관 부활에 나스닥 주간 5.5%↑",
-      "link": "https://www.yna.co.kr/view/AKR20261219027300009",
+      "title": "미국인 10명 중 7명 \"내년 AI발 큰 위기·규제 미흡\" 우려",
+      "link": "https://www.yna.co.kr/view/AKR20261221048200009",
       "source": "연합뉴스",
-      "published": "2026-12-19T09:43:51+09:00"
+      "published": "2026-12-21T10:16:20+09:00"
     },
     {
-      "title": "美정부, 중소 수입업체에도 '트럼프 불법관세' 환급 합의",
-      "link": "https://www.yna.co.kr/view/AKR20261219024600009",
+      "title": "상장 바이오 매출 늘었는데…의약품 중소기업은 '적자 전환'",
+      "link": "https://www.yna.co.kr/view/AKR20261221038100017",
       "source": "연합뉴스",
-      "published": "2026-12-19T09:00:54+09:00"
+      "published": "2026-12-21T10:14:58+09:00"
     },
     {
-      "title": "[IPO챗] 내주 인터엑스 등 4개사 코스닥 입성",
-      "link": "https://www.yna.co.kr/view/AKR20261216153100008",
+      "title": "삼성운용 ETF, 내년 분배금 지급 하루 당겨…\"지급기준일 T+1\"",
+      "link": "https://www.yna.co.kr/view/AKR20261221048300008",
       "source": "연합뉴스",
-      "published": "2026-12-19T09:00:05+09:00"
+      "published": "2026-12-21T10:09:58+09:00"
     },
     {
-      "title": "日르네사스, 美 소프트웨어업체 아라스 3조원 인수",
-      "link": "https://www.yna.co.kr/view/AKR20261219023600009",
+      "title": "한투증권, 연금저축 투자 일임 서비스 '개인연금 MP랩' 출시",
+      "link": "https://www.yna.co.kr/view/AKR20261221047900008",
       "source": "연합뉴스",
-      "published": "2026-12-19T08:46:11+09:00"
+      "published": "2026-12-21T10:07:16+09:00"
     },
     {
-      "title": "[머니플로우] 서학개미, 이달도 美증시 3조 순매수…1위 '속슬→엔비디아'",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0cXRtYmR6dDdKU1FNRGJRaG80SnR5Nm0yU0QwWDBrUnJFUU1HdHNCc0dhUmFDLTkybDNoZXlMM0NiQ3BUNDRzWFU0bGtHRGRfb3c?oc=5",
+      "title": "코스피, 1% 넘게 올라 5200선…코스닥도 장 초반 2%대 상승",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96MERsenRsOEZCY0NWZDFERHMyM1FwOVpJNEJFeTNMMkNxbHQxQjdKb3JBcklsTGJPZWluTzNMZ3RUazFPbThZcWxsbG81clRrd0E?oc=5",
       "source": "매일경제 마켓",
-      "published": "2026-12-19T08:00:03+09:00"
+      "published": "2026-12-21T09:44:56+09:00"
     },
     {
-      "title": "[속보] 국제유가 혼조⋯WTI 0.32%↓",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKUGZ6Z2NhZ1MzLXNvTjlBRTFKTXBIN0s3RnVrT2d0RDl1VEE0WGVRRkxGNVdoSVpGLUw1SE5iUVU1RWNCNlRvOENJZmhoNVEzVHVISg?oc=5",
-      "source": "이투데이",
-      "published": "2026-12-19T06:06:00+09:00"
+      "title": "코스피, 미국 증시 훈풍에 5200선 회복",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sM09QcVRRWjRRU1JKREMtZ0UzQVItV2NldElwbWRaMld6V2hDSTYzOUxFWkFONmdRdGR5SXp4aGRZSjV2RWJRM3FMQjczdGI3OUJJb3JfR09ZZzR5enF1MA?oc=5",
+      "source": "뉴스토마토",
+      "published": "2026-12-21T09:44:36+09:00"
     },
     {
-      "title": "국제유가, 이틀간 급등세 진정되며 혼조…브렌트유 90달러",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VY1VEamx5dzFXZE5kRkNDNU4wVWdTTmE5UFlPYlVjWm9DMldlZmpWZ2VnTlJseDRfSnVyQ1BKeFBVUDVrdXpOeG1GMjc0c2dnREp4VGZHdnZza0nSAWBBVV95cUxNd29zR0QtM2g1MGZPT2dXUUtQYks5UHBrSkxUMlNxT1h4TVFZV09hUFNiOUhYZ09vSFNsS2IyNFN3QU9FeGdIRjJSVlpSU0xqMkxOQllJbi0wY0lNbWdKdzE?oc=5",
+      "title": "원·달러 환율, 4.1원 오른 1342.2원",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWWNzQnlmUGNRLV84dUZ2LUdNYzlFVjdHa3BIaDFEbzNIRi1vODh4TXRvVGNUX2hKM0taZ1plZ09mamhXQzdfMEZVd3R6c0pFRUN2TWJTZUZrUmVVcGFjRTdpMmlzd2lTQ09fRkIxOGdoOTZPM213eGhzUVFLYWxSZ056dkd4QdIBmgFBVV95cUxPOVdyeWZoZXdqc2x0UlNHV0IxcDZBUVZUbkpKMFJhVEgtbzU0RnlWd3laMFB4R1lrVVRSbGxxWllxU0gxZDgwZDBfSVQ1aTBIeUpmU01uX1Y4eDI4TS1walhNZUQxLTc2eUdGWVhsN1M1bWtzOVpaLW1WUWxaVHp3MTJKeWI5QjU1NVFQUnM2VFlFVURuc3lnNDRB?oc=5",
+      "source": "Chosunbiz",
+      "published": "2026-12-21T09:40:00+09:00"
+    },
+    {
+      "title": "연말 산타랠리, 코스닥이 웃을까…“20년간 17번 코스닥 앞서”[하나증권]",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTSmlsSU9lUU9tVW1DeG1mbzJEN0ZBMlU4NDNiV2VIYTRKV0tDdDZubWQ1Z1VUSnZocnlUWUFBcXJCUXpnSmtxWUtXSWN6bENFRXRfRHVxS3E2TXM?oc=5",
+      "source": "에너지경제신문",
+      "published": "2026-12-21T09:36:51+09:00"
+    },
+    {
+      "title": "\"미국 대형주 내년 13% 오르지만 가는 길 순탄찮다\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SNmZJOXdWQmZPQnViVUJrcDZqWGRlMUlsVGNCdGdDdTBuR3R1ZlAtLUZuWEd5NldRTm5BNTlZbkFpM19sTHgtbl9kVkc3N2dPZ3JKcXdxT3lyVVHSAWBBVV95cUxORGFiS1ZSRF8xRWFvWkthbUE1X2lkNUNlc29rbDk0NmJLS2R5MF9EN3lzTWUzZEhaV0p1UXV2U3pVRGk0ZVdpWGF3ZzlzZjQtQjJqTEM2dm91M2VRMk9JNEs?oc=5",
       "source": "연합뉴스",
-      "published": "2026-12-19T05:51:47+09:00"
-    },
-    {
-      "title": "코스피, 0.06% 내려 5,150선 마감…코스닥 0.5% 상승",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5saUxNckRXX3g2T3VjX1dqcG1XT0UxaG40VkExWDBGYmVLQkNCc0Z3SzZ2Ynlqdi1Jb044Tzg0VkJEbExsb3ZSNGU3NmVEX1Z2dlVMYWZnam41Uk3SAWBBVV95cUxOdGh3WlQ3aTJmYnlVOXFsZ0lnSXl3SGtab2YtZGdlTWtxNGNWUGt0XzYxZUVpRGozRFJFV19DUG1RS001Z3BfWWRMVjNHQ2FSUms1Sy1nUDRsaXo0clBNc1A?oc=5",
-      "source": "연합뉴스",
-      "published": "2026-12-18T15:37:08+09:00"
+      "published": "2026-12-21T09:21:33+09:00"
     }
   ],
   "source_status": [
