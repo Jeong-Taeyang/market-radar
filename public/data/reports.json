@@ -1,7 +1,70 @@
 {
-  "updated_at": "2026-12-22 12:27 KST",
-  "total": 151,
+  "updated_at": "2026-12-23 11:42 KST",
+  "total": 152,
   "reports": [
+    {
+      "date": "2026-12-23",
+      "title": "[12.23] S&P, Nvidia 신용등급 강등. 美 12월 컨퍼런스보드 소비자신뢰는 큰 폭 하락 등",
+      "has_ai": false,
+      "market_data": {
+        "sp500": {
+          "value": "7,318.1",
+          "change": "-0.42%"
+        },
+        "nasdaq": {
+          "value": "24,746.0",
+          "change": "-1.08%"
+        },
+        "dow": {
+          "value": "49,781.2",
+          "change": "-0.04%"
+        },
+        "vix": {
+          "value": "17.35",
+          "change": "+2.06%"
+        },
+        "dxy": {
+          "value": "106.17",
+          "change": "+0.05%"
+        },
+        "us10y": {
+          "value": "5.011",
+          "change": "+0.02%"
+        },
+        "usdjpy": {
+          "value": "161.64",
+          "change": "+0.03%"
+        },
+        "kospi": {
+          "value": "5,207.92",
+          "change": "+0.67%"
+        },
+        "kosdaq": {
+          "value": "734.38",
+          "change": "-1.33%"
+        },
+        "usd_krw": {
+          "value": "₩1,337.1",
+          "change": "+0.04%"
+        },
+        "jpy_krw": {
+          "value": "₩827.4",
+          "change": "-0.08%"
+        },
+        "gold": {
+          "value": "$3,621.8",
+          "change": "+0.40%"
+        },
+        "wti": {
+          "value": "$83.94",
+          "change": "-0.47%"
+        },
+        "btc": {
+          "value": "$46,933",
+          "change": "+3.33%"
+        }
+      }
+    },
     {
       "date": "2026-12-22",
       "title": "2026-12-22 글로벌 시장 브리핑",

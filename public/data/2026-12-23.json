@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-23",
+  "title": "[12.23] S&P, Nvidia 신용등급 강등. 美 12월 컨퍼런스보드 소비자신뢰는 큰 폭 하락 등",
+  "source_url": "https://www.kcif.or.kr/annual/reportView?rpt_no=37824&mn=001002",
+  "market_data": {
+    "sp500": {
+      "value": "7,318.1",
+      "change": "-0.42%"
+    },
+    "nasdaq": {
+      "value": "24,746.0",
+      "change": "-1.08%"
+    },
+    "dow": {
+      "value": "49,781.2",
+      "change": "-0.04%"
+    },
+    "vix": {
+      "value": "17.35",
+      "change": "+2.06%"
+    },
+    "dxy": {
+      "value": "106.17",
+      "change": "+0.05%"
+    },
+    "us10y": {
+      "value": "5.011",
+      "change": "+0.02%"
+    },
+    "usdjpy": {
+      "value": "161.64",
+      "change": "+0.03%"
+    },
+    "kospi": {
+      "value": "5,207.92",
+      "change": "+0.67%"
+    },
+    "kosdaq": {
+      "value": "734.38",
+      "change": "-1.33%"
+    },
+    "usd_krw": {
+      "value": "₩1,337.1",
+      "change": "+0.04%"
+    },
+    "jpy_krw": {
+      "value": "₩827.4",
+      "change": "-0.08%"
+    },
+    "gold": {
+      "value": "$3,621.8",
+      "change": "+0.40%"
+    },
+    "wti": {
+      "value": "$83.94",
+      "change": "-0.47%"
+    },
+    "btc": {
+      "value": "$46,933",
+      "change": "+3.33%"
+    }
+  },
+  "news": [
+    {
+      "title": "[특징주] 엠디에스코리아, 코스닥 상장 첫날 70%대 상승",
+      "link": "https://www.yna.co.kr/view/AKR20261223079800008",
+      "source": "연합뉴스",
+      "published": "2026-12-23T11:23:25+09:00"
+    },
+    {
+      "title": "[경제스냅] 카카오뱅크 \"제휴 증권사 금융상품 연간 판매액 1조원 넘겨\"",
+      "link": "https://www.yna.co.kr/view/AKR20261223078300002",
+      "source": "연합뉴스",
+      "published": "2026-12-23T11:22:12+09:00"
+    },
+    {
+      "title": "[장중시황] 코스피, 상승폭 줄이며 5190선 등락…코스닥 1%대 하락",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zOTM2Unoxd2NXQnlIY3R3QnhVN0hPVXR2THNKZWVyYUhya3IzOGpPSENCZm9uMmxjYUJaWGVLWEhtLTlSSWpiYkVGaTVQMm1oYlIyRlFtM2xhZw?oc=5",
+      "source": "브릿지경제",
+      "published": "2026-12-23T11:22:00+09:00"
+    },
+    {
+      "title": "[환율 전망] 약해진 투자심리, 환율 1,330원대 등락 지속",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByV1ppenpUajVKN2lzdHFSQWdJTTVEd2hVSE1tNVhuVnBCQ0kxVDJDSmE2ekFfUkswd0poMEJHaEdmWHYtRXFtNUIyN3ppaGJ1ZXFiN2xORHoycjFGQTFJTg?oc=5",
+      "source": "KB Think",
+      "published": "2026-12-23T11:10:19+09:00"
+    },
+    {
+      "title": "반도체 호황에 기업실적 개선…업종 양극화·한계기업 증가",
+      "link": "https://www.yna.co.kr/view/AKR20261223039900002",
+      "source": "연합뉴스",
+      "published": "2026-12-23T11:00:09+09:00"
+    },
+    {
+      "title": "금융권, 가상자산 거래소에 2.1조원 투자…신사업 확대 움직임",
+      "link": "https://www.yna.co.kr/view/AKR20261223066500002",
+      "source": "연합뉴스",
+      "published": "2026-12-23T11:00:02+09:00"
+    },
+    {
+      "title": "신한증권 \"내년 코스피 하단, 장부가 상승 따라 높아질 것\"",
+      "link": "https://www.yna.co.kr/view/AKR20261223067500008",
+      "source": "연합뉴스",
+      "published": "2026-12-23T10:45:50+09:00"
+    },
+    {
+      "title": "코스피, 2%대 강세…'저가매수+외국인 순매수 전환'(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92T3hlU3VXVXE5RDJPOEt4VEJFN2s0cktBS3hXdk51a1RIY1lmV2FQRi04SWlBaGNMQlgyX3U1S1pfUEdTTjZYczc4Vmx5enUwWUgyLXpGVlF1QUnSAWBBVV95cUxQdmk0UnVEUDRqMkRzSXplUEZyc1JsVWFKLVJSR1VsY1JSTlc5TDFzN3hOaHhyWlJPeFBIeEluazBfb0VsLUh6V3VGVEFRdU9uRk5tMGZhLUYtR01ELWhLOUs?oc=5",
+      "source": "연합뉴스",
+      "published": "2026-12-23T09:56:21+09:00"
+    },
+    {
+      "title": "코스피, 미국 증시 하락에도 2%대 강세…5300선 회복",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kNC1zWWktd3pxUWN4Mjh4UjJMUGVWeS1QbVczd1ZGQU9NVEk5aEFsNTFvOUN1R2pEYUZNRDA3S2pxYnYxakMyOEdiRzBvSUpPcFRrRnZ5M1FqZjIwQlhNMg?oc=5",
+      "source": "뉴스토마토",
+      "published": "2026-12-23T09:52:09+09:00"
+    },
+    {
+      "title": "한화자산운용, 'PLUS 미국나스닥100' ETF 신규 상장",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMczZwQWJQVzkzelkzSTk5RWVMTGVKYUt1SlZNNXNnRV9uMldTWk9pVEVyRHNyWTNWck1vNG5WRzlDU1NnRjhVMWRqNXhHblFhU19HQ3FwUjhtcUNUVGVsckFTdDJFQlpPX21NTng2dGFMQ1Nm?oc=5",
+      "source": "글로벌뉴스통신GNA",
+      "published": "2026-12-23T08:35:46+09:00"
+    }
+  ]
+}
