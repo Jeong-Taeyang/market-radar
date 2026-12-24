@@ -1,7 +1,70 @@
 {
-  "updated_at": "2026-12-23 11:42 KST",
-  "total": 152,
+  "updated_at": "2026-12-24 11:51 KST",
+  "total": 153,
   "reports": [
+    {
+      "date": "2026-12-24",
+      "title": "[12.24] 미국, 對中 무역휴전 6개월 연장 합의. 11월 근원 PCE 물가는 3년 만에 최고 등",
+      "has_ai": false,
+      "market_data": {
+        "sp500": {
+          "value": "7,378.4",
+          "change": "+0.82%"
+        },
+        "nasdaq": {
+          "value": "25,029.0",
+          "change": "+1.14%"
+        },
+        "dow": {
+          "value": "50,106.5",
+          "change": "+0.65%"
+        },
+        "vix": {
+          "value": "15.68",
+          "change": "-9.62%"
+        },
+        "dxy": {
+          "value": "106.22",
+          "change": "-0.14%"
+        },
+        "us10y": {
+          "value": "5.028",
+          "change": "+0.34%"
+        },
+        "usdjpy": {
+          "value": "161.77",
+          "change": "+0.00%"
+        },
+        "kospi": {
+          "value": "5,271.47",
+          "change": "+0.92%"
+        },
+        "kosdaq": {
+          "value": "738.15",
+          "change": "-0.32%"
+        },
+        "usd_krw": {
+          "value": "₩1,334.5",
+          "change": "-0.18%"
+        },
+        "jpy_krw": {
+          "value": "₩825.1",
+          "change": "-0.28%"
+        },
+        "gold": {
+          "value": "$3,639.8",
+          "change": "+0.59%"
+        },
+        "wti": {
+          "value": "$81.19",
+          "change": "-0.12%"
+        },
+        "btc": {
+          "value": "$47,165",
+          "change": "-0.49%"
+        }
+      }
+    },
     {
       "date": "2026-12-23",
       "title": "[12.23] S&P, Nvidia 신용등급 강등. 美 12월 컨퍼런스보드 소비자신뢰는 큰 폭 하락 등",
