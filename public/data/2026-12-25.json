@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-25",
+  "title": "[12.25] 미국 트럼프 대통령, 對中 반도체 수출통제 강화 법안에 서명할 방침 등",
+  "source_url": "https://www.kcif.or.kr/annual/reportView?rpt_no=37830&mn=001002",
+  "market_data": {
+    "sp500": {
+      "value": "7,430.9",
+      "change": "+0.71%"
+    },
+    "nasdaq": {
+      "value": "25,187.2",
+      "change": "+0.63%"
+    },
+    "dow": {
+      "value": "50,539.2",
+      "change": "+0.86%"
+    },
+    "vix": {
+      "value": "14.82",
+      "change": "-5.49%"
+    },
+    "dxy": {
+      "value": "106.06",
+      "change": "-0.28%"
+    },
+    "us10y": {
+      "value": "5.028",
+      "change": "+0.00%"
+    },
+    "usdjpy": {
+      "value": "161.88",
+      "change": "-0.05%"
+    },
+    "kospi": {
+      "value": "5,246.43",
+      "change": "+0.44%"
+    },
+    "kosdaq": {
+      "value": "737.23",
+      "change": "-0.45%"
+    },
+    "usd_krw": {
+      "value": "₩1,333.0",
+      "change": "+0.00%"
+    },
+    "jpy_krw": {
+      "value": "₩823.9",
+      "change": "-0.41%"
+    },
+    "gold": {
+      "value": "$3,646.7",
+      "change": "+0.78%"
+    },
+    "wti": {
+      "value": "$80.93",
+      "change": "-0.44%"
+    },
+    "btc": {
+      "value": "$49,498",
+      "change": "+5.05%"
+    }
+  },
+  "news": [
+    {
+      "title": "[미국증시] S&P500 7400 돌파…손정의 거품론 반박",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLZEdWY05BV2N5Y01qS19YUW9QQVBhN2hHSUJfY0x2X0RFNFV6RVBOWllpczhtNGkya2pRb25YOS1PQXhSTEhWVGpIUG1FUlNkdlhZZ2NUaXU0SGY1TDdDUjNPeTJoemM3?oc=5",
+      "source": "자본시장뉴스",
+      "published": "2026-12-25T11:10:00+09:00"
+    },
+    {
+      "title": "엔비디아 올해 93조원 투자…내년에는 줄어드나",
+      "link": "https://www.yna.co.kr/view/AKR20261225025200009",
+      "source": "연합뉴스",
+      "published": "2026-12-25T10:55:13+09:00"
+    },
+    {
+      "title": "내년 AI 투자 둔화냐 질주냐…엇갈리는 월가 전망",
+      "link": "https://www.yna.co.kr/view/AKR20261225025300009",
+      "source": "연합뉴스",
+      "published": "2026-12-25T10:47:22+09:00"
+    },
+    {
+      "title": "오픈AI, AI기기 출시 채비…서울서도 마케팅 인력 채용",
+      "link": "https://www.yna.co.kr/view/AKR20261225021000009",
+      "source": "연합뉴스",
+      "published": "2026-12-25T10:11:32+09:00"
+    },
+    {
+      "title": "올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞",
+      "link": "https://www.yna.co.kr/view/AKR20261225016900009",
+      "source": "연합뉴스",
+      "published": "2026-12-25T08:59:42+09:00"
+    },
+    {
+      "title": "내년 미국 증시 전망 ‘극과 극’…격차 금융위기 이후 두번째",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94dUtNSkFjOFhCcjZQZDNaSnJiVjNydkYyc0M1ZEFkYnlMR0pCNVpIbnFUblNQd1Q5bzBJNzVMZElkS3RkbkRGenItQ3Y2Y2VDb3U4ZGhQNWo2TmxiX0FhQTZrMlczdw?oc=5",
+      "source": "KBS 뉴스",
+      "published": "2026-12-25T08:31:00+09:00"
+    },
+    {
+      "title": "올해 S&P500 기업 자사주 매입 1.2조달러…사상 최대",
+      "link": "https://www.yna.co.kr/view/AKR20261225015800009",
+      "source": "연합뉴스",
+      "published": "2026-12-25T08:28:56+09:00"
+    },
+    {
+      "title": "국제유가, 트럼프 대이란 신중론 속 혼조‥WTI 0.4%↓",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxUkpUQ0o4V3V1NWNoRG1DVC1vZFVIVUMydkVFZkRZdlV3Z2FpcU43RjhLbFVLaTE0UG9UUTRvcTlscDZQU3lGZ0NhRVoya1MxMVJrMkFVaEdLc3hlYnJ1ZU13MTZGNzRValBhcFhLVVkzSW4ydWfSAXZBVV95cUxOeEtrZHZ2NzFZdTl3RUQxeTk0U0dMcmdXMkV0WVgwRUVzNVItNmt6S1VWM05FbHpkbE9VdVZ4MHhhVVFJdWkyRzVtZnFlazZPWnpDSy1PTm5uS1JwR19DbFo4Zk1GWjd6UmN5NW1HS0gzR2JLTXp3?oc=5",
+      "source": "MBC 뉴스",
+      "published": "2026-12-25T07:16:35+09:00"
+    },
+    {
+      "title": "느낌이 쎄합니다..미국 증시 조정을 대비하세요",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCUTdTMXBHQmlnWldiMmpmbDZvSDZfcUIzVTJZblNTZU54UVpkR0VWNzBibTQ4ZTBlNko0bzlDT28tLVRick1OMVhqUGxoVWtRa3Rhc3h6LXo5bkdFNGd6VGJnWGEzWWh5Z1c3dFZIMzPSAXRBVV95cUxNZ213U3hxLWIxazVGR1VIMkRQNTdUeF8xM3JsYnpqTUZMLWN1djVQU3l1RnowWm9LS1FFdklXRHhvYklXUWlBX3BNQWFBdzBXNU9lTjBXOG5VS1BrUUZFOWNlc3VVbEtZM183QTVfSTM2N3FqQQ?oc=5",
+      "source": "연합인포맥스",
+      "published": "2026-12-25T07:04:49+09:00"
+    },
+    {
+      "title": "최고 5,500 예상했지만…'올해 코스피 전망치' 성적표는 \"낙제점\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPeFdMVDF6X2hBc25EUTg4clJMeWNkb0plNmE2dURWNVhlOEpubkEwUzMwa0FqVjRYbWtxM0E3WmVRcHc4NmtheTNZTDFEb0hXRi1MYXUwT1pjYXPSAWBBVV95cUxPZXV2MERHT1MzOWFENWlSeDhIWnlYblJiOVdKWGgxNDRjZVloR05ISlZoWjJSbVlrN2p5cWlPZ2VGZWt0amtrWUVGWDd0eVdlRWQ4WU9QbXN6V19UUDl1Qjc?oc=5",
+      "source": "연합뉴스",
+      "published": "2026-12-25T07:00:03+09:00"
+    }
+  ]
+}
