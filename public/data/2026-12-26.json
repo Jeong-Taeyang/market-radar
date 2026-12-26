@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-26",
+  "title": "2026-12-26 글로벌 시장 브리핑",
+  "source_url": "",
+  "market_data": {
+    "sp500": {
+      "value": "7,430.9",
+      "change": "+0.71%"
+    },
+    "nasdaq": {
+      "value": "25,187.2",
+      "change": "+0.63%"
+    },
+    "dow": {
+      "value": "50,539.2",
+      "change": "+0.86%"
+    },
+    "vix": {
+      "value": "14.82",
+      "change": "+0.00%"
+    },
+    "dxy": {
+      "value": "106.06",
+      "change": "-0.28%"
+    },
+    "us10y": {
+      "value": "5.028",
+      "change": "+0.00%"
+    },
+    "usdjpy": {
+      "value": "161.80",
+      "change": "-0.10%"
+    },
+    "kospi": {
+      "value": "5,246.43",
+      "change": "+0.44%"
+    },
+    "kosdaq": {
+      "value": "737.23",
+      "change": "-0.45%"
+    },
+    "usd_krw": {
+      "value": "₩1,332.8",
+      "change": "-0.01%"
+    },
+    "jpy_krw": {
+      "value": "₩827.7",
+      "change": "+0.04%"
+    },
+    "gold": {
+      "value": "$3,646.7",
+      "change": "+0.78%"
+    },
+    "wti": {
+      "value": "$80.93",
+      "change": "-0.44%"
+    },
+    "btc": {
+      "value": "$50,022",
+      "change": "+1.39%"
+    }
+  },
+  "news": [
+    {
+      "title": "\"올해 기술주 시장서 애플 선전 이유…AI투자 절제·주주환원\"",
+      "link": "https://www.yna.co.kr/view/AKR20261226024700075",
+      "source": "연합뉴스",
+      "published": "2026-12-26T11:02:25+09:00"
+    },
+    {
+      "title": "전국 주유소 기름값 32주 연속 하락…국제유가 상승 변수",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BVTFPQ19iR2VDVFFxcDRUM2gwOTVOdVg5MzZHWkN0S2FINmYzWmcxRHRsa3pwNWhqZFBuRGVockU3azRJeC1GTnNqN0lXUTdZVXVlVkV1MTFtMXdSYVN1MWZqZFBvX3Bwd2hKV3AwNmrSAXRBVV95cUxPRVNwSVB4UktZN0VUdFlhX2xVZFdWa3N6UDJhQkN3Qll1U2JISmpWSWRfanZHSXd1T0J4cFN4dmpOaEdSaklwenVTV25hOGNvV25LUi00TnlrTVVvbTcyMmV5cURNSnRQSUhnR3JtUnlKUmxyeg?oc=5",
+      "source": "산경투데이",
+      "published": "2026-12-26T09:03:37+09:00"
+    },
+    {
+      "title": "[코인인사이트] 비트코인 팔자 연이틀 상한가…DAT 기업의 딜레마",
+      "link": "https://www.yna.co.kr/view/AKR20261225000500002",
+      "source": "연합뉴스",
+      "published": "2026-12-26T09:00:01+09:00"
+    },
+    {
+      "title": "[다음주 경제] 생산·소비·투자 반등할까…올해 물가도 공개",
+      "link": "https://www.yna.co.kr/view/AKR20261226016600002",
+      "source": "연합뉴스",
+      "published": "2026-12-26T08:54:16+09:00"
+    },
+    {
+      "title": "주유소 기름값 32주째 하락…서울 휘발윳값 1천850원대 진입",
+      "link": "https://www.yna.co.kr/view/AKR20261225041800003",
+      "source": "연합뉴스",
+      "published": "2026-12-26T08:05:00+09:00"
+    },
+    {
+      "title": "미국 증시 산타랠리 첫날 상승, S&P500 7430·다우 5만539…미중 휴전 연장에 웃었다",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YaWJyel9kTklQRUdlbzlnQkF3bU12NFQ4X1RHQS15R290cVoxRDdFRWdVX2R3Nl8xMmtzcnRSSndWS0QxdU82UWhjX2U2cnFRUzEtZHppcmRMR0lzd09hSHJfZFJ3Yzg?oc=5",
+      "source": "제민일보",
+      "published": "2026-12-26T08:01:31+09:00"
+    },
+    {
+      "title": "[머니플로우] 앤트로픽 급등에 서학개미도 한주간 3천억원 순매수",
+      "link": "https://www.yna.co.kr/view/AKR20261225048300008",
+      "source": "연합뉴스",
+      "published": "2026-12-26T08:00:14+09:00"
+    },
+    {
+      "title": "“산타가 코스닥에 찾아올까”…20년 중 17번 코스피 앞섰다는데",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUVjFOazd3X1NxTlNaaTZhcEhlb0tMVUtxYUtZLW41VUxrNmZiWUd0dzZ6ME5LR1RSZ21ERWZ1ZmQwTVNwQV82RTRzY2hiX3lsbnc?oc=5",
+      "source": "매일경제 마켓",
+      "published": "2026-12-26T07:02:57+09:00"
+    },
+    {
+      "title": "[경제뭔데]산타는 코스닥 시장에 선물을 두고 갔을까요",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TQlJzLS0yS1U3M3VPRUw2Vm14ZmRrS3RtZ29sSkdhVFp3RHM5dDNVbGdwY0NGeXR1Ty1tVnJRUjZsQWtRMzB3aFcybmZBNUhYSTBJa1BSNjc3UdIBX0FVX3lxTE5mLU95b2JVSHE3WVpsT1BOOW1GR3k0eXJOR0RER1NEQWdtUnNTMVVHOTk2dVB2OWtzTXVxdFFmc3J3cXZ0UE1nUmt1bUFXUkV4eUI1WG9ZUWhwZmEwanBJ?oc=5",
+      "source": "경향신문",
+      "published": "2026-12-26T06:00:00+09:00"
+    },
+    {
+      "title": "바닥 모를 금값, 올해 30% 추락… “내년 반등” vs “박스권 갇혀”",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wR3hpOGxZSlgyZTFiMzBIdGdCRjFiakxSdk9pQ0ZWRTUzV2ZRZ2dWTU9PZmozOEFfQUlBcW1kbE9YaTVBUjBjeDNZcHBqZmZxVXZSNFZGN0E2Nk54U0JGTWNzcjhsd1NuYXdVS3R5N0NMbXhRTWfSAWZBVV95cUxNelpjNS1aQmNhREJMVUIwQkFtZzBGWExoS3FOREU5d21fSVNKLXB3bFA1alBUZy0xUjNGZnZJb2t4MDRoTXliRXhwRmk2WDd4UmxrTkRIZnFQUW5qcnBubWlaUGVwUmc?oc=5",
+      "source": "동아일보",
+      "published": "2026-12-26T01:40:00+09:00"
+    }
+  ]
+}

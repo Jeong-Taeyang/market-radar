@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25 11:42 KST",
-  "trade_date": "2026-12-25",
+  "updated_at": "2026-12-26 11:30 KST",
+  "trade_date": "2026-12-26",
   "note": "직전 거래일 종가 기준",
   "groups": [
     {
@@ -33,7 +33,7 @@
           "key": "vix",
           "label": "VIX",
           "value": "14.82",
-          "change": "-5.49%",
+          "change": "+0.00%",
           "suspect": false
         },
         {
@@ -53,8 +53,8 @@
         {
           "key": "usdjpy",
           "label": "USD/JPY",
-          "value": "161.88",
-          "change": "-0.05%",
+          "value": "161.80",
+          "change": "-0.10%",
           "suspect": false
         }
       ]
@@ -81,15 +81,15 @@
         {
           "key": "usd_krw",
           "label": "원/달러",
-          "value": "₩1,333.0",
-          "change": "+0.00%",
+          "value": "₩1,332.8",
+          "change": "-0.01%",
           "suspect": false
         },
         {
           "key": "jpy_krw",
           "label": "원/엔(100엔)",
-          "value": "₩823.9",
-          "change": "-0.41%",
+          "value": "₩827.7",
+          "change": "+0.04%",
           "suspect": false
         }
       ]
@@ -116,8 +116,8 @@
         {
           "key": "btc",
           "label": "비트코인",
-          "value": "$49,498",
-          "change": "+5.05%",
+          "value": "$50,022",
+          "change": "+1.39%",
           "suspect": false
         }
       ]
