@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-28",
+  "title": "[12.28] 12월 FOMC 의사록 공개 예정, 연준의 매파적 시각 확인될 가능성 등",
+  "source_url": "https://www.kcif.or.kr/annual/reportView?rpt_no=37833&mn=001002",
+  "market_data": {
+    "sp500": {
+      "value": "7,430.9",
+      "change": "+0.71%"
+    },
+    "nasdaq": {
+      "value": "25,187.2",
+      "change": "+0.63%"
+    },
+    "dow": {
+      "value": "50,539.2",
+      "change": "+0.86%"
+    },
+    "vix": {
+      "value": "14.82",
+      "change": "+0.00%"
+    },
+    "dxy": {
+      "value": "106.25",
+      "change": "+0.17%"
+    },
+    "us10y": {
+      "value": "5.028",
+      "change": "+0.00%"
+    },
+    "usdjpy": {
+      "value": "162.14",
+      "change": "+0.21%"
+    },
+    "kospi": {
+      "value": "5,185.33",
+      "change": "-1.16%"
+    },
+    "kosdaq": {
+      "value": "741.92",
+      "change": "+0.64%"
+    },
+    "usd_krw": {
+      "value": "₩1,336.5",
+      "change": "+0.28%"
+    },
+    "jpy_krw": {
+      "value": "₩824.3",
+      "change": "-0.41%"
+    },
+    "gold": {
+      "value": "$3,624.8",
+      "change": "-0.60%"
+    },
+    "wti": {
+      "value": "$80.55",
+      "change": "-0.47%"
+    },
+    "btc": {
+      "value": "$48,649",
+      "change": "-1.07%"
+    }
+  },
+  "news": [
+    {
+      "title": "금감원 수석부원장에 안창국 전 금융위 상임위원…노조 반발",
+      "link": "https://www.yna.co.kr/view/AKR20261228065300002",
+      "source": "연합뉴스",
+      "published": "2026-12-28T10:54:53+09:00"
+    },
+    {
+      "title": "[특징주] 상장폐지 앞둔 범양건영, 정리매매 첫날 95%↓",
+      "link": "https://www.yna.co.kr/view/AKR20261228063000008",
+      "source": "연합뉴스",
+      "published": "2026-12-28T10:47:35+09:00"
+    },
+    {
+      "title": "디지털엑스 \"내년 비트코인 우위 지속…금리·AI 핵심 변수\"",
+      "link": "https://www.yna.co.kr/view/AKR20261228062400002",
+      "source": "연합뉴스",
+      "published": "2026-12-28T10:45:16+09:00"
+    },
+    {
+      "title": "[환율 전망] 얇은 장 위로 배당을 타고",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqSUhYbWZXMlRJUmdpUkRvOVdmMS0zZEVlS0I0UzJMYkd2dUVQWktLWTc5aUFXNV8xNnc4MWNDei01Qzh0cnpmVWd5VVAxTjlOTVl4UURkN29scGROS3g0NA?oc=5",
+      "source": "KB Think",
+      "published": "2026-12-28T10:33:39+09:00"
+    },
+    {
+      "title": "\"중국 휴머노이드, 춤추고 공중제비 돌아도 공장에 젬병\"",
+      "link": "https://www.yna.co.kr/view/AKR20261228056200009",
+      "source": "연합뉴스",
+      "published": "2026-12-28T10:28:59+09:00"
+    },
+    {
+      "title": "뉴욕증시 데이마켓, 미국 3대 지수 선물 동반 하락…AI 반도체 규제 부담",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MTjlrdDYyelhNUjRoaHpZdlMxTTg0cFBXaV9GelE3R2FJRS1XMncyd3BJbGZ1eUM1OUxvQ290U21raHBfOFJfNkhKWXRlODRXcDlOVTZVNHhqRV8wYnREbnVJX0JGSmc?oc=5",
+      "source": "제민일보",
+      "published": "2026-12-28T10:20:34+09:00"
+    },
+    {
+      "title": "맥북 네오·오우라 링 5…가디언 선정 '올해 주목할 IT기기'",
+      "link": "https://www.yna.co.kr/view/AKR20261228054200009",
+      "source": "연합뉴스",
+      "published": "2026-12-28T10:11:56+09:00"
+    },
+    {
+      "title": "미 증시 가치주, 성장주 이겼다‥닷컴버블 이후 연간 최대폭 역전",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yb3QteVpwQlNjRVpyVnN0U1lIMFQ4cTQ5VUlPQXhfb25jRnBscncxMnc3VVN4dGVUVFBCMGlIZVY2WmUyM0Itc01yUjJtVDZFbm04d1NLWFhMSDhfRTZDbWRIVzA2SkhtM1NIY0dMdkt6VDJGbHfSAXZBVV95cUxNYlNvV1pGVkFiVW9EbnYzT1F3QkJsM3RILTZSRDVZZngwYmJ4TXVhYmdQWS1XXzczTUNLWjVha3RTVEo5OThEckhXeEZCMDVaR1NZZ0tCOUhTQTdtV1NoUkJXams1WHpJYzEzOWlUNkMxdkJaVXdn?oc=5",
+      "source": "MBC 뉴스",
+      "published": "2026-12-28T09:28:45+09:00"
+    },
+    {
+      "title": "원·달러 환율, 0.1원 오른 1336.3원",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSmpuTWlRbzJWeDJWQXdtak9xbXNoYlZReFhtWUczb1dIY1k4TFctS1pMTDlQOURubDhTZTE3VmRwcjdGSGFRNUQ2QzZEX3gxSzFYQmxjZ3Uzd0RmRUpOTHFEVm9Ga1BhenlGVm5aRWE4UGM0TWVValpXZGZjZWJhZjJDTmhjZ9IBmgFBVV95cUxPdDJmYkNvVGNvTW1PZWRHNldFR3dfRnk4RjVZN0ljSUEtd1NYWnFWeW54NThyYnk0akZySUFDSmJoT0FCSS1SdFVnZlFZQS1tSll5ZEZpZjFZdHZHUEF6OE1LdWtLc1VqRnRFeUNTU0hOc2t5RlYzbkV2Q083SXdQYkZlT1dkSWpnbnhWYklnWWRxeFFJY0E4Z0t3?oc=5",
+      "source": "Chosunbiz",
+      "published": "2026-12-28T09:28:00+09:00"
+    },
+    {
+      "title": "2027 제 전망은 명확합니다 상반기는 코스피 하반기는 코스닥",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YTGlnc3ViXzNOc1pjaG5wclhfTmlUM1FqMU5BN05ESFNZVVY0S0RmaDJEenN2VDNzRmRmQkpSN3FfVmlUMDE0cTU1ejFwMmJzdWR4QXQwMnlXb09EVFRFVThoOTNhUDl5RHlqbHZlcnTSAXRBVV95cUxNZlpoaV9PVzFyNkJaVjBKb0FOekJESE5lNF9RMEdyRFZvV3lERXZqWEszU1dzdi1KVDVINUxFR281SHZHdGgzTlVaMVpsTFhTNGJINXhjWGhBbDg4WWZTRzNZZFpWWXlSclZmbjFsVlFnNm56Mw?oc=5",
+      "source": "연합인포맥스",
+      "published": "2026-12-28T09:11:00+09:00"
+    }
+  ]
+}

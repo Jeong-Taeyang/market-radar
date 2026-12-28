@@ -1,7 +1,70 @@
 {
-  "updated_at": "2026-12-26 11:30 KST",
-  "total": 155,
+  "updated_at": "2026-12-28 11:16 KST",
+  "total": 156,
   "reports": [
+    {
+      "date": "2026-12-28",
+      "title": "[12.28] 12월 FOMC 의사록 공개 예정, 연준의 매파적 시각 확인될 가능성 등",
+      "has_ai": false,
+      "market_data": {
+        "sp500": {
+          "value": "7,430.9",
+          "change": "+0.71%"
+        },
+        "nasdaq": {
+          "value": "25,187.2",
+          "change": "+0.63%"
+        },
+        "dow": {
+          "value": "50,539.2",
+          "change": "+0.86%"
+        },
+        "vix": {
+          "value": "14.82",
+          "change": "+0.00%"
+        },
+        "dxy": {
+          "value": "106.25",
+          "change": "+0.17%"
+        },
+        "us10y": {
+          "value": "5.028",
+          "change": "+0.00%"
+        },
+        "usdjpy": {
+          "value": "162.14",
+          "change": "+0.21%"
+        },
+        "kospi": {
+          "value": "5,185.33",
+          "change": "-1.16%"
+        },
+        "kosdaq": {
+          "value": "741.92",
+          "change": "+0.64%"
+        },
+        "usd_krw": {
+          "value": "₩1,336.5",
+          "change": "+0.28%"
+        },
+        "jpy_krw": {
+          "value": "₩824.3",
+          "change": "-0.41%"
+        },
+        "gold": {
+          "value": "$3,624.8",
+          "change": "-0.60%"
+        },
+        "wti": {
+          "value": "$80.55",
+          "change": "-0.47%"
+        },
+        "btc": {
+          "value": "$48,649",
+          "change": "-1.07%"
+        }
+      }
+    },
     {
       "date": "2026-12-26",
       "title": "2026-12-26 글로벌 시장 브리핑",
