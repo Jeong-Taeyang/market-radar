@@ -1,7 +1,70 @@
 {
-  "updated_at": "2026-12-29 13:19 KST",
-  "total": 157,
+  "updated_at": "2026-12-30 11:53 KST",
+  "total": 158,
   "reports": [
+    {
+      "date": "2026-12-30",
+      "title": "[12.30] Alphabet, 2종의 AI 모델 코드 해킹 탈취 피해. UN은 미국에 추가 행동 자제 촉구 등",
+      "has_ai": false,
+      "market_data": {
+        "sp500": {
+          "value": "7,393.4",
+          "change": "-0.34%"
+        },
+        "nasdaq": {
+          "value": "24,936.3",
+          "change": "-0.61%"
+        },
+        "dow": {
+          "value": "50,455.9",
+          "change": "-0.05%"
+        },
+        "vix": {
+          "value": "15.55",
+          "change": "+0.78%"
+        },
+        "dxy": {
+          "value": "106.78",
+          "change": "-0.03%"
+        },
+        "us10y": {
+          "value": "5.064",
+          "change": "+0.56%"
+        },
+        "usdjpy": {
+          "value": "162.76",
+          "change": "+0.05%"
+        },
+        "kospi": {
+          "value": "5,152.74",
+          "change": "-1.64%"
+        },
+        "kosdaq": {
+          "value": "770.48",
+          "change": "+1.14%"
+        },
+        "usd_krw": {
+          "value": "₩1,335.7",
+          "change": "+0.35%"
+        },
+        "jpy_krw": {
+          "value": "₩820.7",
+          "change": "+0.18%"
+        },
+        "gold": {
+          "value": "$3,559.8",
+          "change": "-0.12%"
+        },
+        "wti": {
+          "value": "$78.28",
+          "change": "-0.82%"
+        },
+        "btc": {
+          "value": "$48,088",
+          "change": "-1.52%"
+        }
+      }
+    },
     {
       "date": "2026-12-29",
       "title": "[12.29] 미국, 쿠바 공습. 이에 따른 글로벌 경제 및 금융시장 영향은 제한적일 가능성 등",
