@@ -1,7 +1,62 @@
 {
-  "updated_at": "2026-12-30 11:53 KST",
-  "total": 158,
+  "updated_at": "2026-12-31 11:54 KST",
+  "total": 159,
   "reports": [
+    {
+      "date": "2026-12-31",
+      "title": "2026-12-31 글로벌 시장 브리핑",
+      "has_ai": false,
+      "market_data": {
+        "sp500": {
+          "value": "7,331.4",
+          "change": "-0.84%"
+        },
+        "nasdaq": {
+          "value": "24,729.8",
+          "change": "-0.83%"
+        },
+        "dow": {
+          "value": "49,962.5",
+          "change": "-0.98%"
+        },
+        "vix": {
+          "value": "16.82",
+          "change": "+8.17%"
+        },
+        "dxy": {
+          "value": "107.02",
+          "change": "+0.02%"
+        },
+        "us10y": {
+          "value": "5.056",
+          "change": "-0.16%"
+        },
+        "usdjpy": {
+          "value": "162.40",
+          "change": "+0.01%"
+        },
+        "kospi": {
+          "value": "5,177.80",
+          "change": "-1.16%"
+        },
+        "kosdaq": {
+          "value": "779.11",
+          "change": "+2.27%"
+        },
+        "usd_krw": {
+          "value": "₩1,330.6",
+          "change": "-0.31%"
+        },
+        "jpy_krw": {
+          "value": "₩819.7",
+          "change": "-0.39%"
+        },
+        "btc": {
+          "value": "$51,016",
+          "change": "+5.90%"
+        }
+      }
+    },
     {
       "date": "2026-12-30",
       "title": "[12.30] Alphabet, 2종의 AI 모델 코드 해킹 탈취 피해. UN은 미국에 추가 행동 자제 촉구 등",

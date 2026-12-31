@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-31",
+  "title": "2026-12-31 글로벌 시장 브리핑",
+  "source_url": "",
+  "market_data": {
+    "sp500": {
+      "value": "7,331.4",
+      "change": "-0.84%"
+    },
+    "nasdaq": {
+      "value": "24,729.8",
+      "change": "-0.83%"
+    },
+    "dow": {
+      "value": "49,962.5",
+      "change": "-0.98%"
+    },
+    "vix": {
+      "value": "16.82",
+      "change": "+8.17%"
+    },
+    "dxy": {
+      "value": "107.02",
+      "change": "+0.02%"
+    },
+    "us10y": {
+      "value": "5.056",
+      "change": "-0.16%"
+    },
+    "usdjpy": {
+      "value": "162.40",
+      "change": "+0.01%"
+    },
+    "kospi": {
+      "value": "5,177.80",
+      "change": "-1.16%"
+    },
+    "kosdaq": {
+      "value": "779.11",
+      "change": "+2.27%"
+    },
+    "usd_krw": {
+      "value": "₩1,330.6",
+      "change": "-0.31%"
+    },
+    "jpy_krw": {
+      "value": "₩819.7",
+      "change": "-0.39%"
+    },
+    "btc": {
+      "value": "$51,016",
+      "change": "+5.90%"
+    }
+  },
+  "news": [
+    {
+      "title": "中 12월 제조업 PMI 49.5…중소기업 약세 속 '경기 위축' 유지",
+      "link": "https://www.yna.co.kr/view/AKR20261231077300083",
+      "source": "연합뉴스",
+      "published": "2026-12-31T11:43:58+09:00"
+    },
+    {
+      "title": "유망 제약바이오 기업 투자 정책펀드 내년 1월 누적 1조원 돌파",
+      "link": "https://www.yna.co.kr/view/AKR20261231073600530",
+      "source": "연합뉴스",
+      "published": "2026-12-31T11:36:25+09:00"
+    },
+    {
+      "title": "비트코인 5%대 급등 5만달러 회복…양자 위협 대응 절충안 나와",
+      "link": "https://www.yna.co.kr/view/AKR20261231076000002",
+      "source": "연합뉴스",
+      "published": "2026-12-31T11:32:50+09:00"
+    },
+    {
+      "title": "\"타임폴리오 美지수 액티브 ETF, 4년 연속 비교지수 수익률 상회\"",
+      "link": "https://www.yna.co.kr/view/AKR20261231075000008",
+      "source": "연합뉴스",
+      "published": "2026-12-31T11:28:29+09:00"
+    },
+    {
+      "title": "[인사] 한양증권",
+      "link": "https://www.yna.co.kr/view/AKR20261231073400008",
+      "source": "연합뉴스",
+      "published": "2026-12-31T11:22:38+09:00"
+    },
+    {
+      "title": "타임폴리오 'TIME 미국나스닥100·S&P500액티브 ETF', 4년 연속 비교지수 상회",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfMVhPaXl1bTZ3ODVIazRoeXlwTF9GZUkxNTNZSlN0VEVjZDJGbFlqelFKbTc5QkhQalczRW8tNjktYVZhU0dQZEVWdHFfQ1BvWWdHYzFvVTBHY0xCSUVZeg?oc=5",
+      "source": "아시아경제",
+      "published": "2026-12-31T10:56:23+09:00"
+    },
+    {
+      "title": "금리에 발목 잡힌 금값...\"2030년까지 내리막\" 전망도",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QN3QyVWNIQmQ2SFVRRm5QUHNkcHEzZldoVzFPLVNwR3VLSWVmcGNjNXhuMEN2S0d2VjlzeXRNVXFWWFlUQmRUNFh5eUI4Ym8tSnhMVzRfQ0EyR0pmeUpfZVZaYw?oc=5",
+      "source": "더구루",
+      "published": "2026-12-31T10:26:28+09:00"
+    },
+    {
+      "title": "미국 증시 정상 개장, 채권은 왜 먼저 닫힐까요?",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTUxvU2ZzbWMzWFEwV242azBLNGstT2g4R2tCbTVCeF9nZ20tOXdNQlJmUzdxdDEzOG9hSmdYRnQtalRxTk5yNkdjTDdxRUZpVENEVVhrNXhQeVlNcTY2Q04xRXVjTlRfQ0pVSHlDUHpKQzFnNktWS2FTYXdSN1M1dklXTGR5b0MtVTJLTm5JTFc?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "published": "2026-12-31T10:04:00+09:00"
+    },
+    {
+      "title": "코스피·코스닥 상장기업 정보보호 현황 확인 가능해요",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2RW5RbTJHQVlMZi1VaExFbDdDaXBIZXZlVno1TXdjakZud0YtZzZsNjJqenNRRU0ydld3SDRjR2d0My12WEVBV01WQUxPSG9oWFZVeEZmcTlyUkZXZ3JSRk8xN2F5VURnZTlyRVFYSjF2Tk0?oc=5",
+      "source": "마켓인",
+      "published": "2026-12-31T10:00:12+09:00"
+    },
+    {
+      "title": "미국 반도체 수출통제법 발효 앞두고…뉴욕증시 반도체주 일제히 하락",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNS3dnT01Ec2FIdldNT1FGc2w0QWRmRWRMVGJ4Wi1WUnNBbjRsc2FaWWg0aFoyVWVpc3dMVHhGellUT21vNW1CemJ6MUpCNHVSTTBrNHZGeUJMNmJwRkVSVHE5VGxySmFVcDNrLWJkZw?oc=5",
+      "source": "전남일보|진일보",
+      "published": "2026-12-31T07:08:49+09:00"
+    }
+  ]
+}
