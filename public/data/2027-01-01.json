@@ -1,0 +1,117 @@
+{
+  "date": "2027-01-01",
+  "title": "2027-01-01 글로벌 시장 브리핑",
+  "source_url": "",
+  "market_data": {
+    "sp500": {
+      "value": "7,265.6",
+      "change": "-0.90%"
+    },
+    "nasdaq": {
+      "value": "24,493.2",
+      "change": "-0.96%"
+    },
+    "dow": {
+      "value": "49,520.8",
+      "change": "-0.88%"
+    },
+    "vix": {
+      "value": "17.69",
+      "change": "+5.17%"
+    },
+    "dxy": {
+      "value": "107.45",
+      "change": "+0.01%"
+    },
+    "us10y": {
+      "value": "5.200",
+      "change": "+2.85%"
+    },
+    "usdjpy": {
+      "value": "162.75",
+      "change": "+0.00%"
+    },
+    "kospi": {
+      "value": "5,177.80",
+      "change": "-1.16%"
+    },
+    "kosdaq": {
+      "value": "779.11",
+      "change": "+2.27%"
+    },
+    "usd_krw": {
+      "value": "₩1,330.3",
+      "change": "+0.00%"
+    },
+    "jpy_krw": {
+      "value": "₩817.9",
+      "change": "-0.62%"
+    },
+    "btc": {
+      "value": "$49,274",
+      "change": "-3.31%"
+    }
+  },
+  "news": [
+    {
+      "title": "유럽증시, 2년 연속 뉴욕 눌렀다…“AI 영향 덜 받아”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uZWNmMnlZWVJsdElGdm5CX04taHJzT1BXb3J0OFEtOTVzS0l5T05EeF95Q3M5UFI3UnY3ajFFN0IxdEtxUTBweUVyNkhkLVJKdmpDcXpzR2pRbkk?oc=5",
+      "source": "KBS 뉴스",
+      "published": "2027-01-01T11:14:00+09:00"
+    },
+    {
+      "title": "월가, 올해 엔비디아 전망 '낙관'…\"자사주 확대 등 반전 조치\"",
+      "link": "https://www.yna.co.kr/view/AKR20270101033200009",
+      "source": "연합뉴스",
+      "published": "2027-01-01T10:44:54+09:00"
+    },
+    {
+      "title": "코스피, 대외 악재속 보합권서 등락…코스닥 2%대 상승",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JbFVlSXlDcGZIaldkOGhZMzhyRkl4cVZwbDg1LUNVS0ZUREdzME1YZ29TdWw3WFBWNlUyMUdieFJFd1Rpc0c4b2g3eUZtTzdRYWc?oc=5",
+      "source": "매일경제 마켓",
+      "published": "2027-01-01T10:25:26+09:00"
+    },
+    {
+      "title": "공급과잉에 올해 국제유가 하락 전망…브렌트유 82달러 예상",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yV2JMbDBnV1RkUmU4NHFIZ1RLV1FNaWRaT2JNY3N2WUdBcXBqWEpfZkJaTlhyTVA0dHRGVzhtTlk1eVdYdGZiaVhLLXFpRlFSVFZzMFNaNXQxOWFnN05IT1pYNjc?oc=5",
+      "source": "서울경제TV",
+      "published": "2027-01-01T10:21:44+09:00"
+    },
+    {
+      "title": "[미국증시] 연준에 달린 새해 증시…월가 8325 제시",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qa2pvODZGSGxEeFQ0VUtlbTRIWDhXR0M3d3R2YUxXLWZjZmlXNkpzUGttUmxRWjJ6ZDNuVGNsZGlLTnRyamJmVnFXMzAzdkp1VEZsSTdyRFVRdnRkeGxWWXNsVFdOeUZm?oc=5",
+      "source": "자본시장뉴스",
+      "published": "2027-01-01T10:10:00+09:00"
+    },
+    {
+      "title": "올해 국제유가 82달러로 하락 전망…공급과잉 예고",
+      "link": "https://www.yna.co.kr/view/AKR20270101028100009",
+      "source": "연합뉴스",
+      "published": "2027-01-01T09:48:07+09:00"
+    },
+    {
+      "title": "빅테크 한해 성적…애플·아마존 선전, 엔비디아 최악",
+      "link": "https://www.yna.co.kr/view/AKR20270101021800009",
+      "source": "연합뉴스",
+      "published": "2027-01-01T08:42:36+09:00"
+    },
+    {
+      "title": "새마을금고, 출자 1년 미만 회원도 주담대 허용",
+      "link": "https://www.yna.co.kr/view/AKR20261231122500530",
+      "source": "연합뉴스",
+      "published": "2027-01-01T08:00:03+09:00"
+    },
+    {
+      "title": "트럼프 이란 공습 재개 검토설에 국제유가 급등…WTI 5.9%↑",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xRC1haU9nVjBqUzJFRllFdUpKMmRuc2lFS0JmLW9sMzBWOGtMdXhCOGdwZ1BCLXc5OWsyNTFQaXdkMEsxd09ISHFWcTA1R3BiUldGaWtHOThEVGfSAWBBVV95cUxORUVBanNQT2QyTTdpRG0ycEt4RUdnZ2ZIWUV4emFyMm14OVRSN1d0RmVkX1BsUUtxTUpibDJxZ1k4aFJJM25ZVXp5UFZQbE5hM2ZuSmJfY05kYXZMdHdHTzM?oc=5",
+      "source": "연합뉴스",
+      "published": "2027-01-01T06:12:54+09:00"
+    },
+    {
+      "title": "코스피 가온전선·코스닥 대한광통신…올해 상승률 1위",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YMERlWk9nRV9uVFBCYmJPaHF5ZWZVeldXNzIyc053VTFxU01MWVBnb0QxMWl5Y3NLVFdfeE9VdW45aXF3T2ZpLVNESVl1c0F3dXprNlpra0ZwdVY2OXVseFBCNVUwX1ZaYnhCb3lvSzJaaXM?oc=5",
+      "source": "마켓인",
+      "published": "2026-12-31T12:11:30+09:00"
+    }
+  ]
+}

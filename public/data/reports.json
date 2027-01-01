@@ -1,7 +1,62 @@
 {
-  "updated_at": "2026-12-31 11:54 KST",
-  "total": 159,
+  "updated_at": "2027-01-01 12:00 KST",
+  "total": 160,
   "reports": [
+    {
+      "date": "2027-01-01",
+      "title": "2027-01-01 글로벌 시장 브리핑",
+      "has_ai": false,
+      "market_data": {
+        "sp500": {
+          "value": "7,265.6",
+          "change": "-0.90%"
+        },
+        "nasdaq": {
+          "value": "24,493.2",
+          "change": "-0.96%"
+        },
+        "dow": {
+          "value": "49,520.8",
+          "change": "-0.88%"
+        },
+        "vix": {
+          "value": "17.69",
+          "change": "+5.17%"
+        },
+        "dxy": {
+          "value": "107.45",
+          "change": "+0.01%"
+        },
+        "us10y": {
+          "value": "5.200",
+          "change": "+2.85%"
+        },
+        "usdjpy": {
+          "value": "162.75",
+          "change": "+0.00%"
+        },
+        "kospi": {
+          "value": "5,177.80",
+          "change": "-1.16%"
+        },
+        "kosdaq": {
+          "value": "779.11",
+          "change": "+2.27%"
+        },
+        "usd_krw": {
+          "value": "₩1,330.3",
+          "change": "+0.00%"
+        },
+        "jpy_krw": {
+          "value": "₩817.9",
+          "change": "-0.62%"
+        },
+        "btc": {
+          "value": "$49,274",
+          "change": "-3.31%"
+        }
+      }
+    },
     {
       "date": "2026-12-31",
       "title": "2026-12-31 글로벌 시장 브리핑",

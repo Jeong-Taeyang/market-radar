@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31 11:54 KST",
-  "trade_date": "2026-12-31",
-  "note": "장 마감 기준",
+  "updated_at": "2027-01-01 12:00 KST",
+  "trade_date": "2027-01-01",
+  "note": "직전 거래일 종가 기준",
   "groups": [
     {
       "key": "us",
@@ -11,50 +11,50 @@
         {
           "key": "sp500",
           "label": "S&P 500",
-          "value": "7,331.4",
-          "change": "-0.84%",
+          "value": "7,265.6",
+          "change": "-0.90%",
           "suspect": false
         },
         {
           "key": "nasdaq",
           "label": "나스닥",
-          "value": "24,729.8",
-          "change": "-0.83%",
+          "value": "24,493.2",
+          "change": "-0.96%",
           "suspect": false
         },
         {
           "key": "dow",
           "label": "다우존스",
-          "value": "49,962.5",
-          "change": "-0.98%",
+          "value": "49,520.8",
+          "change": "-0.88%",
           "suspect": false
         },
         {
           "key": "vix",
           "label": "VIX",
-          "value": "16.82",
-          "change": "+8.17%",
+          "value": "17.69",
+          "change": "+5.17%",
           "suspect": false
         },
         {
           "key": "dxy",
           "label": "달러인덱스",
-          "value": "107.02",
-          "change": "+0.02%",
+          "value": "107.45",
+          "change": "+0.01%",
           "suspect": false
         },
         {
           "key": "us10y",
           "label": "미국 10년물",
-          "value": "5.056",
-          "change": "-0.16%",
+          "value": "5.200",
+          "change": "+2.85%",
           "suspect": false
         },
         {
           "key": "usdjpy",
           "label": "USD/JPY",
-          "value": "162.40",
-          "change": "+0.01%",
+          "value": "162.75",
+          "change": "+0.00%",
           "suspect": false
         }
       ]
@@ -81,15 +81,15 @@
         {
           "key": "usd_krw",
           "label": "원/달러",
-          "value": "₩1,330.6",
-          "change": "-0.31%",
+          "value": "₩1,330.3",
+          "change": "+0.00%",
           "suspect": false
         },
         {
           "key": "jpy_krw",
           "label": "원/엔(100엔)",
-          "value": "₩819.7",
-          "change": "-0.39%",
+          "value": "₩817.9",
+          "change": "-0.62%",
           "suspect": false
         }
       ]
@@ -102,8 +102,8 @@
         {
           "key": "btc",
           "label": "비트코인",
-          "value": "$51,016",
-          "change": "+5.90%",
+          "value": "$49,274",
+          "change": "-3.31%",
           "suspect": false
         }
       ]
