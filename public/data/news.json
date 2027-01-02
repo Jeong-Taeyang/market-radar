@@ -1,66 +1,69 @@
 {
-  "updated_at": "2027-01-01 12:00 KST",
-  "kcif": null,
+  "updated_at": "2027-01-02 11:48 KST",
+  "kcif": {
+    "title": "[1.2] 미국과 이스라엘, 이란 공습 재개. 이란은 미사일로 반격",
+    "url": "https://www.kcif.or.kr/annual/reportView?rpt_no=37847&mn=001002"
+  },
   "items": [
     {
-      "title": "유럽증시, 2년 연속 뉴욕 눌렀다…“AI 영향 덜 받아”",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uZWNmMnlZWVJsdElGdm5CX04taHJzT1BXb3J0OFEtOTVzS0l5T05EeF95Q3M5UFI3UnY3ajFFN0IxdEtxUTBweUVyNkhkLVJKdmpDcXpzR2pRbkk?oc=5",
-      "source": "KBS 뉴스",
-      "published": "2027-01-01T11:14:00+09:00"
+      "title": "공격설에만 7% 뛰었는데 실제 이란 공습까지…국제유가 '비상'",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UU0NMY0ZtMXQydTlWeG9QdnJFalh5ek8yeDBiaENTb0RCUkpMMjE2blg1MHpfb1BKSnhaY2NLQWcxR0RJWEF0TURYSk5RU21hVzBGTmNVbTNGQQ?oc=5",
+      "source": "한국경제",
+      "published": "2027-01-02T11:38:48+09:00"
     },
     {
-      "title": "월가, 올해 엔비디아 전망 '낙관'…\"자사주 확대 등 반전 조치\"",
-      "link": "https://www.yna.co.kr/view/AKR20270101033200009",
+      "title": "[美 이란공격 재개] 유가 재급등 우려…브렌트유 100달러 재돌파하나",
+      "link": "https://www.yna.co.kr/view/AKR20270102036000009",
       "source": "연합뉴스",
-      "published": "2027-01-01T10:44:54+09:00"
+      "published": "2027-01-02T11:20:14+09:00"
     },
     {
-      "title": "코스피, 대외 악재속 보합권서 등락…코스닥 2%대 상승",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JbFVlSXlDcGZIaldkOGhZMzhyRkl4cVZwbDg1LUNVS0ZUREdzME1YZ29TdWw3WFBWNlUyMUdieFJFd1Rpc0c4b2g3eUZtTzdRYWc?oc=5",
-      "source": "매일경제 마켓",
-      "published": "2027-01-01T10:25:26+09:00"
-    },
-    {
-      "title": "공급과잉에 올해 국제유가 하락 전망…브렌트유 82달러 예상",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yV2JMbDBnV1RkUmU4NHFIZ1RLV1FNaWRaT2JNY3N2WUdBcXBqWEpfZkJaTlhyTVA0dHRGVzhtTlk1eVdYdGZiaVhLLXFpRlFSVFZzMFNaNXQxOWFnN05IT1pYNjc?oc=5",
-      "source": "서울경제TV",
-      "published": "2027-01-01T10:21:44+09:00"
-    },
-    {
-      "title": "[미국증시] 연준에 달린 새해 증시…월가 8325 제시",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qa2pvODZGSGxEeFQ0VUtlbTRIWDhXR0M3d3R2YUxXLWZjZmlXNkpzUGttUmxRWjJ6ZDNuVGNsZGlLTnRyamJmVnFXMzAzdkp1VEZsSTdyRFVRdnRkeGxWWXNsVFdOeUZm?oc=5",
-      "source": "자본시장뉴스",
-      "published": "2027-01-01T10:10:00+09:00"
-    },
-    {
-      "title": "올해 국제유가 82달러로 하락 전망…공급과잉 예고",
-      "link": "https://www.yna.co.kr/view/AKR20270101028100009",
+      "title": "[마켓노트] 비정상의 정상화는 물가에서 시작된다",
+      "link": "https://www.yna.co.kr/view/AKR20261230061100980",
       "source": "연합뉴스",
-      "published": "2027-01-01T09:48:07+09:00"
+      "published": "2027-01-02T10:30:03+09:00"
     },
     {
-      "title": "빅테크 한해 성적…애플·아마존 선전, 엔비디아 최악",
-      "link": "https://www.yna.co.kr/view/AKR20270101021800009",
+      "title": "“코스피 반 토막이 버블 붕괴? ‘이 증시’ 붕괴 확률, 70% 넘어”",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdW1XSWUwc3VyeHFLcXVNZWIyNlF6Vm83UUxFeEt2QzRDSEhMcEJUM05tV1FKWF9DWi11UWl0MG1fTGNDTFdkandpQVhDYnpqdzJDRGMzM0haV0o3cUxCa3FHekJobndfSjlFX19XWDhTVFN3QlA1QVkxVDY3TGlyY2xSZERRNWRkUXFZ?oc=5",
+      "source": "조선일보",
+      "published": "2027-01-02T09:40:00+09:00"
+    },
+    {
+      "title": "새해 휘발윳값 1700원대 눈앞 … 33주 내렸지만 국제유가·환율 변수 여전",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1eGtjWGU1OVBjS1dkUWZVS2l0QWM5cGw2T0lsV1pjVjhPNkpXRW4wTkNKZlhONFk1dFZXVWFCRGFxU0dPUThPVEhXU2Q3SmkxWjJldTdyU1dWeU1uUFdreFc4Rjk0Wmd4X1lfWVZEcW8zUHFwb2JWYlFoa9IBgAFBVV95cUxPSUtBXy1Yam50Nmk4Tk9UV0gxa3F6UE1xek42T1J0QnAxVWtzOUhJSUUxdE5GaXZtQmtCM2pGOFlpZS1zRUdoOHhkVFl6SGVNLTJRbkhTYXVDQlhvZ3NhTDVlUllmbUdMSFRoZTBLRFJVeUdsMndRMWVpNmxKSEhQeg?oc=5",
+      "source": "뉴데일리 경제",
+      "published": "2027-01-02T09:28:40+09:00"
+    },
+    {
+      "title": "[IPO챗] 새해 첫 주 제이앤티지 등 3개사 기관 수요예측",
+      "link": "https://www.yna.co.kr/view/AKR20261231144300008",
       "source": "연합뉴스",
-      "published": "2027-01-01T08:42:36+09:00"
+      "published": "2027-01-02T09:00:02+09:00"
     },
     {
-      "title": "새마을금고, 출자 1년 미만 회원도 주담대 허용",
-      "link": "https://www.yna.co.kr/view/AKR20261231122500530",
+      "title": "[코인인사이트] 거래도 상담도 멈췄다…'개점휴업' 코인 거래소",
+      "link": "https://www.yna.co.kr/view/AKR20270101059600002",
       "source": "연합뉴스",
-      "published": "2027-01-01T08:00:03+09:00"
+      "published": "2027-01-02T09:00:01+09:00"
     },
     {
-      "title": "트럼프 이란 공습 재개 검토설에 국제유가 급등…WTI 5.9%↑",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xRC1haU9nVjBqUzJFRllFdUpKMmRuc2lFS0JmLW9sMzBWOGtMdXhCOGdwZ1BCLXc5OWsyNTFQaXdkMEsxd09ISHFWcTA1R3BiUldGaWtHOThEVGfSAWBBVV95cUxORUVBanNQT2QyTTdpRG0ycEt4RUdnZ2ZIWUV4emFyMm14OVRSN1d0RmVkX1BsUUtxTUpibDJxZ1k4aFJJM25ZVXp5UFZQbE5hM2ZuSmJfY05kYXZMdHdHTzM?oc=5",
+      "title": "[머니플로우] 서학개미, 2026년 마지막달 美 주식보다 채권 더 샀다",
+      "link": "https://www.yna.co.kr/view/AKR20261231115200008",
       "source": "연합뉴스",
-      "published": "2027-01-01T06:12:54+09:00"
+      "published": "2027-01-02T08:00:02+09:00"
     },
     {
-      "title": "코스피 가온전선·코스닥 대한광통신…올해 상승률 1위",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YMERlWk9nRV9uVFBCYmJPaHF5ZWZVeldXNzIyc053VTFxU01MWVBnb0QxMWl5Y3NLVFdfeE9VdW45aXF3T2ZpLVNESVl1c0F3dXprNlpra0ZwdVY2OXVseFBCNVUwX1ZaYnhCb3lvSzJaaXM?oc=5",
-      "source": "마켓인",
-      "published": "2026-12-31T12:11:30+09:00"
+      "title": "200조원으로도 못 살린 증시…‘2026년 대표 패자’ 된 중국",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uZXFJUWFESUVyakVyRGVmMEpSY1k0dlhzQnBfMzJnWEZpMno1d0hXb3RZeElIeFhSQU9pa1BLbUNRT01ZQnZrNnkxZFBZNGFndTJLS1ln?oc=5",
+      "source": "중앙일보",
+      "published": "2027-01-01T17:16:09+09:00"
+    },
+    {
+      "title": "유럽증시, 2년 연속 뉴욕 눌렀다…\"AI 영향 덜 받아\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02M2lrTkp6aS1iNEdlRjNxVmFUZUx0cHhNOGhTWV9PTG9iWmZnSmtoc2lNQ2lVVlBrNy1yU3VnYjF1bE51Qk9lSHlrWjJQTDRrRHFVR2FlSEcxU0HSAWBBVV95cUxOLTV4MkdzbHVSTm9Pa0h6SzBIOW9TVFhDUXh3ZmttXzdpeUJfRThaUm9OY0pDTXJsLXBFekNNMlJPYmJpd1o1d052LXdNcTFNR3dadElQT05IRUNCN2htYmM?oc=5",
+      "source": "연합뉴스",
+      "published": "2027-01-01T10:46:18+09:00"
     }
   ],
   "source_status": [

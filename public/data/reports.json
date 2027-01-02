@@ -1,7 +1,62 @@
 {
-  "updated_at": "2027-01-01 12:00 KST",
-  "total": 160,
+  "updated_at": "2027-01-02 11:48 KST",
+  "total": 161,
   "reports": [
+    {
+      "date": "2027-01-02",
+      "title": "[1.2] 미국과 이스라엘, 이란 공습 재개. 이란은 미사일로 반격",
+      "has_ai": false,
+      "market_data": {
+        "sp500": {
+          "value": "7,265.6",
+          "change": "-0.90%"
+        },
+        "nasdaq": {
+          "value": "24,493.2",
+          "change": "-0.96%"
+        },
+        "dow": {
+          "value": "49,520.8",
+          "change": "-0.88%"
+        },
+        "vix": {
+          "value": "17.69",
+          "change": "+0.00%"
+        },
+        "dxy": {
+          "value": "107.45",
+          "change": "+0.01%"
+        },
+        "us10y": {
+          "value": "5.200",
+          "change": "+2.85%"
+        },
+        "usdjpy": {
+          "value": "162.55",
+          "change": "-0.12%"
+        },
+        "kospi": {
+          "value": "5,177.80",
+          "change": "-1.16%"
+        },
+        "kosdaq": {
+          "value": "779.11",
+          "change": "+2.27%"
+        },
+        "usd_krw": {
+          "value": "₩1,326.8",
+          "change": "-0.26%"
+        },
+        "jpy_krw": {
+          "value": "₩819.1",
+          "change": "-0.47%"
+        },
+        "btc": {
+          "value": "$47,270",
+          "change": "-4.05%"
+        }
+      }
+    },
     {
       "date": "2027-01-01",
       "title": "2027-01-01 글로벌 시장 브리핑",
